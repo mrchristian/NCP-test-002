@@ -1,0 +1,22 @@
+[
+  {
+    "objectID": "quiz.html",
+    "href": "quiz.html",
+    "title": "1  H5P",
+    "section": "",
+    "text": "Weblink: https://openrewi.org/projekte/das-grundrechte-projekt/grundrechte-uebungen/\n\n%%HTML\n\n&lt;iframe src=\"https://openrewi.org/wp-admin/admin-ajax.php?action=h5p_embed&id=4\" width=\"1038\" height=\"192\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"Funktionen der Grundrechte\"&gt;&lt;/iframe&gt;&lt;script src=\"https://openrewi.org/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js\" charset=\"UTF-8\"&gt;&lt;/script&gt;\n\n# Hi\n\n\n\n\n\n%%HTML\n# Hi\n\n&lt;iframe src=\"https://openrewi.org/wp-admin/admin-ajax.php?action=h5p_embed&id=50\" width=\"1038\" height=\"603\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"Grundrechtsberechtigung Juristischer Personen\"&gt;&lt;/iframe&gt;&lt;script src=\"https://openrewi.org/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js\" charset=\"UTF-8\"&gt;&lt;/script&gt;\n\n# Hi",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>quiz.html</span>"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Testbuch",
+    "section": "",
+    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.",
+    "crumbs": [
+      "Preface"
+    ]
+  }
+]

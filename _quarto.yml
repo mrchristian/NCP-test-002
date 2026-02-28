@@ -1,0 +1,23 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  language: de
+  title: "Testbuch"
+  author: "Autoren:innen"
+  date: today
+  chapters:
+    - index.qmd
+    - quiz.ipynb
+  repo-url: https://github.com/mrchristian/NCP-test-002
+  repo-actions: [edit, source, issue]
+  downloads: [pdf, epub, docx]  
+
+format:
+  html:
+    theme: morph
+  pdf:
+    documentclass: scrreprt
+  epub: default
+  docx: default  
