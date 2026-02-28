@@ -1,0 +1,608 @@
+# § 3 Grundrechtsfähigkeit und -berechtigung juristischer Personen
+
+**Autor:** [[Lasse
+Ramson]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Lasse_Ramson)
+
+> **Notwendiges Vorwissen:** [[Grundrechtsfähigkeit und -berechtigung
+> natürlicher
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung),
+> [Schutzbereichsprüfung](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#B._Schutzbereiche)
+>
+> **Lernziel:** Art. 19 III GG kennenlernen, Inhalte der Theorien des
+> „personalen Substrats" und der „grundrechtstypischen Gefährdungslage"
+> rezipieren und in einer Prüfung anwenden können
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Das Grundgesetz geht davon aus, dass die Grundrechte in erster Linie
+Menschen, das heißt natürlichen Personen, zustehen. Dennoch wurde in der
+Verfassungsgebung erkannt, dass in bestimmten Konstellationen eine
+Ausdehnung des Grundrechtsschutzes auf juristische Personen angezeigt
+ist -- zumindest dann, wenn diese auch durch das einfache Recht einen
+gewissen Bestand an Rechten zugewiesen bekommen.
+
+Die wesentliche Bestimmung für die Grundrechtsfähigkeit juristischer
+Personen ist Art. 19 III GG. Allerdings erfasst dieser nur die
+Grundrechte im engeren Sinne, das heißt die in den Art. 1--19 GG
+verbürgten Rechte. Da auch in anderen Bestimmungen des Grundgesetzes
+subjektive Rechte enthalten sind, die im Wege der Verfassungsbeschwerde
+vor dem BVerfG geltend gemacht werden können („grundrechtsgleiche
+Rechte"), bedarf es für diese separater Erwägungen unter Anlehnung an
+die Wertungen des Art. 19 III GG.
+
+## A. Art. 19 III GG als Schlüsselnorm
+
+Art. 19 III GG ist die für juristische Personen bedeutsame
+Parallelvorschrift zu Art. 1 I, II GG. Art. 1 I GG setzt das in der
+Menschenwürde angelegte, jedem Menschen zustehende „Recht, Rechte zu
+haben"[^1] als gegeben voraus. Art. 19 III GG weist auch den
+juristischen Personen als Rechtskonstruktionen die -- nicht
+selbstverständliche[^2] -- Grundrechtsfähigkeit zu. Schon an den hier
+verwendeten Begriffen („setzt als gegeben voraus"/„weist zu") wird
+deutlich, dass dieser Vorgang die Grundrechtsprüfung erheblich
+modifiziert: Wo bei natürlichen Personen die Grundrechtsfähigkeit stets
+vorausgesetzt und daher praktisch nie zu thematisieren ist, koppelt
+Art. 19 III GG die Grundrechtsfähigkeit nicht nur an bestimmte
+Voraussetzungen, sondern macht sie auch von den im konkreten Fall
+infrage stehenden Grundrechten abhängig. Das heißt, dass die bei
+natürlichen Personen im Rahmen des Schutzbereichs zu diskutierende
+Frage, ob ein -- prinzipiell grundrechtsfähiger -- Mensch sich auch auf
+das konkrete Grundrecht berufen kann, bei juristischen Personen mit der
+Grundrechtsfähigkeit selbst zusammenfällt. Ob daneben auch bei
+juristischen Personen noch Raum für die Unterscheidung von Menschen- und
+Deutschengrundrechten bleibt, ist umstritten.
+
+### I. Juristische Person
+
+Die erste der in Art. 19 III GG enthaltenen Bedingungen ist das
+Vorliegen einer juristischen Person. Aufgrund der uneinheitlichen
+Verwendung dieses Begriffs in den verschiedenen Rechtsgebieten ist
+Vorsicht geboten: Der Begriff der juristischen Person des Privatrechts
+ist enger als der des Verfassungsrechts. Für die Frage der
+Grundrechtsfähigkeit juristischer Personen ist nur der
+**verfassungsrechtliche Begriff** maßgeblich. Demnach sind juristische
+Personen Organisationseinheiten, welche die Rechtsordnung zum
+Zuordnungsobjekt von Rechten und Pflichten macht, wobei im Rahmen des
+Art. 19 III GG die sogenannte „**Teilrechtsfähigkeit"** ausreicht.[^3]
+
+> **Beispiel :** Der verfassungsrechtliche Begriff der juristischen
+> Person erstreckt sich auf alle rechtsfähigen und teilrechtsfähigen
+> Organisationsformen des **Privatrechts**, also Aktiengesellschaften
+> (§ 1 I AktG), Kommanditgesellschaften auf Aktien (§ 278 I AktG),
+> Europäische Gesellschaften (SE, Art. 1 III SE-VO[^4]), Gesellschaften
+> mit beschränkter Haftung (§ 13 I GmbHG), eingetragene Vereine
+> (§ 21 BGB), eingetragene Genossenschaften (§ 17 GenG), Europäische
+> Genossenschaften (SCE, Art. 1 V SCE-VO[^5]), Versicherungsvereine auf
+> Gegenseitigkeit (§ 171 VAG), Europäische Verbünde für territoriale
+> Zusammenarbeit (Art. 1 III EVTZ-VO[^6]), Stiftungen (§ 80 I BGB),
+> Gesellschaften bürgerlichen Rechts, Offene Handelsgesellschaften
+> (§ 124 HGB), Europäische Wirtschaftliche Interessenvereinigungen
+> (Art. 1 II EWIV-VO[^7]), Kommanditgesellschaften (§§ 161 II, 124 HGB),
+> Partnerschaftsgesellschaften (§§ 7 II PartGG, 124 HGB), Parteien
+> (§ 3 PartG) und Gewerkschaften. Die **juristischen Personen des
+> öffentlichen Rechts** fallen ebenfalls unter den Begriff. Dabei
+> handelt es sich um Körperschaften, Anstalten und Stiftungen.
+> Angesichts der Vielfalt der Erscheinungsformen seien hier nur
+> Beispiele genannt: Länder, Gemeinden und Gemeindeverbände als
+> Gebietskörperschaften; einige Universitäten als
+> Personalkörperschaften; andere Universitäten als Anstalten; wieder
+> andere Universitäten als öffentlich-rechtliche Stiftungen.
+
+### II. Inländische juristische Personen
+
+#### 1. Inländisch
+
+Das BVerfG geht in ständiger Rechtsprechung davon aus, dass zur
+Bestimmung des Merkmals „inländisch" der Sitz der juristischen Person
+maßgeblich ist.[^8] Die Staatsangehörigkeit der die juristische Person
+tragenden natürlichen Personen ist daher unerheblich.[^9] Sitz meint
+dabei nicht den rechtlichen Sitz, sondern den **effektiven Sitz** der
+juristischen Person, also den Ort, an dem sie den Großteil ihrer
+tatsächlichen Verwaltungstätigkeit ausübt.[^10] Dabei sind größere
+juristische Personen oder Konzerne nicht schematisch als eine
+juristische Person im Sinne des Art. 19 III GG zu verstehen: Auch
+rechtlich nicht eigenständige Standorte juristischer Personen im Inland
+können, sofern sie faktisch eine organisatorisch selbstständige Stellung
+und einen inländischen Tätigkeitsmittelpunkt haben, als inländische
+juristische Personen unter Art. 19 III GG gefasst werden.[^11]
+
+#### 2. Juristische Personen mit Sitz im Ausland, vor allem in der Europäischen Union
+
+**Examenswissen**
+
+**Art. 18 I AEUV** verbietet innerhalb der EU den Mitgliedsstaaten
+jegliche Diskriminierung aufgrund der Staatsangehörigkeit und ist auch
+auf juristische Personen anwendbar.[^12] Schon vor einiger Zeit ist die
+Frage aufgeworfen worden, ob diese Vorschrift gebietet, die Grundrechte
+des Grundgesetzes auch EU-ausländischen juristischen Personen zukommen
+zu lassen. Seit 2011 ist diese Frage zumindest aus Sicht des BVerfG
+geklärt: Demnach gebieten Art. 18 AEUV und die Binnenmarktnorm des
+Art. 26 II AEUV, den Grundrechtsschutz für juristische Personen auch auf
+EU-ausländische Personen zu erstrecken.[^13] Dabei ist aufgrund des
+insoweit eindeutigen Wortlauts des Art. 19 III GG keine
+unionsrechtskonforme Auslegung durch die Erweiterung des Wortes
+„inländisch" auf „deutsch einschließlich europäisch" möglich.[^14] Der
+Konflikt wird durch den **Anwendungsvorrang des Unionsrechts**
+aufgelöst.[^15] Im Ergebnis kommt daher EU-ausländischen juristischen
+Personen der gleiche Grundrechtsschutz wie inländischen juristischen
+Personen zu. Es ist allerdings zu bedenken, dass zur Anwendung von
+Art. 18 I AEUV die juristische Person im **Anwendungsbereich des
+Unionsrechts** tätig werden muss.[^16]
+
+Nach wie vor umstritten ist allerdings, wie das -- verwandte, aber etwas
+anders gelagerte -- Problem der Diskriminierung von EU-Ausländer:innen
+als natürliche Personen durch Deutschen-Grundrechte aufzulösen ist (dazu
+§ 2 A III).
+
+#### 3. Anwendbarkeit der Deutschengrundrechte auf juristische Personen
+
+**Examenswissen**
+
+Bei der Prüfung des Merkmals „inländisch" des Art. 19 III GG stellt sich
+eine weitere Frage: Wie verhält es sich zu dem Merkmal „deutsch", das
+für einige Grundrechte den persönlichen Schutzbereich auf deutsche
+Staatsangehörige begrenzt? Denkbar ist, davon auszugehen, dass bei
+juristischen Personen die Unterscheidung von Menschen- und
+Deutschengrundrechten durch das Merkmal „inländisch" in Art. 19 III GG
+vollständig **verdrängt** wird. Dann käme es weiterhin nur auf den Sitz
+an. Andererseits kann Art. 19 III GG auch so verstanden werden, dass
+„inländische juristische Person" nur die Frage der Grundrechtsfähigkeit
+klären möchte, die Frage der **Grundrechtsberechtigung** aber
+**unangetastet** lassen möchte. Eine solche Berücksichtigung der
+Staatsangehörigkeit bei der Anwendung des Merkmals „deutsch" würde dazu
+führen, dass im Inland ansässige, aber von ausländischen natürlichen
+Personen beherrschte juristische Personen sich nicht auf die
+Deutschengrundrechte berufen könnten. Diese Frage ist noch nicht
+endgültig geklärt.
+
+> **Beispiel:** In einem Verfahren war fraglich, ob sich eine
+> inländische juristische Person, deren Gesellschafter allesamt keine
+> deutschen Staatsbürger waren, auf das Deutschengrundrecht der
+> Berufsfreiheit aus Art. 12 I, II GG berufen konnte. Das BVerfG ließ
+> diese Frage explizit offen.[^17] In einem anderen Verfahren, in dem
+> eine EU-ausländische juristische Person Beschwerdeführerin war,
+> verneinte das BVerfG die Anwendbarkeit des Art. 12 I, II GG wegen des
+> Überschreitens der Wortlautgrenze.[^18]
+
+**Weiterführendes Wissen**
+
+Diese Entscheidungen überzeugen nicht. Geht es um inländische
+juristische Personen, ist für die Unterscheidung von
+Deutschengrundrechten und Menschenrechten kein Platz mehr. Da
+juristischen Personen durch Art. 19 III GG die Grundrechtsfähigkeit
+gewährt werden soll, der Zustand „deutsch" aber an die
+Staatsangehörigkeit anknüpft, die juristische Personen nicht haben
+können, vermischt das Gericht hier die verschiedenen Kategorien von
+Grundrechtsberechtigten. In Bezug auf EU-ausländische juristische
+Personen ist hinzuzufügen, dass selbst wenn man die Prämisse des
+eigenständigen Gehalts des Merkmals „deutsch" gegenüber Art. 19 III GG
+zugrunde legt, unklar ist, warum das Gericht nicht dem Unionsrecht auch
+in Bezug auf dieses Merkmal Anwendungsvorrang gewährt, so wie es das
+beim Merkmal „inländisch" des Art. 19 III GG auch macht (siehe oben).
+
+### III. Wesensgemäße Anwendbarkeit
+
+Das wichtigste und zugleich am wenigsten bestimmte Merkmal des
+Art. 19 III GG ist die **wesensgemäße Anwendbarkeit**. Während die
+vorgehenden Merkmale sich letztlich zu relativ klaren abstrakten
+Maßstäben verdichten, ist die wesensgemäße Anwendbarkeit
+auslegungsbedürftig und einzelfallabhängig. Zudem enthält das Merkmal
+bei genauerer Betrachtung eigentlich zwei Voraussetzungen: Einerseits
+muss das infrage stehende Grundrecht der Sache nach auf juristische
+Personen anwendbar sein; andererseits muss es auf die konkret betroffene
+juristische Person anwendbar sein. Beide Fragen sind allerdings nicht
+genau voneinander zu trennen, da ihre Beantwortung unmittelbar damit
+verbunden ist, den Zweck herauszuarbeiten, der dem Art. 19 III GG
+zugrunde liegt. Zu dieser Zweckbestimmung haben sich im Wesentlichen
+zwei Ansichten herausgebildet:
+
+#### 1. Personales Substrat
+
+Die sogenannte Theorie des **personalen Substrats** (auch
+„Durchgriffstheorie" genannt), die auch der Rechtsprechung des BVerfG
+zugrunde liegt, geht davon aus, dass der Grundrechtsschutz juristischer
+Personen dem Zweck dient, natürlichen Personen ein möglichst hohes
+Grundrechtsniveau zu verschaffen. Demnach sind juristische Personen zwar
+selbstständig geschützt, aber nur deshalb, weil die betroffene
+Grundrechtsposition in kollektiver Weise ausgeübt wird, und der Schutz
+der juristischen Personen deshalb für den effektiven Grundrechtsschutz
+der dahinterstehenden natürlichen Personen notwendig ist.[^19] Diese
+Perspektive geht aufgrund einer Betrachtung des Art. 19 III GG im Lichte
+des Art. 1 I, III GG von einer **anthropozentrischen** Konstruktion des
+Grundrechtsschutzes aus. Daneben wird die Parallele der
+[Wesensgehaltsgarantie](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#anker:Wesensgehalt)[^20]
+des Art. 19 II GG, der auf die Menschenwürde ausgerichtet ist, und des
+Begriffs des „Wesens" in Art. 19 III GG betont, der darauf schließen
+ließe, dass die menschenzentrierte Auslegung des Art. 19 III GG in der
+inneren Systematik des Art. 19 GG angelegt sei.[^21]
+
+#### 2. Grundrechtstypische Gefährdungslage
+
+Dem steht die Theorie der **grundrechtstypischen Gefährdungslage**
+gegenüber.[^22] Demnach verschafft Art. 19 III GG juristischen Personen
+einen echten, eigenen Grundrechtsschutz, der von der Frage des Schutzes
+natürlicher Personen unabhängig betrachtet werden muss.[^23] Es kommt
+dann vielmehr darauf an, ob sich juristische Personen im Verhältnis zu
+natürlichen Personen bezüglich des konkreten Grundrechts typischerweise
+in einer ähnlichen Situation der Grundrechtsbetroffenheit befinden.
+Diese Ansicht stützt sich vor allem auf den Wortlaut des Art. 19 III GG,
+der gerade nicht auf natürliche Personen im Hintergrund abstellt. Dabei
+wird auch vorgebracht, dass bei konsequenter Anwendung des
+Durchgriffsarguments etwa privatrechtliche Stiftungen, die nicht
+mitgliedschaftlich organisiert sind, nicht unter Art. 19 III GG fallen
+würden.[^24]
+
+#### 3. Relevanz und Sonderfälle
+
+Die Unterscheidung zwischen den beiden Begründungsansätzen ist praktisch
+bedeutsam. Während über die meisten privatrechtlichen juristischen
+Personen Einigkeit herrscht, führen die beiden Ansätze bei
+öffentlich-rechtlichen juristischen Personen und insbesondere bei
+öffentlich beherrschten privatrechtlichen Personen zu teilweise
+erheblich abweichenden Ergebnissen.
+
+> **Beispiel:** Eine Gemeinde ist als Gebietskörperschaft eine
+> juristische Person des öffentlichen Rechts. Nach der Theorie des
+> personalen Substrats kann sie sich auch im Bereich
+> privatwirtschaftlicher Betätigung nicht auf Grundrechte berufen, da
+> hinter ihr keine natürlichen Personen stehen, auf die ein Durchgriff
+> zu deren Schutz angezeigt wäre.[^25] Zudem droht „**Konfusion"**: Eine
+> Trägerin hoheitlicher Gewalt kann nicht gleichzeitig
+> grundrechtsberechtigt und -verpflichtet sein.[^26]
+>
+> Stellte man hingegen auf die grundrechtstypische Gefährdungslage ab,
+> sind Situationen denkbar, in denen sie -- gleich einer Privatperson --
+> in eine solche Lage geraten kann. In dem Fall, welcher der soeben
+> erwähnten Entscheidung[^27] zugrunde liegt, war etwa das
+> Eigentumsrecht an einem Grundstück Streitgegenstand. Hier könnte sich
+> die Gemeinde auf Art. 14 I 1 GG berufen.
+>
+> **Weiterführendes Wissen**
+>
+> Es ist allerdings weiterhin überzeugend, das Konfusionsargument
+> anzuwenden,[^28] das heißt zu fragen, ob in Bezug auf die konkrete
+> Situation die öffentlich-rechtliche juristische Person als
+> Hoheitsträgerin zugleich Grundrechtsverpflichtete ist: Dann ist ihr
+> der Grundrechtsschutz zu versagen. Ansonsten ufert der
+> Grundrechtsschutz aus. Dann wäre sogar der Staat insgesamt
+> grundrechtsfähig. Darin liegt auch das generelle Problem dieses
+> Ansatzes. Ohne eine weitere Ausdifferenzierung, etwa anhand der Nähe
+> zu privatwirtschaftlicher Betätigung, wird er meist zu Ergebnissen
+> führen, die der vom Grundgesetz relativ klar vorgesehenen Trennung der
+> privaten und der staatlichen Sphäre widersprechen.
+
+Doch auch zur Theorie des personalen Substrats sind **Ausnahmen**
+anerkannt, in denen sich öffentlich-rechtliche juristische Personen auf
+Grundrechte berufen können. Namentlich dann, wenn die betreffende
+juristische Person unmittelbar dem geschützten Lebensbereich zugeordnet
+ist.[^29] Diese etwas abstrakte Formel wird verständlicher, wenn die
+Einzelkonstellationen in den Blick genommen werden, in denen das BVerfG
+sie als erfüllt ansah: bei staatlichen **Hochschulen** und anderen
+wissenschaftlichen Einrichtungen in Bezug auf die Wissenschaftsfreiheit
+des Art. 5 III 1 GG[^30] und bei den öffentlich-rechtlichen
+**Rundfunkanstalten** in Bezug auf die Rundfunkfreiheit des
+Art. 5 I 2 GG.[^31] Gemein ist beiden Fällen, dass die
+öffentlich-rechtlichen Institutionen im Kreise der
+Grundrechtsberechtigten des jeweiligen Grundrechts als Institutionen
+gerade zur Wahrnehmung dieses Grundrechts geschaffen wurden. Nur einen
+**vermeintlichen Sonderfall**[^32] stellen solche
+**Religionsgemeinschaften** dar, denen gemäß Art. 140 GG i.V.m.
+Art. 137 V WRV der Status als Körperschaft des öffentlichen Rechts
+verliehen ist. Sie sind dadurch zwar öffentlich-rechtlich und nicht
+privatrechtlich organisiert, aber sie üben dennoch keine Staatsgewalt
+aus, da sie nicht in die staatliche Gewalt eingeordnet sind.[^33]
+Insofern steht ihnen die Grundrechtsberechtigung auch nicht auf die
+Religionsfreiheit beschränkt zu, sondern so weit wie allen anderen, dem
+nicht-staatlichen Bereich zuzuordnenden juristischen Personen.
+
+#### 4. Fallgruppen
+
+- Grundrechte, die an die körperliche und geistige menschliche Existenz
+  oder an zwischenmenschliche Beziehungen anknüpfen, sind juristischen
+  Personen **verschlossen**. Dazu zählen die folgenden Rechte:
+  Menschenwürde (Art. 1 I GG), Leben und körperliche Unversehrtheit
+  (Art. 2 II 1 GG), Freiheit der Person (Art. 2 II 2 GG), besondere
+  Gleichheitsrechte, soweit sie auf personenbezogene Merkmale abstellen
+  (Art. 3 II, III, 33 II[^34] GG), Gewissensfreiheit (Art. 4 I GG),
+  Kriegsdienstverweigerung (Art. 4 III GG), Ehe und Familie (Art. 6 GG),
+  Vererbung (Art. 14 I GG), Schutz vor Ausbürgerung und Auslieferung
+  (Art. 16 GG), Asyl (Art. 16a GG).[^35]
+
+- Folgende Grundrechte sind juristischen Personen prinzipiell
+  **zugänglich**: [Allgemeine
+  Gleichheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#III._Grundrechtsberechtigte)
+  (Art. 3 I GG),[^36] besondere Gleichheitsrechte, soweit sie auf durch
+  juristische Personen ausführbares Verhalten abstellen (Art. 3 III GG,
+  womöglich auch Art. 33 III GG), [Religions- und
+  Weltanschauungs*ausübungs*freiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#2._Persönlich)
+  (Art. 4 I, II GG -- beachte dazu auch Art. 140 GG),[^37]
+  [Kommunikation](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG#II._Persönlicher_Schutzbereich)
+  (Art. 5 I GG),[^38]
+  [Wissenschafts](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Wissenschaftsfreiheit_-_Art._5_III_GG#II._Persönlicher_Schutzbereich)-[^39]
+  und
+  [Kunstfreiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Kunstfreiheit_-_Art._5_III_GG#II._Persönlicher_Schutzbereich)[^40]
+  (Art. 5 III GG),
+  [Privatschulfreiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Schule_-_Art._7_GG#I._Schutzbereich_2)
+  (Art. 7 IV 1 GG),[^41]
+  [Versammlungsfreiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Versammlungsfreiheit_-_Art._8_GG#II._Persönlicher_Schutzbereich)
+  (Art. 8 GG),[^42]
+  [Vereinigungs](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Vereinigungsfreiheit_-_Art._9_GG#II._Personeller_Schutzbereich)-[^43]
+  und Koalitionsfreiheit (Art. 9 I, III GG),
+  [Geheimnisschutz](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_der_Kommunikation_-_Art._10_GG#II._Persönlicher_Schutzbereich)
+  (Art. 10 GG),[^44] Freizügigkeit als
+  [Niederlassungsfreiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freizügigkeit_-_Art._11_GG#II._Persönlicher_Schutzbereich)
+
+> (Art. 11 I GG),[^45]
+> [Beruf](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Berufsfreiheit_-_Art._12_GG#2._Persönlicher_Schutzbereich)
+> (Art. 12 I GG),[^46]
+> [Eigentum](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#2._Persönlicher_Schutzbereich)[^47]
+> und [Recht, zu
+> erben](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#I._Schutzbereich_2)[^48]
+> (Art. 14 I GG), Petition (Art. 17 I GG),
+> [Rechtsweggarantie](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Rechtsschutz_-_Art._19_IV_GG#I._Jemand)
+> (Art. 19 IV 1 GG),[^49]
+> [Geschäftsraumschutz](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG#II._Persönlicher_Schutzbereich)
+> (Art. 13 I GG),[^50] Allgemeine Handlungsfreiheit (Art. 2 I GG).[^51]
+> Eine besonders wichtige Rolle spielen hierbei die so genannten
+> **Wirtschaftsgrundrechte**, darunter vor allem Berufsfreiheit und
+> Eigentumsgarantie.
+
+- Problematisch ist vor allem das allgemeine Persönlichkeitsrecht. Hier
+  muss zwischen den einzelnen Schutzdimensionen je nach ihrer
+  „Würdenähe"
+  [differenziert](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#II._Persönlicher_Schutzbereich)
+  werden.[^52]
+
+## B. Grundrechtsfähigkeit und -berechtigung juristischer Personen außerhalb von Art. 19 III GG
+
+Art. 19 III GG bezieht sich seinem Wortlaut und seiner Stellung nach
+ausdrücklich nur auf Art. 1--19 GG selbst, bezieht also die im Katalog
+des Art. 93 I Nr. 4a GG benannten „grundrechtsgleichen" Rechte nicht
+ein. Einige dieser Rechte, wie etwa das Wahlrecht, können juristischen
+Personen nicht zukommen, andere hingegen, vor allem die justiziellen
+Rechte, betreffen Verfahrensbeteiligte im Allgemeinen und damit auch
+juristische Personen. Hierzu hat sich eine eigenständige Rechtsprechung
+entwickelt, die -- im Gegensatz zu Art. 19 III GG -- nicht zwischen
+verschiedenen Typen von juristischen Personen differenziert, sondern nur
+auf die Fähigkeit, an **gerichtlichen Verfahren beteiligt** zu sein,
+abstellt.
+
+> **Beispiel:** Demnach sind inländische juristische Personen des
+> Privatrechts[^53] und des öffentlichen Rechts, etwa Bundesländer[^54]
+> oder Gemeinden[^55], sogar Behörden, soweit sie prozessfähig
+> sind,[^56] ausländische juristische Personen des Privatrechts,[^57]
+> auch wenn sie staatlich beherrscht werden,[^58] fähig, sich auf die in
+> den Art. 101 ff. GG enthaltenen Verfahrensrechte zu berufen.
+
+## C. Europäische und internationale Bezüge
+
+Die beiden europäischen Menschenrechtskataloge
+([[GRCh]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:juristischepersonen)
+und
+[[EMRK]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht))
+kennen keine dem Art. 19 III GG vergleichbare Vorschrift. Die GRCh
+erkennt die Grundrechtsfähigkeit juristischer Personen im tendenziell
+größeren Maße als das Grundgesetz an.[^59]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Bei der Frage, ob Grundrechte auch juristische Personen schützen, ist
+  zunächst zwischen Art. 19 III GG und den grundrechtsgleichen Rechten
+  zu unterscheiden.
+
+- Die Merkmale des Art. 19 III GG sind autonom aus der Verfassung zu
+  bestimmen.
+
+- Es gibt verschiedene Erklärungsansätze, *warum* auch juristische
+  Personen Grundrechtsschutz genießen. Sie führen in bestimmten
+  Detailfragen zu unterschiedlichen Ergebnissen.
+
+## Weiterführende Studienliteratur
+
+- [[Thomas Groß, Die expansive Anwendung der Grundrechte zugunsten von
+  Wirtschaftsunternehmen, KJ 2019, S.
+  76--91]{.underline}](https://doi.org/10.5771/0023-4834-2019-1-76)
+
+- [[Ulrike Pollin, „Arbeitsfreie Samstage", JA 2016, S.
+  272--278]{.underline}](https://beck-online.beck.de/Bcid/Y-300-Z-JA-B-2016-S-272-N-1)
+
+- [[Michael Denga, Referendarexamensklausur -- Europarecht:
+  Verfassungsrecht und Gesellschaftsrecht -- Umwandlung in Europa, JuS
+  2020, S.
+  247--](https://beck-online.beck.de/Bcid/Y-300-Z-JUS-B-2020-S-247-N-1)254]{.underline}
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+[^1]: Vgl. zu diesem Konzept [[Hannah Arendt, Es gibt nur ein einziges
+    Menschenrecht, Die Wandlung 1949, S. 754
+    (759)]{.underline}](http://www.hannaharendt.net/index.php/han/article/view/154/274).
+
+[^2]: Vgl. Groß, KJ 2019, 76.
+
+[^3]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 37.
+
+[^4]: [[Verordnung (EG) Nr. 2157/2001 v. 8.10.2001 über das Statut der
+    Europäischen Gesellschaft (SE), Abl. L 294, S. 1
+    ff.]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02001R2157-20130701&from=DE)
+
+[^5]: [[Verordnung (EG) Nr. 1453/2003 v. 22.7.2003 über das Statut der
+    Europäischen Genossenschaft (SCE), Abl. L 207, S. 1
+    ff.]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02003R1435-20030821)
+
+[^6]: [[Verordnung (EG) Nr. 1082/2006 v. 5.7.2006 über den Europäischen
+    Verbund für territoriale Zusammenarbeit (EVTZ), Abl. L 210, S. 19
+    ff.]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02006R1082-20140622)
+
+[^7]: [[Verordnung (EG) Nr. 2137/85 v. 25.7.1985 über die Europäische
+    Wirtschaftliche Interessenvereinigung, Abl. L 199, S. 1
+    ff.]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:31985R2137&from=DE)
+
+[^8]: Zuerst [[BVerfG, Beschl. v. 1.3.1967, Az.: 1 BvR 64/66 = BVerfGE
+    21, 207
+    (209).]{.underline}](https://www.servat.unibe.ch/dfr/bv021207.html#209)
+
+[^9]: [[BVerfG, Beschl. v. 27.12.2007, Az.: 1 BvR 853/06, Rn.
+    10.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/12/rk20071227_1bvr085306.html#abs10)
+
+[^10]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 83 m.w.N.
+
+[^11]: [[BVerfG, Beschl. v. 18.3.2009, Az.: 2 BvR 1036/08, Rn.
+    60.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/03/rk20090318_2bvr103608.html#abs60)
+
+[^12]: Holoubek, in: Schwarze/Becker/Hatje/Schoo, EU-Kommentar, 4. Aufl.
+    2019, Art. 18 AEUV Rn. 34 m.w.N.
+
+[^13]: [[BVerfG, Beschl. v. 19.7.2011, Az.: 1 BvR 1916/09, Rn.
+    75.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/07/rs20110719_1bvr191609.html#abs75)
+
+[^14]: [[Ebd., Rn.
+    72.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/07/rs20110719_1bvr191609.html#abs72)
+
+[^15]: [[Ebd., Rn.
+    81.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/07/rs20110719_1bvr191609.html#abs81)
+
+[^16]: [[Ebd., Rn.
+    78.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/07/rs20110719_1bvr191609.html#abs78)
+
+[^17]: [[BVerfG, 18.1.2002, Az.: 1 BvR 2284/95, Rn.
+    15.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/01/rk20020118_1bvr228495.html#abs15)
+
+[^18]: [[BVerfG, 4.11.2015, Az.: 2 BvR 282/13, Rn.
+    10]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/11/rk20151104_2bvr028213.html#abs10)
+    unter Verweis auf BVerfG, Beschl. v. 19.12.2007, Az.: 1 BvR 2157/07,
+    juris-Rn. 2, wo diese Frage allerdings explizit offengelassen worden
+    war.
+
+[^19]: [[BVerfG, Beschl. v. 2.5.1967, Az.: 1 BvR 578/63 = BVerfGE 21,
+    362
+    (369).]{.underline}](https://www.servat.unibe.ch/dfr/bv021362.html#369)
+
+[^20]: Siehe zur Wesensgehaltsgarantie Milas, § 7 A.II.3., in diesem
+    Lehrbuch.
+
+[^21]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 32 m.w.N.
+
+[^22]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 29 Fn. 5, merkt zu Recht an, dass diese Begrifflichkeit
+    Missverständnisse hervorrufen kann, weil auch die andere Ansicht
+    gelegentlich diesen Begriff verwendet.
+
+[^23]: Vgl. Schnapp, in: Merten/Papier, HbGR II, 2006, § 52 Rn. 22 ff.
+    m.w.N.
+
+[^24]: Tettinger, in: Merten/Papier, HbGR II, 2006, § 51 Rn. 53.
+
+[^25]: Vgl. [[BVerfG, Beschl. v. 8.7.1982, Az.: 2 BvR 1187/80 = BVerfGE
+    61, 82
+    (106).]{.underline}](https://www.servat.unibe.ch/dfr/bv061082.html#108)
+
+[^26]: Dazu Bettermann, NJW 1969, 1321 ff.
+
+[^27]: [[BVerfG, Beschl. v. 8.7.1982, Az.: 2 BvR 1187/80 = BVerfGE 61,
+    82.]{.underline}](https://www.servat.unibe.ch/dfr/bv061082.html)
+
+[^28]: Dagegen Schnapp, in: Merten/Papier, HbGR II, 2006, § 52 Rn. 29.
+
+[^29]: [[BVerfG, Beschl. v. 2.5.1967, Az.: 1 BvR 578/63 = BVerfGE 21,
+    362
+    (373).]{.underline}](https://www.servat.unibe.ch/dfr/bv021362.html#373)
+
+[^30]: [[BVerfG, Beschl. v. 16.1.1963, Az.: 1 BvR 316/60 = BVerfGE 15,
+    256
+    (262)]{.underline}](https://www.servat.unibe.ch/dfr/bv015256.html#262).
+
+[^31]: [[BVerfG, Urt. v. 18.5.1971, Az.: 2 BvF 1/68 u.a. = BVerfGE 31,
+    314
+    (322).]{.underline}](https://www.servat.unibe.ch/dfr/bv031314.html#322)
+
+[^32]: Vgl. Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19
+    Abs. 3 Rn. 49 f.
+
+[^33]: [[BVerfG, Beschl. v. 17.2.1965, Az.: 1 BvR 732/64 = BVerfGE 18,
+    385 (386
+    f.).]{.underline}](https://www.servat.unibe.ch/dfr/bv018385.html#386)
+
+[^34]: Hense, in: Epping/Hillgruber (Hrsg.), BeckOK GG, 45. Ed.
+    12.11.2020, Art. 33 Rn. 20.
+
+[^35]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 101 m.w.N.
+
+[^36]: Siehe dazu Macoun, § 19.1 A.III., in diesem Lehrbuch.
+
+[^37]: Siehe dazu Gerbig, § 22.1 A.I.2., in diesem Lehrbuch.
+
+[^38]: Siehe dazu Wienfort, § 20.1 A.II. (Meinungsfreiheit) und Knuth,
+    § 20.2 B. I. 1. b) (Pressefreiheit)/2. b) (Rundfunkfreiheit), in
+    diesem Lehrbuch.
+
+[^39]: Siehe dazu Kohal, § 23.2 A.II., in diesem Lehrbuch.
+
+[^40]: Siehe dazu Kohal, § 23.1 A.II., in diesem Lehrbuch.
+
+[^41]: Siehe dazu Kahl, § 22.3 C.I., in diesem Lehrbuch.
+
+[^42]: Siehe dazu Goldberg/González Hauck, § 20.3 A. II., in diesem
+    Lehrbuch.
+
+[^43]: Siehe dazu Knuth, § 20.4 A.II., in diesem Lehrbuch.
+
+[^44]: Siehe dazu Petras, § 24.1 A.II., in diesem Lehrbuch.
+
+[^45]: Siehe dazu Jandl, § 25.2 A.II., in diesem Lehrbuch.
+
+[^46]: Siehe dazu Goldberg,§ 21.2 A.I.2., in diesem Lehrbuch.
+
+[^47]: Siehe dazu Eisentraut, § 21.1 A.I.2., in diesem Lehrbuch.
+
+[^48]: Siehe dazu Eisentraut, § 21.1 B.I., in diesem Lehrbuch.
+
+[^49]: Siehe dazu Hahn, § 26.1 A.I., in diesem Lehrbuch.
+
+[^50]: Siehe dazu Kohal, § 24.2 A.II., in diesem Lehrbuch
+
+[^51]: Remmert, in: Maunz/Dürig, GG, 94. EL Januar 2021, Art. 19 Abs. 3
+    Rn. 102 f. m.w.N.
+
+[^52]: Siehe dazu Valentiner, § 18.2 A.II., in diesem Lehrbuch.
+
+[^53]: [[BVerfG, Beschl. v. 26.2.1954, Az.: 1 BvR 537/53 = BVerfGE 3,
+    349
+    (363).]{.underline}](https://www.servat.unibe.ch/dfr/bv003359.html#363)
+
+[^54]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 134/56 = BVerfGE 6, 45
+    (49).]{.underline}](https://www.servat.unibe.ch/dfr/bv006045.html#049)
+
+[^55]: [[BVerfG, Beschl. v. 8.7.1982, Az.: 2 BvR 1187/80 = BVerfGE 61,
+    82
+    (104).]{.underline}](https://www.servat.unibe.ch/dfr/bv061082.html#104)
+
+[^56]: [[BVerfG, Beschl. v. 3.10.1963, Az.: 2 BvR 4/60 = BVerfGE 13, 132
+    (139)]{.underline}](https://www.servat.unibe.ch/dfr/bv013132.html#139).
+
+[^57]: [[BVerfG, Beschl. v. 7.4.1965, Az.: 2 BvR 227/64 = BVerfGE 18,
+    441
+    (447).]{.underline}](https://servat.unibe.ch/dfr/bv018441.html#447)
+
+[^58]: [[BVerfG, Beschl. v. 12.4.1983, Az.: 2 BvR 678/81 u.a. = BVerfGE
+    64, 1
+    (11).]{.underline}](https://servat.unibe.ch/dfr/bv064001.html#011)
+
+[^59]: Siehe zur Grundrechtsfähigkeit/-berechtigung juristischer
+    Personen unter der GRCh Brade/Ramson, § 14 A.IV.1.a), in diesem
+    Lehrbuch.

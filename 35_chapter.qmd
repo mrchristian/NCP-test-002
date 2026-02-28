@@ -1,0 +1,1115 @@
+# § 26.2 Verfahrensgrundrechte vor Gericht -- Art. 101-103 GG
+
+**Autor:** [[Alexander
+Brade]{.underline}](https://de.wikibooks.org/wiki/Benutzer:BradeAlexander)
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung),
+> [[Prüfungsstruktur
+> Freiheitsgrundrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+>
+> **Lernziel:** Besonderheiten der Justizgrundrechte verstehen und
+> anwenden können
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+[https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Art. 101 und 103 GG enthalten [[grundrechtsgleiche
+Gewährleistungen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:grundrechtsgleich),
+die zentrale rechtsstaatliche Grundsätze hinsichtlich des gerichtlichen
+Verfahrens aufstellen. Im Einzelnen handelt es sich um das Recht auf den
+gesetzlichen Richter (Art. 101 I 2 GG), den Anspruch auf rechtliches
+Gehör (Art. 103 I GG), den Grundsatz „nulla poena sine lege" (Art. 103
+II GG) sowie das Verbot der Doppelbestrafung im Sinne des Art. 103 III
+GG.
+
+## A. Gesetzlicher Richter (Art. 101 I 2 GG)
+
+Art. 101 I 2 GG schreibt vor, dass niemand seinem gesetzlichen Richter
+entzogen werden darf. Verbürgt ist damit ein
+verfassungsbeschwerdefähiges Recht, das in einem Rechtsstaat von
+entscheidender Bedeutung ist.
+
+### I. Einführung
+
+Art. 101 GG ist einheitlich zu lesen: Das Verbot von Ausnahmegerichten
+in Art. 101 I 1 GG konkretisiert ebenso wie dessen Absatz 2 die Garantie
+des gesetzlichen Richters.[^1] Das hat zur Folge, dass ein Verstoß gegen
+Art. 101 I 2 GG auch dann vorliegt, wenn ein Ausnahmegericht oder ein
+Gericht für ein besonderes Sachgebiet (zum Beispiel Disziplinargerichte
+und Berufsgerichte), das dazu nicht durch Gesetz legitimiert war, die
+betreffende Entscheidung gefällt hat.[^2]
+
+**Klausurtaktik**
+
+In der Klausur spielt Art. 101 I 1, II GG keine Rolle; es kommt allein
+auf Art. 101 I 2 GG an.
+
+### II. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Art. 101 I 2 GG gewährt nicht nur das Recht auf den -- im Gesetzeswege
+bestimmten -- zuständigen Richter, sondern auch das Recht auf einen
+Richter, der in jeder Hinsicht den Anforderungen des Grundgesetzes
+entspricht.
+
+##### a) Begriff des Richters
+
+Richter im Sinne des Art. 101 I 2 GG ist jede:r staatliche:r Richter:in,
+d.h. alle Personen, die einem **staatlichen** Gericht angehören,
+unabhängig davon, ob es sich um Berufs- oder Laienrichter:innen
+handelt;[^3] staatlicher Richter ist aufgrund seiner funktionellen
+Verschränkung mit der deutschen Gerichtsbarkeit auch der EuGH und damit
+seine Richterinnen und Richter[^4]. Ausgenommen sind lediglich
+Richter:innen, die an privaten Gerichten wie zum Beispiel
+Schiedsgerichten gemäß [§§ 1025 ff.
+ZPO](https://www.gesetze-im-internet.de/zpo/__1025.html) oder
+Parteischiedsgerichten im Sinne des [§ 14
+ParteiG](https://www.gesetze-im-internet.de/partg/__14.html) tätig sind.
+
+##### b) Gesetzliche Zuständigkeit
+
+Art. 101 I 2 GG verlangt, dass die Zuständigkeit des:der Richters:in für
+einen **konkreten Fall im Voraus** „möglichst eindeutig"[^5] festgelegt
+ist. Das muss nicht zwangsläufig in Form eines Parlamentsgesetzes
+geschehen; „gesetzlich" bedeutet in Rechtssätzen. Lediglich die
+„fundamentalen Zuständigkeitsregeln"[^6], die sich heute im
+Gerichtsverfassungsgesetz (GVG) und den verschiedenen Prozessgesetzen
+(StPO, VwGO, ZPO, etc.) finden,[^7] bedürfen nach der
+[[Wesentlichkeitslehre]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Wesentlichkeitslehre)
+formeller Gesetze, die dann im Satzungswege, zum Beispiel durch
+gerichtsinterne Geschäftsverteilungspläne, konkretisiert werden.[^8]
+
+**Weiterführendes Wissen**
+
+Das einschränkende Merkmal „möglichst eindeutig" findet keine Stütze in
+Art. 101 I 2 GG. Insoweit heißt es zu Recht: „Das Grundgesetz hat die
+Abwägung zwischen Genauigkeit und Praktikabilitätserfordernissen gerade
+nicht dem einfachen Gesetzgeber überlassen wollen, sondern verlangt von
+diesem \[\...\] das Höchstmaß an Eindeutigkeit, das sich
+gesetzestechnisch erzielen lässt."[^9] Zurückhaltung zu üben ist daher
+bei der gesetzlichen Einräumung von Mehrfachzuständigkeiten sowie bei
+der Verwendung unbestimmter Rechtsbegriffe in Zuständigkeitsnormen.
+
+##### c) Unabhängigkeit und Unparteilichkeit
+
+„Ungesetzlich" im Sinne des Art. 101 I 2 GG ist auch der:die Richter:in,
+dessen:deren Unabhängigkeit und Unparteilichkeit nicht gewährleistet
+erscheint.[^10] Es muss deshalb sichergestellt sein, dass der:die
+Richter:in **sachlich und persönlich unabhängig** agieren kann, Art. 97
+GG. Dazu gehört, dass er:sie einem Weisungsrecht nicht unterliegt und
+dass seine:ihre grundsätzliche Unabsetzbarkeit und Unversetzbarkeit
+gewährleistet ist,[^11] nicht aber, dass er:sie hinreichend vor
+Überlastung geschützt ist[^12].
+
+**Weiterführendes Wissen**
+
+Nicht gegen Art. 101 I 2 GG verstoße der Einsatz von
+Lebenszeitbeamt:innen als Richter:innen auf Zeit (§§ 17 Nr. 3, 18
+VwGO).[^13] Das überzeugt nicht: Dem:der Richter:in auf Zeit fehlt die
+von Art. 92 GG vorausgesetzte Neutralität objektiv deshalb, weil er:sie
+wegen des planmäßigen Wiederauflebens des Beamtenstatus nach Beendigung
+des Richterverhältnisses mehr als unvermeidbar dem Einflussbereich der
+Exekutive unterliegt, über deren Akte er:sie als Verwaltungsrichter:in
+zu urteilen hat.[^14]
+
+#### 2. Persönlicher Schutzbereich
+
+Das Recht auf den gesetzlichen Richter ist ein Jedermannsrecht. Ihm
+unterfallen daher alle natürlichen Personen, juristische Personen -- sei
+es des In- oder Auslands[^15] -- sowie juristische Personen des
+öffentlichen Rechts.[^16] Das hat den Grund, dass die juristische Person
+des öffentlichen Rechts der Justizgewalt in einem Gerichtsverfahren
+genauso unterworfen ist wie jede andere natürliche oder juristische
+Person.[^17]
+
+### III. Eingriff
+
+Der Eingriff liegt in der „Entziehung" des gesetzlichen Richters, sei
+es, dass dieser daran gehindert wird, eine Sache zu verhandeln und/oder
+darüber zu entscheiden.[^18] Entzogen werden kann der gesetzliche
+Richter zunächst durch die Legislative; Zweifel werfen daher
+Gesetzesnormen auf, die statt der Festlegung einer einzigen
+Zuständigkeit Mehrfachzuordnungen erlauben (vgl. §§ 7 ff. StPO).[^19]
+
+Eingriffe seitens der Exekutive sind zwar prinzipiell ebenfalls denkbar
+(zum Beispiel Auflösung eines gerichtlichen Spruchkörpers per Erlass
+eines Justizministers[^20]), gehören aber inzwischen der Vergangenheit
+an.
+
+Im Zentrum stehen daher Eingriffe durch die Gerichtsbarkeit selbst (etwa
+betreffend die Besetzung des erkennenden Gerichts oder die Handhabung
+von Vorlagepflichten).[^21] Insoweit übt das BVerfG seine
+Gerichtsbarkeit indes zurückhaltend aus: Einen Eingriff in Art. 101 I 2
+GG nimmt es nur dann an, wenn sich die Entscheidung des Gerichts bei der
+Auslegung und Anwendung einer Zuständigkeitsnorm so weit von dem sie
+beherrschenden Grundsatz des gesetzlichen Richters entfernt, dass sie
+nicht mehr zu rechtfertigen, offensichtlich unhaltbar oder gar ohne
+Bezug auf die maßgebliche Norm ist.[^22] Die willkürfreie, lediglich
+fehlerhafte Anwendung von Verfahrensrecht (sogenannter „error in
+procedendo"), stelle demgegenüber noch keinen Verstoß gegen Art. 101 I 2
+GG dar.[^23] Diesen Vorgaben ist auch bei der Prüfung von
+gerichtsorganisatorischen Maßnahmen, namentlich bei der Aufstellung von
+Geschäftsverteilungsplänen, Rechnung zu tragen. Diese müssen die
+Zuständigkeitsverteilung schriftlich im Voraus nach objektiven Kriterien
+regeln; Raum für Ermessen etwa seitens der Gerichtspräsidien ist
+insoweit nach hier vertretener Auffassung nicht.[^24]
+
+**Examenswissen**
+
+Da der EuGH gesetzlicher Richter im Sinne des Art. 101 I 2 GG ist, kann
+auch eine Verletzung der unionsrechtlichen Vorlagepflicht des Art. 267
+III AEUV zugleich einen Verstoß gegen Art. 101 I 2 GG darstellen. Das
+BVerfG beschränkt sich insoweit aber (erneut) auf eine bloße
+Willkürkontrolle und hat dazu drei Fallgruppen entwickelt, die auch in
+der (Examens-)Klausur beherrscht werden müssen und jeweils einen Verstoß
+gegen Art. 101 I 2 GG darstellen:
+
+- 1\. Grundsätzliche Verkennung der Vorlagepflicht trotz ersichtlich
+  entscheidungserheblicher unionsrechtlicher Fragestellung
+
+- 2\. Bewusstes Abweichen von der Rechtsprechung des EuGH ohne
+  Vorlagebereitschaft („Wir wissen es besser und lassen uns vom EuGH
+  nichts sagen".[^25])
+
+- 3\. Unvollständigkeit der Rechtsprechung des EuGH, wobei die
+  Rechtslage weder von vornherein eindeutig („acte clair") erscheint,
+  noch durch die Rechtsprechung des EuGH in einer Weise geklärt ist, die
+  keinen vernünftigen Zweifel offenlässt („acte éclairé").[^26]
+
+**Weiterführendes Wissen**
+
+Insbesondere diese dritte Konstellation begegnet gewissen Vorbehalten,
+da sie von der -- parallelen -- Rechtsprechung des EuGH[^27]
+entscheidend abweicht: Das BVerfG verneint einen Verstoß gegen die
+Vorlagepflicht bereits dann, wenn das letztinstanzliche Gericht die
+entscheidungserhebliche Frage in zumindest vertretbarer Weise
+beantwortet hat (also unabhängig von gegebenenfalls existierenden
+Gegenstimmen etwa im Schrifttum).[^28] Der EuGH geht demgegenüber --
+überzeugend -- davon aus, dass eine Verletzung der Vorlagepflicht
+bereits dann vorliegt, wenn das betreffende Gericht eine
+unionsrechtliche Frage nicht vorlegt, die der EuGH bisher nicht geklärt
+hat und zu der unterschiedliche Auffassungen überhaupt vertretbar
+erscheinen (also unter Berücksichtigung eventueller Gegenstimmen).[^29]
+
+### IV. Rechtfertigung
+
+Art. 101 I 2 GG ist nach seinem Wortlaut („niemand darf") keiner
+verfassungsrechtlichen Rechtfertigung zugänglich. Verkürzungen des
+Schutzbereichs sind daher stets unzulässig, soweit sie die
+Eingriffsschwelle überschreiten.[^30]
+
+## B. Rechtliches Gehör (Art. 103 I GG)
+
+Auch Art. 103 I GG enthält ein grundrechtsgleiches Recht, das mit der
+Verfassungsbeschwerde gemäß Art. 93 I Nr. 4a GG geltend gemacht werden
+kann. Danach hat jedermann vor Gericht Anspruch auf rechtliches Gehör.
+
+### I. Einführung
+
+Der Grundsatz des rechtlichen Gehörs ist eine Folgerung aus dem
+Rechtsstaatsgedanken für das Gebiet des gerichtlichen Verfahrens. Die
+Vorschrift gilt daher für alle Formen (staatlicher) Gerichtsbarkeit im
+Sinne von Art. 92 GG und für alle Instanzen, nicht hingegen für das
+Verwaltungsverfahren, bei dem sich das Recht auf Anhörung aber zum
+Beispiel aus dem Rechtsstaatsprinzip oder der Menschenwürdegarantie
+ergeben kann.[^31] Art. 103 I GG gewährleistet, dass der:die Einzelne
+nicht bloßes Objekt eines gerichtlichen Verfahrens ist, sondern vor
+einer seine:ihre Rechte betreffenden Entscheidung **zu Wort kommen** und
+so auf das Verfahren sowie dessen Ergebnis Einfluss nehmen kann.[^32]
+
+**Weiterführendes Wissen**
+
+Inzwischen ist durch das BVerfG geklärt, dass Art. 103 I GG auch die
+Gerichte selbst bindet.[^33] Der Gesetzgeber war daher gehalten, mit der
+Anhörungsrüge (vgl. zum Beispiel § 152a VwGO) ein Instrumentarium zu
+etablieren, dass es den (Fach-)Gerichten erlaubt, Gehörsverstößen selbst
+abzuhelfen, ohne dass BVerfG einschalten zu müssen.[^34]
+
+### II. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Zu diesem Zweck sind drei „Verwirklichungsstufen" des Anspruchs auf
+rechtliches Gehör zu unterscheiden: das Recht auf Information, das Recht
+auf Äußerung und das Recht auf Berücksichtigung.[^35]
+
+##### a) Recht auf Information
+
+Zunächst müssen alle Parteien über alles, was im jeweiligen Verfahren
+für die Rechtsfindung von Bedeutung ist, von Seiten des Gerichts her
+informiert sein. Dazu gehört, sich Kenntnis zum Beispiel über die
+Äußerungen der Gegenseite,[^36] von Amts wegen eingeführte Tatsachen und
+Beweismittel[^37] (zum Beispiel gerichtlicher Sachverständiger) sowie
+das wesentliche prozessuale Geschehen und die vom Gericht beabsichtigte
+Verfahrensweise (zum Beispiel Änderung in der Besetzung des
+Gerichts[^38]) zu verschaffen.
+
+##### b) Recht auf Äußerung
+
+Der Anspruch auf rechtliches Gehör gewährleistet den
+Verfahrensbeteiligten außerdem das Recht, sich nicht nur zu dem der
+Entscheidung zugrunde liegenden Sachverhalt, sondern auch zur Rechtslage
+zu äußern.[^39] Das Recht bezieht sich lediglich auf die Eröffnung der
+Gelegenheit zur Äußerung, verpflichtet die Beteiligten aber nicht, von
+diesem Recht Gebrauch zu machen.[^40]
+
+> **Beispiel:** Es steht den Äußerungsberechtigten daher frei zu
+> entscheiden, ob sie Beweisanträge zur Sache stellen oder Ausführungen
+> zur Rechtslage machen wollen.
+
+##### c) Recht auf Berücksichtigung
+
+Dem Gericht obliegt es, die Ausführungen der nach Art. 103 I GG
+Äußerungsberechtigten zur Kenntnis zu nehmen und in Erwägung zu ziehen,
+sie also angemessen zu berücksichtigen.[^41] Voraussetzung dafür ist,
+dass die Richter stets präsent, aufnahmefähig und aufnahmebereit sind
+(sie dürfen nicht einschlafen!). Schließlich richtet sich der Anspruch
+aus Art. 103 I GG darauf, dass das Gericht im Rahmen seiner
+Entscheidungsbegründung auf den wesentlichen Parteivortrag eingeht; für
+die Entscheidung des Streitfalls (rechtlich und tatsächlich)
+Unerhebliches kann außen vor bleiben. Auch besteht grundsätzlich keine
+aktive Informationspflicht im Vorfeld der zu treffenden Entscheidung,
+etwa zu der vom Gericht für richtig erachteten Rechtsauffassung.[^42]
+
+#### 2. Persönlicher Schutzbereich
+
+Art. 103 I GG gewährleistet nach seinem Wortlaut „jedermann" Anspruch
+auf rechtliches Gehör. Sein Schutzbereich ist nicht auf natürliche
+Personen beschränkt, sondern erfasst wie schon Art. 101 I 2 GG
+„jede\[n\], der an einem gerichtlichen Verfahren als Partei oder in
+ähnlicher Stellung beteiligt ist oder unmittelbar rechtlich von dem
+Verfahren betroffen wird"[^43]. Zu diesem Personenkreis gehören neben
+inländischen und -- über Art. 19 III GG hinausgehend -- ausländischen
+juristischen Personen[^44] auch juristische Personen des öffentlichen
+Rechts, und zwar unabhängig von ihrer sonstigen, gegebenenfalls
+fehlenden Grundrechtsfähigkeit.[^45]
+
+### III. Eingriff
+
+Eingriffe sind alle Beeinträchtigungen des rechtlichen Gehörs, auf denen
+eine Entscheidung **beruht**, bei denen also nicht ausgeschlossen werden
+kann, dass die Entscheidung bei ordnungsgemäßer Anhörung anders
+ausgefallen wäre.[^46]
+
+> **Beispiel:** Versäumt es das Gericht, der beklagten Partei ein vor
+> Prozessbeginn seitens der Klägerpartei eingeholtes
+> Sachverständigengutachten zur Kenntnis zu bringen, liegt darin keine
+> Verletzung des rechtlichen Gehörs, soweit das Gutachten einen anderen
+> Gegenstand hat und sich das Gericht bei seiner Entscheidung nicht
+> darauf stützt.
+
+Nicht um einen Eingriff handelt es sich außerdem dann, wenn ein zunächst
+unterbliebenes rechtliches Gehör in demselben Verfahren (u.U. erst in
+der Rechtsmittelinstanz) nachgeholt und damit geheilt werden kann.[^47]
+
+### IV. Rechtfertigung
+
+Art. 103 I GG enthält keinen geschriebenen Gesetzesvorbehalt. Daher ist
+die verfassungsrechtliche Rechtfertigung allenfalls durch kollidierendes
+Verfassungsrecht denkbar; in Erwägung zu ziehen sind dabei vor allem die
+Belange der **Rechtssicherheit** und der Funktionsfähigkeit der
+Rechtspflege**.**[^48]
+
+> **Beispiel Nr. 1:** Es ist nicht zu beanstanden, dass der Gesetzgeber
+> den Zugang zu den Gerichten an Form- und Fristerfordernisse geknüpft
+> hat, solange diese den Rechtsschutz nicht unzumutbar erschweren.[^49]
+> Insbesondere dürfen die Anforderungen an die Wiedereinsetzung in den
+> vorigen Stand nicht überspannt werden.[^50]
+>
+> **Beispiel Nr. 2:** Geheimhaltungsinteressen, wie der
+> verfassungsrechtliche Schutz von Betriebsgeheimnissen können
+> Einschränkungen des Rechts auf Information in Einzelfällen
+> rechtfertigen;[^51] im Strafprozess kommt diese Ausnahme aber nicht
+> zur Anwendung[^52].
+
+**Klausurtaktik**
+
+In der Klausur spielt Art. 103 I GG eine ungleich geringere Rolle als in
+der Rechtspraxis. Werden Ausführungen zum rechtlichen Gehör
+ausnahmsweise erwartet, ist erstens zu beachten, dass der Gesetzgeber
+den mit Art. 103 I GG kollidierenden Belangen von Verfassungsrang
+bereits auf einfachgesetzlicher Ebene Rechnung zu tragen hat; insoweit
+kann sich dann „nur" noch die Frage der verfassungskonformen Auslegung
+dieser Regelungen stellen. Zweitens ist darauf zu achten, dass nicht
+jeder Verfahrensverstoß zugleich einen Eingriff in Art. 103 I GG
+darstellt. Maßgeblich ist die Verletzung spezifischen Verfassungsrechts.
+Eine Verfassungsbeschwerde wird nur dann Erfolg haben, wenn der Verstoß
+offensichtlich ist, ein besonders intensiver Grundrechtsverstoß vorliegt
+oder die Bedeutung des Prozessgrundrechts aus Art. 103 I GG
+grundsätzlich verkannt worden ist.[^53]
+
+## C. Nulla poena sine lege (Art. 103 II GG)
+
+Art. 103 II GG konkretisiert das Demokratie- und das Rechtsstaatsprinzip
+im Bereich der staatlichen Strafgewalt. Danach kann eine Tat nur
+bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor
+die Tat begangen wurde.
+
+### I. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Der Grundsatz „nulla poena sine lege" umfasst im Einzelnen das an den
+Gesetzgeber gerichtete Prinzip der Gesetzesbestimmtheit der Strafe, d.h.
+das Gesetzlichkeitsprinzip und das Bestimmtheitsgebot, das
+Rückwirkungsverbot sowie das an die Rechtsprechung gerichtete
+Analogieverbot.[^54]
+
+##### a) Begriff der Strafe
+
+Das BVerfG versteht unter Strafen staatliche Sanktionen, „die eine
+missbilligende hoheitliche Reaktion auf ein rechtswidriges, schuldhaftes
+Verhalten darstellen und wegen dieses Verhaltens ein Übel verhängen, das
+dem **Schuldausgleich** dient".[^55] Der Begriff ist demnach nicht auf
+Kriminalstrafen beschränkt; erfasst sein können auch Sanktionen im
+Ordnungswidrigkeitenrecht[^56] sowie im Disziplinar- und
+Standesrecht[^57], wobei die Bindung an die aus Art. 103 II GG folgenden
+Gewährleistungen dann weniger streng ausfallen soll[^58]. Von vornherein
+aus dem Anwendungsbereich heraus fallen nach der Rechtsprechung des
+BVerfG dagegen Sanktionen präventiven Charakters, namentlich Maßregeln
+der Besserung und Sicherung wie zum Beispiel die Sicherungsverwahrung
+oder die Therapieunterbringung.[^59]
+
+**Weiterführendes Wissen**
+
+Dass sich die Rechtsprechung -- im Unterschied zu Art. 103 III GG --
+bereits von einer streng formalistischen Sichtweise verabschiedet hat
+und deshalb eher dazu bereit scheint, auch Maßnahmen zu erfassen, die
+keine Strafe im engen Sinne darstellen, sondern „lediglich" wie eine
+Strafe wirken, ist zu begrüßen. Dabei darf man aber nicht stehenbleiben:
+Es ist zum Beispiel wenig konsequent, einerseits den Begriff der Strafe
+auszudehnen und andererseits den eigentlichen Garantiegehalt des Art.
+103 II GG, das Bestimmtheitsgebot, für derartige strafähnliche Maßnahmen
+enger zu verstehen. Auch ist die Einordnung der Maßregeln der Besserung
+und Sicherung kritisch zu hinterfragen: Der EGMR hat für den Fall der
+Sicherungsverwahrung überzeugend herausgearbeitet, dass sich die Zwecke
+staatlichen Strafens teilweise überschneiden können und insbesondere
+nicht auf den Aspekt des Schuldausgleichs beschränkt sind. Zudem enthält
+die Maßregel der Sicherungsverwahrung, ungeachtet des Ziels der
+Vorbeugung, „eindeutig ein Element der Abschreckung".[^60]
+
+##### b) Gesetzlichkeitsprinzip
+
+Art. 103 II GG enthält zunächst einen Gesetzesvorbehalt für das
+Strafrecht. „Gesetz" meint dabei grundsätzlich ein Parlamentsgesetz, das
+die Strafbarkeit eines Verhaltens und die mögliche Strafe regelt.[^61]
+Das schließt allerdings -- im Unterschied zu Art. 104 I GG -- nicht aus,
+dass das -- strafbarkeitsbegründende -- förmliche Gesetz durch
+Rechtsverordnung oder Satzung näher spezifiziert wird.[^62]
+
+**Weiterführendes Wissen**
+
+Auch Verweisungen zur Ausfüllung von sogenannten
+**Blankettstraftatbeständen** auf unionsrechtliche Rechtsakte sind durch
+Art. 103 II GG nicht per se ausgeschlossen. Das Blankettstrafgesetz muss
+allerdings hinreichend klar erkennen lassen, worauf sich die Verweisung
+bezieht.[^63] Dazu gehört, dass die Blankettstrafnorm die Regelungen,
+die zu ihrer Ausfüllung in Betracht kommen und die dann durch sie
+bewehrt werden, sowie deren möglichen Inhalt und Gegenstand genügend
+deutlich bezeichnet und abgrenzt.[^64]
+
+##### c) Bestimmtheitsgebot
+
+Das
+[[Bestimmtheitsgebot]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Bestimmtheit)
+verpflichtet den Gesetzgeber, die Straftatbestände so genau zu fassen,
+dass die Bürger:innen in der Lage sind, ihr Verhalten danach
+einzurichten.[^65] Dies schließt die Verwendung von unbestimmten
+Rechtsbegriffen nicht aus, wobei die Rechtsprechung tendenziell
+großzügig agiert.
+
+> **Beispiel:** Das BVerfG hat selbst den äußerst weit gefassten
+> Straftatbestand der Untreue ([§ 266
+> StGB](https://www.gesetze-im-internet.de/stgb/__266.html)) nicht
+> beanstandet: Denn diese Strafnorm lasse das zu schützende Rechtsgut
+> (das Vermögen) ebenso klar erkennen wie die besonderen Gefahren, vor
+> denen der Gesetzgeber das Vermögen mit Hilfe des Tatbestandes bewahren
+> wolle. Der Untreuetatbestand stehe außerdem einer konkretisierenden
+> Auslegung nicht entgegen, die die Rechtsprechung in langjähriger
+> Praxis umgesetzt und die sich in ihrer tatbestandsbegrenzenden
+> Funktion grundsätzlich als tragfähig erwiesen habe.[^66]
+
+##### d) Rückwirkungsverbot
+
+Für das Strafrecht gilt ein striktes Rückwirkungsverbot, das über die
+insoweit aus dem Rechtsstaatsprinzip folgenden Beschränkungen zugunsten
+des Vertrauensschutzes (Stichwort: echte vs. unechte Rückwirkung) der
+Betroffenen hinausgeht.[^67] Art. 103 II GG verbietet also, jemanden auf
+Grund eines Gesetzes zu bestrafen, das zur Zeit der Tat noch nicht in
+Kraft war bzw. jemanden schärfer zu bestrafen, als zur Zeit der Tat
+gesetzlich bestimmt war.[^68]
+
+##### e) Analogieverbot
+
+Dadurch, dass Art. 103 II GG vorsieht, dass die Strafbarkeit durch ein
+geschriebenes Gesetz bestimmt sein muss, ist eine gewohnheitsrechtlich
+begründete Strafbarkeit ausgeschlossen. Ebenso scheidet eine
+strafbarkeitsbegründende Analogie zulasten des Täters aus; damit ist
+jede Rechtsanwendung gemeint, die -- tatbestandsausweitend -- über den
+Inhalt einer gesetzlichen Sanktionsnorm hinausgeht, wobei der Wortlaut
+als äußerste Grenze zulässiger richterlicher Interpretation aus der
+Sicht der Normadressat:innen zu bestimmen ist.[^69]
+
+> **Beispiel:** Gegen das Analogieverbot verstößt der von der
+> Rechtsprechung zu [§ 240
+> StGB](https://www.gesetze-im-internet.de/stgb/__240.html) entwickelte
+> „erweiterte" Gewaltbegriff, der bei dem:der Täter:in keinen
+> körperlichen Kraftaufwand und beim Opfer keine körperliche
+> Krafteinwirkung verlangt, sondern psychischen Zwang genügen
+> lässt.[^70]
+
+#### 2. Persönlicher Schutzbereich
+
+Wie Art. 103 I GG gilt dessen Abs. 2 für „jedermann", mithin auch für
+juristische Personen, soweit diese von Strafsanktionen im Sinne des Art.
+103 II GG betroffen sein können.[^71]
+
+### II. Eingriff
+
+Soweit die Legislative oder die Judikative hinter dem eben beschriebenen
+Schutzgehalt zurückbleiben, liegt ein Eingriff vor.[^72]
+
+### III. Rechtfertigung
+
+Art. 103 II GG sieht keinen
+[[Gesetzesvorbehalt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#Anker:Einschränkbarkeit)
+vor und ist nach der Rechtsprechung auch keiner Einschränkung durch
+kollidierendes Verfassungsrecht zugänglich.[^73] Daher führen Eingriffe
+in Art. 103 II GG stets zu seiner Verletzung. Das leuchtet auch ein, da
+Art. 103 II GG sonst keinen über den in einem Rechtsstaat ohnehin zu
+beachtenden Geboten, namentlich dem Rückwirkungsverbot, dem
+Willkürverbot, dem Gebot der Normenklarheit und Normenbestimmtheit und
+der Wesentlichkeitslehre hinausgehenden Inhalt hätte.
+
+## D. Ne bis in idem (Art. 103 III GG)
+
+Der Grundsatz „ne bis in idem" im Sinne des Art. 103 III GG zählt
+ebenfalls zu den Justizgrundrechten. Er verbietet die mehrmalige
+Bestrafung einer Person wegen derselben Tat auf Grund der allgemeinen
+Strafgesetze.
+
+### I. Einführung
+
+Der Gehalt des Art. 103 III GG lässt sich in drei Bedeutungsebenen
+abschichten[^74]: Dazu zählt erstens das Verbot erneuter Bestrafung nach
+Ausschöpfung des Unrechts- und Schuldgehalts. Insoweit dient Art. 103
+III GG in erster Linie der **Freiheit und Würde** des Betroffenen, wobei
+es wegen dieser speziellen Regelung keines Rückgriffs auf das in Art. 1
+I GG verankerte Schuldprinzip sowie den Verhältnismäßigkeitsgrundsatz
+bedarf. Demgegenüber wurzeln das ebenfalls in Art. 103 III GG enthaltene
+Verbot erneuter Bestrafung innerhalb des Unrechts- und Schuldgehalts der
+Tat in Form eines „Nachschlags" sowie das Verbot erneuter
+Strafverfolgung nach einem Freispruch in dem Gedanken der
+Rechtssicherheit, der insofern Vorrang vor der materiellen Gerechtigkeit
+(verstanden als Gebot ewiger Wahrheitserforschung) genießt[^75]. Es ist
+daher -- vorbehaltlich der Möglichkeit der Wiederaufnahme --
+hinzunehmen, wenn Straftäter irrig freigesprochen wurden oder eine zu
+milde Strafe erhalten haben.[^76]
+
+### II. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Im Rahmen des (sachlichen) Schutzbereichs ist insbesondere zu klären,
+was mit einer „Bestrafung auf Grund der allgemeinen Strafgesetze" und
+mit dem (verfassungsrechtlichen) Tatbegriff gemeint ist.
+
+##### a) „Allgemeine Strafgesetze\"
+
+Art. 103 III GG beschränkt das Verbot der Doppelbestrafung auf die
+allgemeinen Strafgesetze. Damit ist wie bei Art. 103 II GG in erster
+Linie das Kriminalstrafrecht -- sei es in Gestalt des Kern- der des
+Nebenstrafrechts -- gemeint.[^77] Im Übrigen wird der Begriff des
+Strafgesetzes aber enger als bei Art. 103 II GG verstanden, da dessen
+Absatz 3 von seiner Formulierung her auf „**allgemeine** Strafgesetze"
+begrenzt ist. Mit Rücksicht auf die Mütter und Väter des Grundgesetzes,
+die darunter „das eigentliche Strafrecht"[^78] verstanden, sollen also
+zum Beispiel Sanktionen aufgrund des Disziplinarrechts[^79], des
+Berufsrechts, gerichtliche Ordnungsmaßnahmen sowie
+verwaltungsbehördliche Maßnahmen, die aus Anlass strafbaren Verhaltens
+verhängt werden,[^80] von Art. 103 III GG nicht erfasst werden.
+Unklarheiten bestehen hinsichtlich des Ordnungswidrigkeitenrechts: So
+häufen sich in jüngerer Zeit die Stimmen, Art. 103 III GG insoweit
+zumindest analog anzuwenden.[^81]
+
+**Weiterführendes Wissen**
+
+Ob sich diese -- ausgesprochen enge -- Sichtweise aufrechterhalten
+lässt, ist zweifelhaft. Namentlich die Rechtsprechung des EuGH zur
+Parallelnorm des Art. 50 GRCh erfasst auch Ordnungswidrigkeiten und
+andere Verwaltungsmaßnahmen mit **strafähnlichem** Charakter.[^82] Es
+wäre auch im Sinne der Idee effektiven Grundrechtsschutzes auf eine rein
+formale Abgrenzung zwischen Kriminalstrafen und anderen Sanktionen
+zugunsten einer auf das Maß ihrer Annäherung in den Sanktionswirkungen
+zielenden Betrachtung zu verzichten. Dem stünde nach hiesiger Sichtweise
+auch nicht der abweichend zu Art. 103 II GG formulierte Wortlaut des
+Art. 103 III GG entgegen. Die Wendung „allgemeine Strafgesetze" lässt
+sich nämlich auch als „alle Strafgesetze betreffend" verstehen, ohne
+dass damit schon eine Vorfestlegung bezüglich des Kreises der erfassten
+(Straf-)Sanktionen getroffen wäre.[^83]
+
+##### b) Tatbegriff
+
+Das Doppelbestrafungsverbot greift nur ein, wenn dieselbe **Tat**
+vorliegt. Die herrschende Meinung orientiert sich bei der Interpretation
+dieses Begriffs am strafprozessrechtlichen Tatbegriff (vgl. §§ [155
+I](https://www.gesetze-im-internet.de/stpo/__155.html),
+[264](https://www.gesetze-im-internet.de/stpo/__264.html) StPO).[^84]
+Maßgeblich sei somit der „geschichtliche -- und damit zeitlich und
+sachverhaltlich begrenzte -- Vorgang, auf welchen Anklage und
+Eröffnungsbeschluss hinweisen und innerhalb dessen der Angeklagte als
+Täter oder Teilnehmer einen Straftatbestand verwirklicht haben
+soll."[^85] Richtig daran ist, dass der Tatbegriff nicht normativ,
+sondern faktisch zu bestimmen ist, es also auf die Einheitlichkeit des
+Lebenssachverhaltes ankommt. Neu eintretende Umstände -- angenommen, das
+Tatopfer verstirbt, nachdem bereits eine (rechtskräftige) Verurteilung
+des:der Täters:in wegen Körperverletzung [(§ 223
+StGB](https://www.gesetze-im-internet.de/stgb/__223.html)) erfolgt ist
+-- ändern demnach nichts am Vorliegen derselben „Tat".
+
+**Weiterführendes Wissen**
+
+Etwas anderes soll für Dauer- und Organisationsdelikte gelten. So
+schließe die rechtskräftige Verurteilung wegen Mitgliedschaft in einer
+kriminellen Vereinigung (§ 129 StGB) die Ahndung von Verbrechen, die zur
+Förderung der Ziele dieser Vereinigung begangen wurden und nicht
+Gegenstand des früheren Verfahrens waren, nicht aus.[^86] Das überzeugt
+nicht: Art. 103 III GG nimmt gerade wegen des in ihm verankerten
+Vorrangs der Rechtssicherheit vor der materiellen Gerechtigkeit auch
+kriminalpolitisch unbefriedigende Ergebnisse in Kauf. Die
+Strafverfolgungsbehörden sind deshalb gehalten, alle Einzelakte einer
+Fortsetzungstat möglichst umfassend aufzuklären und entsprechend
+anzuklagen.
+
+##### c) Transnationale Geltung
+
+Art. 103 III GG erkennt wegen der „Souveränität des nationalen
+Rechts"[^87] nur das inländische Verbot der Doppelbestrafung an; er
+schließt also „nur" eine mehrfache Strafverfolgung durch den deutschen
+Staat aus.[^88] Eine darüber hinausgehende Rechtstellung kann sich in
+Einzelfällen allerdings aus Art. 50 GRCh ergeben, worauf sogleich
+zurückzukommen ist.
+
+**Weiterführendes Wissen**
+
+Grund zur Skepsis ist erneut der Schutzzweck des Art. 103 III GG: Es
+spielt aus der (insoweit maßgeblichen) Sicht des betroffenen Individuums
+keine Rolle, wo die erste Strafverfolgung stattgefunden hat. Die
+Eingriffsintensität einer zweiten Verfolgung nach ausländischer
+Aburteilung derselben Straftat wiegt ebenso schwer wie die
+Eingriffsintensität einer inländischen Doppelverfolgung.[^89] Nimmt man
+den Umstand hinzu, dass der Wortlaut der Norm offen formuliert ist,
+erscheint ein transnationales Verständnis von Art. 103 III GG durchaus
+vorstellbar.[^90]
+
+#### 2. Persönlicher Schutzbereich
+
+Art. 103 III GG ist seinem Wortlaut nach („niemand") ein
+Jedermannsrecht.[^91] Soweit juristische Personen überhaupt „bestraft"
+werden können, werden sie also vom persönlichen Schutzbereich des ne bis
+in idem-Grundsatzes erfasst.
+
+### III. Eingriff
+
+Art. 103 III GG verbietet ---- trotz des eigentlich anders lautenden
+Normtextes -- nicht erst die „mehrfache Bestrafung", sondern bereits
+jede erneute (Straf-)Verfolgung[^92]. Dies dient nicht nur der
+Rechtsklarheit und dem effektiven Grundrechtsschutz, sondern hat vor
+allem historische Gründe.
+
+**Weiterführendes Wissen**
+
+Grund für die Einführung der Norm war es, Missbräuchen, wie sie in der
+Zeit des Nationalsozialismus vorgekommen waren, vorzubeugen.[^93] Diese
+Missbräuche bestanden aber nicht in einer mehrfachen Bestrafung im
+eigentlichen Sinne, sondern in einer mehrfachen Verfolgung dergestalt,
+dass Freisprüche und angeblich zu niedrige Strafurteile aufgehoben
+worden sind und infolgedessen eine höhere Strafe verhängt wurde.[^94]
+
+> **Beispiel:** Als Eingriff zu bewerten ist die Wiederaufnahme eines
+> Strafverfahrens zuungunsten des Angeklagten gemäß [§ 362
+> StPO](https://www.gesetze-im-internet.de/stpo/__362.html). Die
+> Wiederaufnahme zugunsten des Angeklagten [(§ 359
+> StPO](https://www.gesetze-im-internet.de/stpo/__359.html)) stellt
+> dagegen keinen Eingriff in den Schutzbereich von Art. 103 III GG dar.
+
+**Weiterführendes Wissen**
+
+Die Frage, welche „Erstentscheidungen" das Verbot der Mehrfachverfolgung
+überhaupt auslösen, ist damit aber noch nicht beantwortet. Eindeutig
+erfasst werden endgültige Sachentscheidungen, das heißt rechtskräftige
+(Straf-)Urteile verurteilender oder freisprechender Art. Umstritten ist
+dagegen, ob Art. 103 III GG auch bei sonstigen strafprozessualen
+Entscheidungen -- sei es bei einer Einstellung nach §§
+[153](https://www.gesetze-im-internet.de/stpo/__153.html),
+[153a](https://www.gesetze-im-internet.de/stpo/__153a.html) StPO oder
+bei einem Strafbefehl [(§§ 409 ff.
+StPO](https://www.gesetze-im-internet.de/stpo/__409.html)), gegen den
+nicht rechtzeitig Einspruch erhoben worden ist -- zu berücksichtigen
+ist.[^95] In aller Regel wird es auf diese Frage aber nicht
+entscheidungserheblich ankommen, da die Grundrechte so oder so
+Vertrauensschutz gewährleisten und das einfache Gesetzesrecht in beiden
+Fällen zumindest eine (beschränkte) Sperrwirkung anerkennt (§§ [153a I
+1, 5](https://www.gesetze-im-internet.de/stpo/__153a.html),
+[373a](https://www.gesetze-im-internet.de/stpo/__373a.html) StPO).
+
+### IV. Rechtfertigung
+
+Wird in den Schutzbereich des Art. 103 III GG eingegriffen, stellt sich
+die Frage nach der verfassungsrechtlichen Rechtfertigung dieses
+Eingriffs. Da Art. 103 III GG seinem Normtext nach keinen
+Gesetzesvorbehalt enthält, ist die Schranke -- im Unterschied zu Art.
+103 II GG -- im **kollidierendem Verfassungsrecht** zu suchen.[^96]
+Danach kann der Eingriff mit der Erwägung gerechtfertigt werden, dass
+die materielle Gerechtigkeit (als Ausprägung des Rechtsstaatsprinzips im
+Sinne des Art. 20 III GG) durch die Aufrechterhaltung der Rechtskraft
+unerträglich beeinträchtigt würde. Vor diesem Hintergrund wird die
+Regelung zur Wiederaufnahme eines rechtskräftig abgeschlossenen
+Strafverfahrens (§ 362 StPO) überwiegend für verfassungsrechtlich
+zulässig gehalten.[^97] Anders wird es oftmals im Fall der gesetzlichen
+Erweiterung der Wiederaufnahmemöglichkeiten gesehen, da dann vom bei
+Inkrafttreten des Grundgesetzes geltenden Stand des Prozessrechts, an
+dem sich das BVerfG in seiner Rechtsprechung orientiert,[^98] abgewichen
+werden würde. Dies zugrunde gelegt, erscheint die kürzlich beschlossene
+Erweiterung der StPO um einen Wiederaufnahmegrund zulasten rechtskräftig
+freigesprochener Mordangeklagter für den Fall des Vorliegens neuer
+Tatsachen oder Beweismittel, die zur sicheren Verurteilung führen
+würden,[^99] verfassungsrechtlich kaum haltbar.[^100]**Weiterführendes
+Wissen**
+
+§ 362 StPO ist -- weitergehend -- bereits in seiner derzeit geltenden
+Fassung verfassungswidrig.[^101] Richtigerweise gilt der Grundsatz „ne
+bis in idem" ebenso wie Art. 103 II GG absolut, das heißt eine
+Rechtfertigung von Beeinträchtigungen seines Schutzbereichs ist
+prinzipiell ausgeschlossen.[^102] Es ist kein Grund dafür ersichtlich,
+kollidierendes Verfassungsrecht als Schranke in Stellung zu bringen: Dem
+Grundrechtsgebrauch werden Schranken gezogen, um einen „wildwüchsigen
+Freiheitsgebrauch"[^103] zu verhindern. Der Grundsatz „ne bis in idem"
+gerät indes weder mit dem Freiheitsgebrauch anderer Grundrechtsträger
+noch mit den Interessen der Allgemeinheit in Konflikt. Insoweit ist
+nochmals daran zu erinnern, dass Art. 103 III GG eine einseitige und
+unbedingte Vorrangentscheidung zugunsten der Rechtssicherheit ist, die
+nicht durch Erwägungen materieller Gerechtigkeit überspielt werden
+darf.[^104] Aus demselben Grund kennt der Rechtssatz „ne bis in idem"
+keine, die Wiederaufnahme zuungunsten des Angeklagten stützenden
+„immanenten Schranken". Es ist daher mehr als problematisch anzunehmen,
+dass das zur Zeit der Entstehung des Grundgesetzes geltende Prozessrecht
+den Eingriff in Art. 103 III GG legitimiere[^105] -- ein Ansatz der dann
+bezüglich der Erweiterung der Wiederaufnahmemöglichkeiten erst recht
+versagen muss.
+
+## E. Europäische und internationale Bezüge
+
+Justizgrundrechte finden sich auch auf EU- und EMRK-Ebene: So fordern
+sowohl Art. 47 II 1 GRCh als auch Art. 6 I EMRK durch Gesetz errichtete
+Gerichte. Art. 6 I EMRK bildet auch den Dreh- und Angelpunkt für das
+rechtliche Gehör, dessen Gewährleistungsumfang weitgehend dem des Art.
+103 I GG entspricht[^106]. Hinter dem Schutzumfang von Art. 103 II GG
+zurück bleiben dagegen Art. 7 I EMRK und Art. 49 I GRCh. Dem
+Doppelbestrafungsverbot des Art. 103 III GG entsprechen schließlich Art.
+4 des 7. Zusatzprotokolls zur EMRK, das in Deutschland noch nicht
+ratifiziert worden ist, und Art. 50 GRCh.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Verfahrensgrundrechte (Art. 101, 103 GG) sind in einem
+  demokratischen Rechtsstaat unverzichtbar.
+
+- Art. 101 I 2 GG ist besonders bei der Verletzung der Vorlageplicht an
+  den EuGH gemäß Art. 267 III AEUV von Relevanz.
+
+- Der Grundsatz „nulla poena sine lege" enthält das
+  Gesetzlichkeitsprinzip, das Bestimmtheitsgebot, das Rückwirkungsverbot
+  sowie das Analogieverbot.
+
+- Art. 103 III GG verbietet Doppelbestrafungen -- abgesehen vom Fall der
+  Wiederaufnahme -- kategorisch.
+
+## Weiterführende Studienliteratur
+
+- David Kuch, Recht auf den gesetzlichen Richter (Art. 101 Abs. 1 S. 2
+  GG), Jura 2020, S. 228--238
+
+- Daniela Schroeder, Die Justizgrundrechte des Grundgesetzes, JA
+  2010, S. 167--174
+
+- Kathrin Strauß, Examensklausur „Qual der Wahl", JA 2019, S. 764--772
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+[^1]: Degenhart, in: Sachs, GG, 9. Aufl. 2021, Art. 101 Rn. 1.
+
+[^2]: Näher zu Ausnahme- und Sondergerichten Otto, JuS 2012, 21 (23).
+
+[^3]: Schroeder, JA 2010, 167 (170).
+
+[^4]: Statt aller [[BVerfG, Beschl. v. 6.7.2010, Az.: 2 BvR
+    2661/06]{.underline}](https://www.servat.unibe.ch/dfr/bv126286.html)
+    = BVerfGE 126, 286 (315 ff.). Hufen, Staatsrecht II: Grundrechte, 7.
+    Aufl. 2018, § 21 Rn. 24 betont zu Recht, dass Art. 101 I 2 GG die
+    Gerichte als solche, ihre Spruchkörper sowie die Einzelrichter:innen
+    adressiert.
+
+[^5]: [[BVerfG, Beschl. v. 8.4.1997, Az.: 1 PBvU
+    1/95]{.underline}](https://www.servat.unibe.ch/dfr/bv095322.html) =
+    BVerfGE 95, 322 (329).
+
+[^6]: [[BVerfG, Beschl. v. 18.5.1965, Az.: BvR
+    40/60]{.underline}](https://www.servat.unibe.ch/dfr/bv019052.html) =
+    BVerfGE 19, 52 (60).
+
+[^7]: Näher Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 900.
+
+[^8]: Zur Wesentlichkeitslehre siehe Milas, § 7 A.II.1., in diesem
+    Lehrbuch.
+
+[^9]: Kunig/Saliger, in: von Münch/Kunig, GG, 7. Aufl. 2021, Art. 101
+    Rn. 31.
+
+[^10]: St. Rspr., vgl. nur [[BVerfG, Beschl. v. 10.7.1990, Az.: 1 BvR
+    984/87]{.underline}](https://www.servat.unibe.ch/dfr/bv082286.html)
+    = BVerfGE 82, 286 (298).
+
+[^11]: Sodan/Ziekow, Grundkurs Öffentliches Recht, 9. Aufl. 2020, § 49
+    Rn. 3a.
+
+[^12]: Sachs, Verfassungsrecht II - Grundrechte, 3. Aufl. 2017, Kap. 34
+    Rn. 8 mit weiteren Nachweisen.
+
+[^13]: [[BVerfG, Beschl. v. 22.3.2018, Az.: 2 BvR
+    780/16]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/03/rs20180322_2bvr078016.html)
+    = BVerfGE 148, 69.
+
+[^14]: [[BVerfG, Beschl. v. 22.3.2018, Sondervotum Hermanns, Az.: 2 BvR
+    780/16]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/03/rs20180322_2bvr078016.html),
+    Rn. 25 = BVerfGE 148, 133 (143).
+
+[^15]: Dazu Kunig/Saliger, in: von Münch/Kunig, GG, 7. Aufl. 2021, Art.
+    101 Rn. 14 mit weiteren Nachweisen.
+
+[^16]: Koch, Jura 2020, 228 (231).
+
+[^17]: Vgl. nur [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR
+    134/56]{.underline}](https://www.servat.unibe.ch/dfr/bv006045.html)
+    = BVerfGE 6, 45 (49). Näher (auch zur älteren Rechtsprechung des
+    BVerfG): Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 898.
+
+[^18]: Vgl. Kingreen/Poscher, Staatsrecht II: Grundrechte, 35. Aufl.
+    2019, Rn. 1227.
+
+[^19]: Dazu Otto, JuS 2012, 21 (24).
+
+[^20]: Vgl. BVerfG, Beschl. v. 10.10.1952, Az.: 1 BvR 511/52 = BVerfGE
+    1, 439 f.
+
+[^21]: Näher Koch, Jura 2020, 228 (234 ff.) (mit weiteren Beispielen).
+
+[^22]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR
+    134/56]{.underline}](https://www.servat.unibe.ch/dfr/bv006045.html)
+    = BVerfGE 6, 45 (53).
+
+[^23]: Schroeder, JA 2010, 167 (170).
+
+[^24]: So zutreffend Kingreen/Poscher, Staatsrecht II: Grundrechte, 35.
+    Aufl. 2019, Rn. 1233.
+
+[^25]: So Manssen, Staatsrecht II: Grundrechte, 17. Aufl. 2020, Rn. 835.
+
+[^26]: Zuletzt [[BVerfG, Beschl. v. 4.3.2021, Az.: 2 BvR
+    1161/19]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rk20210304_2bvr116119.html)
+    = BVerfG, DStR 2021, 777 (780) mit weiteren Nachweisen. Zu diesen
+    Fallgruppen auch Sodan/Ziekow, Grundkurs Öffentliches Recht, 9.
+    Aufl. 2020, § 49 Rn. 4a.
+
+[^27]: [[EuGH, Urt. v. 6.10.1982, Rs.
+    C-283/81]{.underline}](https://curia.europa.eu/juris/showPdf.jsf;jsessionid=AC0CE7F7125EF145B518BE615FD7868A?text=&docid=91672&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=12122897),
+    Rn. 21 -- C.I.L.F.I.T.
+
+[^28]: Vgl. [[BVerfG, Beschl. v. 6.7.2010, Az.: 2 BvR
+    2661/06]{.underline}](https://www.servat.unibe.ch/dfr/bv126286.html)
+    = BVerfGE 126, 286 (317).
+
+[^29]: Im Ergebnis ebenso für eine Erhöhung der Prüfungsdichte des
+    BVerfG: Bäcker, NJW 2011, 270 (272) und Schröder, EuR 2011, 808 (820
+    ff.).
+
+[^30]: Vgl. nur Hufen, Staatsrecht II: Grundrechte, 7. Aufl. 2018, § 21
+    Rn. 27.
+
+[^31]: Degenhart, in: Sachs, GG, 9. Aufl. 2021, Art. 103 Rn. 8 mit
+    weiteren Nachweisen.
+
+[^32]: [[BVerfG, Beschl. v. 8.1.1959, Az.: 1 BvR
+    396/55]{.underline}](https://www.servat.unibe.ch/dfr/bv009089.html)
+    = BVerfGE 9, 89 (95).
+
+[^33]: [[BVerfG, Beschl. v. 30.3.2003, Az.: 1 PBvU
+    1/02]{.underline}](https://www.servat.unibe.ch/dfr/bv107395.html) =
+    BVerfGE 107, 395 (401).
+
+[^34]: Vgl. Classen, Staatsrecht II: Grundrechte, 2018, § 16 Rn. 60.
+
+[^35]: So etwa Kingreen/Poscher, Staatsrecht II: Grundrechte, 35. Aufl.
+    2019, Rn. 1241.
+
+[^36]: BVerfG, Beschl. v. 11.10.1978, Az.: 2 BvR 214/76 = BVerfGE 49,
+    325 (328).
+
+[^37]: BVerfG, Beschl. v. 18.12.1962, Az.: 2 BvR 396/62 = BVerfGE 15,
+    214 (218).
+
+[^38]: [[BVerfG, Beschl. v. 22.10.2015, Az.: BvR
+    2396/14]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/10/rk20151022_2bvr239614.html),
+    Rn. 6.
+
+[^39]: [[BVerfG, Beschl. v. 19.5.1992, Az.: 1 BvR
+    986/91]{.underline}](https://www.servat.unibe.ch/dfr/bv086133.html)
+    = BVerfGE 86, 133 (144).
+
+[^40]: Otto, JuS 2012, 412 (414).
+
+[^41]: Degenhart, in: Sachs, GG, 9. Aufl. 2021, Art. 103 Rn. 28.
+
+[^42]: Classen, Staatsrecht II: Grundrechte, 2018, § 16 Rn. 58. Zu
+    sogenannten Überraschungsentscheidungen siehe aber Remmert, in:
+    Maunz/Dürig, GG, Werkstand: 78. EL September 2016, Art. 103 Abs. 1
+    Rn. 82 f.
+
+[^43]: BVerfG, Beschl. v. 14.4.1987, Az.: 1 BvR 332/86 = BVerfGE 75, 201
+    (215).
+
+[^44]: Sachs, Verfassungsrecht II -- Grundrechte, 3. Aufl. 2017, Kap. 35
+    Rn. 2.
+
+[^45]: Vgl. [[BVerfG, Beschl. 16.12.2014, Az.: 1 BvR
+    2142/11]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2014/12/rs20141216_1bvr214211.html)
+    = BVerfGE 138, 64 (83).
+
+[^46]: So Sodan/Ziekow, Grundkurs Öffentliches Recht, 9. Aufl. 2020, §
+    49 Rn. 6 mit weiteren Nachweisen.
+
+[^47]: Kingreen/Poscher, Staatsrecht II: Grundrechte, 35. Aufl. 2019,
+    Rn. 1245.
+
+[^48]: Schroeder, JA 2010, 167 (172).
+
+[^49]: Vgl. BVerfG, Beschl. v. 7.5.1991, Az.: 2 BvR 215/90 = BVerfG, NJW
+    1991, 2076.
+
+[^50]: Vgl. [[BVerfG, Beschl. v. 4.5.2004, Az.: 1 BvR
+    1892/03]{.underline}](https://www.servat.unibe.ch/dfr/bv110339.html)
+    = BVerfGE 110, 339 (341).
+
+[^51]: Zum sogenannten In-camera-Verfahren am Beispiel des § 99 II VwGO:
+    Otto, JuS 2012, 412 (414 f. u. 417).
+
+[^52]: [BVerfG, Beschl. v. 9.9.2013, Az.: 2 BvR 533/13]{.underline} =
+    BVerfG, NStZ-RR 2013, 379.
+
+[^53]: Manssen, Staatsrecht II: Grundrechte, 17. Aufl. 2020, Rn. 841.
+
+[^54]: Degenhart, in: Sachs, GG, 9. Aufl. 2021, Art. 103 Rn. 53 mit
+    weiteren Nachweisen.
+
+[^55]: [[BVerfG, Urt. v. 5.2.2004, Az.: 2 BvR
+    2029/01]{.underline}](https://www.servat.unibe.ch/Dfr/bv109133.html)
+    = BVerfGE 109, 133 (167, 170), Hervorhebung nur hier.
+
+[^56]: Vgl. nur [[BVerfG, Beschl. v. 1.12.1992, Az.:1 BvR 88
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv087399.html) =
+    BVerfGE 87, 399 (411).
+
+[^57]: Vgl. [[BVerfG, Beschl. v. 21.11.2002, Az.: 2 BvR
+    2202/01]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/11/rk20021121_2bvr220201.html)
+    = BVerfG, NJW 2003, 1030.
+
+[^58]: Dazu Radtke, in: Epping/Hillgruber, BeckOK GG, Stand: 15.11.2020,
+    Art. 103 Rn. 22 mit weiteren Nachweisen.
+
+[^59]: [[BVerfG, Urt. v. 5.2.2004, Az.: 2 BvR
+    2029/01]{.underline}](https://www.servat.unibe.ch/Dfr/bv109133.html)
+    = BVerfGE 109, 133 (167); [[BVerfG, Urt. v. 4.5.2011, Az: 2 BvR
+    2365/09
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv128326.html) =
+    BVerfGE 128, 326 (392 f.).
+
+[^60]: So [[EGMR, Urt. v. 17.12.2009, M. v. Germany, Nr.
+    19359/04]{.underline}](http://hudoc.echr.coe.int/eng?i=001-96389) =
+    EGMR, NJW 2010, 2495 (2499). Näher dazu Ipsen, Staatsrecht II, 23.
+    Aufl. 2020, Rn. 928a. Dennoch gegen eine Erweiterung des Art. 103 II
+    GG um Maßregeln der Besserung und Sicherung etwa Brodowski, JuS
+    2012, 892 (893).
+
+[^61]: Vgl. etwa [[BVerfG, Beschl. v. 7.12.2011, Az.: 2 BvR 2500/09
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv130001.html) =
+    BVerfGE 130, 1 (43).
+
+[^62]: Im Einzelnen Nolte/Aust, in: v. Mangoldt/Klein/Starck, GG, 7.
+    Aufl. 2018, Art. 103 Rn. 152 f.
+
+[^63]: [[BVerfG, Beschl. v. 21.6.2016, Az.: 2 BvL
+    1/15]{.underline}](https://www.servat.unibe.ch/dfr/bv143038.html) =
+    BVerfGE 143, 38 (56).
+
+[^64]: Zuletzt [[BVerfG, Beschl. v. 11.3.2020, Az.: 2 BvL
+    5/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/03/ls20200311_2bvl000517.html)
+    = BVerfGE 153, 310 (343).
+
+[^65]: Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 923. Dazu allgemein
+    Milas, § 7 A.II.2., in diesem Lehrbuch.
+
+[^66]: [[BVerfG, Beschl. v. 23.6.2010, Az.: 2 BvR
+    2559/08]{.underline}](https://www.servat.unibe.ch/dfr/bv126170.html)
+    = BVerfGE 126, 170 (200 f., 208 ff.)
+
+[^67]: Sachs, Verfassungsrecht II -- Grundrechte, 3. Aufl. 2017, Kap. 35
+    Rn. 21.
+
+[^68]: Kingreen/Poscher, Staatsrecht II: Grundrechte, 35. Aufl. 2019,
+    Rn. 1261.
+
+[^69]: [[BVerfG, Beschl. v. 7.12.2011, Az.: 2 BvR 2500/09
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv130001.html) =
+    BVerfGE 130, 1 (43).
+
+[^70]: [[BVerfG, Beschl. v. 10.1.1995, Az.: 1 BvR
+    718]{.underline}](https://www.servat.unibe.ch/dfr/bv092001.html) =
+    BVerfGE 92, 1 (14 ff.). Zustimmend Manssen, Staatsrecht II:
+    Grundrechte, 17. Aufl. 2020, Rn. 844.
+
+[^71]: Degenhart, in: Sachs, GG, 9. Aufl. 2021, Art. 103 Rn. 53.
+
+[^72]: Schroeder, JA 2010, 167 (172). Zur Relevanz von Art. 103 II GG
+    beim Handeln der Polizei: Hufen, Staatsrecht II: Grundrechte, 7.
+    Aufl. 2018, § 21 Rn. 57.
+
+[^73]: Vgl. [[BVerfG, Urt. v. 5.2.2004, Az.: 2 BvR
+    2029/01]{.underline}](https://www.servat.unibe.ch/Dfr/bv109133.html)
+    = BVerfGE 109, 133 (171 f.).
+
+[^74]: Vgl. auch zum Folgenden Schulze-Fielitz, in: Dreier, GG, 3. Aufl.
+    2018, Art. 103 Abs. 3 Rn. 12 f.
+
+[^75]: Vgl. [[BVerfG, Beschl. v. 8.1.1981, Az.: 2 BvR
+    873/80]{.underline}](https://www.servat.unibe.ch/dfr/bv056022.html)
+    = BVerfGE 56, 22 (31 f.).
+
+[^76]: Brodowski, JuS 2012, 892 (895).
+
+[^77]: Schulze-Fielitz, in: Dreier, GG, 3. Aufl. 2018, Art. 103 Abs. 3
+    Rn. 21.
+
+[^78]: Von Doemming/Füsslein/Matz, JöR Bd. 1 (1951), 744.
+
+[^79]: BVerfG, Beschl. v. 29.10.1969, Az.: 2 BvR 545/68 = BVerfGE 27,
+    180.
+
+[^80]: Zu beidem Schmidt-Aßmann, in: Maunz/Dürig, GG, Werkstand: 30. EL
+    Dezember 1992, Art. 103 Abs. 3 Rn. 290 f. mit weiteren Nachweisen.
+
+[^81]: Schulze-Fielitz, in: Dreier, GG, 3. Aufl. 2018, Art. 103 Abs. 3
+    Rn. 21 mit weiteren Nachweisen.
+
+[^82]: [[EuGH, Urt. v. 20.3.2018, Rs.
+    C-524/15]{.underline}](https://curia.europa.eu/juris/document/document.jsf?text=&docid=200404&pageIndex=0&doclang=DE&mode=req&dir=&occ=first∂=1),
+    Rn. 26 u. 31 mit weiteren Nachweisen. -- Luca Menci.
+
+[^83]: Näher Brade, AöR 146 (2021), 130 (150 f.).
+
+[^84]: Vgl. nur Kunig/Saliger, in: von Münch/Kunig, GG, 7. Aufl. 2021,
+    Art. 101 Rn. 68; Schroeder, JA 2010, 167 (173).
+
+[^85]: [[BVerfG, Beschl. v. 15.10.2014, Az.: 2 BvR
+    920/14]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2014/10/rk20141015_2bvr092014.html)
+    = BVerfG, NJW 2015, 44 (47) mit weiteren Nachweisen.
+
+[^86]: Pohlreich, in: Bonner Kommentar, GG, Stand 194. EL, 2018, Art.
+    103 Abs. 3 Rn. 48; [[BVerfG, Beschl. v. 8.1.1981, Az.: 2 BvR
+    873/80]{.underline}](https://www.servat.unibe.ch/dfr/bv056022.html)
+    = BVerfGE 56, 22 (29 ff.).
+
+[^87]: So zum Beispiel Nolte/Aust, in: v. Mangoldt/Klein/Starck, GG, 7.
+    Aufl. 2018, Art. 103 Rn. 200.
+
+[^88]: Vgl. nur BVerfG, Beschl. v. 17.1.1961, Az.: 2 BvL 17/60 = BVerfGE
+    12, 62 (66) (unter Berufung auf den bei Inkrafttreten des
+    Grundgesetzes geltenden Stand des Prozessrechts). Die Rechtsprechung
+    verweist insoweit auf das rechtsstaatliche Gebot der Anrechnung,
+    vgl. [[BVerfG, Beschl. v. 31.3.1987, Az.: 2 BvM
+    2/86]{.underline}](https://www.servat.unibe.ch/dfr/bv075001.html) =
+    BVerfGE 75, 1 (15 f.).
+
+[^89]: Vgl. Voulgaris, Transnationales „ne bis in idem" zwischen
+    staatlicher Schutz- und Achtungspflicht, 2013, S. 98 ff.
+
+[^90]: So zum Beispiel Endriß/Kinzig, StV 1997, 665 (666 f.). Näher
+    Brade, AöR 146 (2021), 130 (163 ff.).
+
+[^91]: Sachs, Verfassungsrecht II - Grundrechte, 3. Aufl. 2017, Kap. 35
+    Rn. 24.
+
+[^92]: Ganz herrschende Meinung, vgl. etwa BVerfG, Beschl. v. 17.1.1961,
+    Az.: 2 BvL 17/60 = BVerfGE 12, 62 (66).
+
+[^93]: Vgl. von Doemming/Füsslein/Matz, JöR Bd. 1 (1951), 741 u. 743.
+
+[^94]: Schroeder, JuS 1997, 227 (228).
+
+[^95]: Dazu Schmidt-Aßmann, in: Maunz/Dürig, GG, Werkstand: 30. EL
+    Dezember 1992, Art. 103 Abs. 3 Rn. 296 ff.; [[BVerfG, Beschl. v.
+    7.12.1983, Az.: 2 BvR
+    282/80]{.underline}](https://www.servat.unibe.ch/dfr/bv065377.html)
+    = BVerfGE 65, 377 (382 ff.) (Prüfung für Strafbefehl am Maßstab von
+    Art. 3 I GG).
+
+[^96]: Vgl. zum Beispiel Pieroth in: Jarass/Pieroth, GG, 15. Aufl. 2018,
+    Art. 103 Rn. 110.
+
+[^97]: Kingreen/Poscher, Staatsrecht II: Grundrechte, 35. Aufl. 2019,
+    Rn. 1282; Schroeder, JA 2010, 167 (174).
+
+[^98]: Vgl. [[BVerfG, Urt. v. 18.12.1953, Az.: 1 BvR
+    230/51]{.underline}](https://www.servat.unibe.ch/dfr/bv003248.html)
+    = BVerfGE 3, 248 (252).
+
+[^99]: [[Suliak, LTO v.
+    29.1.2021]{.underline}](https://www.lto.de/recht/nachrichten/n/wiederaufnahme-moerder-freispruch-strafverfahren-rechtskraft-bmjv-dav-verfassung-spd-cducsu).
+
+[^100]: Vgl. etwa Brade, ZIS 2021, 362 ff.; Marxen/Tiemann, ZIS 2008,
+    188 (191); Schulze-Fielitz, in: Dreier, GG, 3. Aufl. 2018, Art. 103
+    Abs. 3 Rn. 32. Für Verfassungskonformität dagegen Zehetgruber, JR
+    2020, 157 ff.
+
+[^101]: So auch Neumann, in: Festschrift für Heike Jung, 2007, S. 655
+    ff.
+
+[^102]: Hufen, Staatsrecht II: Grundrechte, 7. Aufl. 2018, § 21 Rn. 66.
+
+[^103]: Kingreen/Poscher, Grundrechte -- Staatsrecht II, 35. Aufl. 2019,
+    Rn. 263.
+
+[^104]: Remmert, in: Maunz/Dürig, GG, 85. EL 2018, Art. 103 Abs. 3 Rn.
+    62. Näher Brade, AöR 146 (2021), 130 (139 f., 167 ff.) .
+
+[^105]: So aber [[BVerfG, Urt. v. 18.12.1953, Az.: 1 BvR
+    230/51]{.underline}](https://www.servat.unibe.ch/dfr/bv003248.html)
+    = BVerfGE 3, 248 (252); BVerfG, Beschl. v. 17.1.1961, Az.: 2 BvL
+    17/60 = BVerfGE 12, 62 (66); Kunig/Saliger, in: von Münch/Kunig, GG,
+    7. Aufl. 2021, Art. 101 Rn. 78.
+
+[^106]: Zum Gehalt des Art. 6 EMRK im Einzelnen zum Beispiel Hufen,
+    Staatsrecht II: Grundrechte, 7. Aufl. 2018, § 21 Rn. 50.

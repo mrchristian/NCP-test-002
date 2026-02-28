@@ -1,0 +1,276 @@
+# § 13 Prüfungsschemata
+
+**Autorin:** Isabell Jandl
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung),
+> [[Grundrechtsbindung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung),
+> [[Freiheitsgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Konkurrenzen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen)
+>
+> **Lernziel:** Überblick über die Prüfung der Zulässigkeit und
+> Begründetheit der Verfassungsbeschwerde erhalten
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Prüfungsschemata stellen eine Orientierung für die Prüfung dar. So
+erfordern Klausuren in der Regel eine Schwerpunktsetzung; nur bestimmte
+Punkte sind breit auszuführen. Unproblematisches kann in einem Satz
+abgehakt werden, ohne dass es einer weiteren Erklärung dafür bedarf.
+Sind alle Ausführungen gleich lang, ist dies ein Indiz, dass keine
+Schwerpunkte gesetzt, sondern nur das Schema abgearbeitet wurde.
+Prüfungsschemata sind für die Prüfungsvorbereitung dennoch sinnvoll,
+weil sie eine Orientierung geben, an welchen Orten welche Probleme
+relevant werden können.
+
+## A. Zulässigkeit und Begründetheit der Verfassungsbeschwerde
+
+A. [[Zulässigkeit der
+Verfassungsbeschwerde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde)
+
+> **I.** [[Zuständigkeit des
+> BVerfG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:ZuständigkeitBVerfG)**,
+> Art. 93 I Nr. 4a GG, §§ 13 Nr. 8a, 90 ff. BVerfGG**
+>
+> **II.**
+> [[Beschwerdefähigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Beschwerdefähigkeit)**,
+> Art. 93 I Nr. 4a GG, § 90 I 1 BVerfGG**
+>
+> *Problemfälle*
+> [[EU-Ausländer:innen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:EU-Ausländerinnen),
+> [[nasciturus]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Nasciturus),
+> [[Verstorbene]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Verstorbene),
+> [[juristische
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Juristische_Personen)
+>
+> **III.**
+> [[Prozessfähigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Prozessfähigkeit)
+>
+> *Problemfall*
+> [[Minderjährige]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Minderjährige)
+>
+> **IV.**
+> [[Beschwerdegegenstand]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Beschwerdegegenstand)**,
+> Art. 93 I Nr. 4a GG, § 90 I BVerfGG**
+>
+> **V.**
+> [[Beschwerdebefugnis]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Beschwerdebefugnis)
+>
+> 1\. [[Möglichkeit der
+> Grundrechtsverletzung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Möglichkeit)
+>
+> *Problemfälle*
+> [[EU-Ausländer:innen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Möglichkeit_EU-Ausländerinnen),
+> [[juristische
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Möglichkeit_juristische_Personen),
+> [[juristische Personen des öffentlichen
+> Rechts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Möglichkeit_jPöR),
+> [[privatrechtliche Streitigkeit (mittelbare
+> Drittwirkung)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:BeschwerdebefugnismbDrittwirkung)
+>
+> 2\. [[Eigene, unmittelbare und gegenwärtige
+> Betroffenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Betroffenheit)
+>
+> a\) [[Eigene
+> Betroffenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:EigeneBetroffenheit)
+>
+> b\) [[Unmittelbare
+> Betroffenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:UnmittelbareBetroffenheit)
+>
+> c\) [[Gegenwärtige
+> Betroffenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:GegenwärtigeBetroffenheit)
+>
+> **VI.** [[Rechtswegerschöpfung und
+> Subsidiarität]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:GRechtswegerschöpfung&Subsidiarität)
+>
+> 1\.
+> [[Rechtswegerschöpfung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Rechtswegerschöpfung)
+>
+> 2\. [[Grenzen der
+> Subsidiarität]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Subsidiarität)
+>
+> **VII.** [[Form und Frist des
+> Antrages]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Form&Frist)**,
+> §§ 23 I, 92, 93 BVerfGG**
+>
+> 1\.
+> [[Form]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Form)
+>
+> 2\.
+> [[Frist]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Frist)
+
+B. Begründetheit
+
+> Verletzung des Grundrechts oder des grundrechtsgleichen Rechts; Aufbau
+> variiert je nach Prüfung Freiheitsgrundrecht, Prüfung
+> Gleichheitsgrundrecht, Prüfung Schutzrechtsverletzung
+
+## B. Prüfung eines Freiheitsgrundrechts
+
+I.
+[[Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#Schutzbereich)
+
+> Wichtig: [[Abgrenzung der Schutzbereiche konkurrierender Grundrechte
+> nach
+> Spezialität]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#AbgrSchB)
+>
+> **1.** [[Persönlicher
+> Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#pers/sachl_Schutzbereich)
+>
+> Prüfung insbesondere relevant bei Deutschengrundrechten und bei
+> Grundrechtsberechtigung juristischer Personen
+>
+> **2.** [[Sachlicher
+> Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#pers/sachl_Schutzbereich)
+
+II\.
+[[Eingriff]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#Eingriff)
+beziehungsweise
+[[Schutzversagung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#AufbauDrittwirkung)
+
+> *Problemfälle* [[mittelbare und faktische
+> Eingriffe]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#mbEingriffe)
+
+III\.
+[[Rechtfertigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#AufbauRechtfertigung)
+
+> **1.** [[Einschränkbarkeit des Grundrechts --
+> Schranken]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#AEinschränkbarkeit)
+>
+> a\) [[Vorhandensein einer
+> Schranke]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#VorhandenseinSchranke)
+>
+> b\) [[Vorhandensein eines
+> Schrankenvorbehalts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#Schrankenvorbehalt)
+>
+> aa) [[Einfacher
+> Gesetzesvorbehalt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#EinfGesetzesvorbehalt)
+>
+> bb) [[Qualifizierter
+> Gesetzesvorbehalt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#QualGesetzesvorbehalt)
+>
+> cc\) [[Verfassungsimmanente
+> Schranken]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#immanenteSchranke)
+>
+> kollidierendes Verfassungsrecht: Grundrechte Dritter,
+> Strukturprinzipien des Grundgesetzes
+>
+> **2.** [[Grenzen der Einschränkbarkeit --
+> Schranken-Schranken]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Grenzen)
+>
+> a\) [[Verfassungsmäßigkeit des
+> Gesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Verfassungsmäßigkeit)
+>
+> aa) [[Formelle Verfassungsmäßigkeit des
+> Gesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#FormVerfassungsmäßigkeit)
+>
+> \(1\)
+> [[Kompetenz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Gesetzgebungskompetenz)
+>
+> ausschließliche/konkurrierende Gesetzgebungskompetenz
+>
+> \(2\)
+> [[Verfahren]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Verfahren)
+>
+> \(3\)
+> [[Form]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Form)
+>
+> bb) [[Materielle Verfassungsmäßigkeit des
+> Gesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#MaterielleVerfm)
+>
+> \(1\)
+> [[Wesentlichkeitslehre]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Wesentlichkeitslehre)
+>
+> Schwerpunkt: [[hinreichend konkretes
+> Eingriffsgesetz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#konkrEingriffsgesetz)
+>
+> \(2\)
+> [[Bestimmtheitsgebot]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Bestimmtheit)
+>
+> \(3\)
+> [[Wesensgehaltsgarantie]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Wesensgehalt)
+>
+> *Problemfall*
+> [[Wesensgehaltsbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#StreitWesensgehalt)
+>
+> \(4\) [[Verbot des
+> Einzelfallgesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Einzelfallgesetz)
+>
+> \(5\)
+> [[Zitiergebot]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Zitiergebot)
+>
+> \(6\)
+> [[Verhältnismäßigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Verhältnismäßigkeit)
+>
+> Wichtig: Bei Schutzversagung ist nicht Verhältnismäßigkeit zu prüfen,
+> sondern [[praktische
+> Konkordanz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#PraktischeKonkordanz)
+> herzustellen.
+>
+> \(a\) [[Legitimer
+> Zweck]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#LegZweck)
+>
+> \(b\)
+> [[Geeignetheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Geeignetheit)
+>
+> \(c\)
+> [[Erforderlichkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Erforderlichkeit)
+>
+> \(d\)
+> [[Angemessenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Angemessenheit)
+>
+> Intensität des Eingriffs wird mit Relevanz des Eingriffszwecks
+> abgewogen
+>
+> b\) [[Verfassungsmäßigkeit der Anwendung des
+> Gesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#verfmAnwendung)
+
+## C. Prüfung eines Gleichheitsgrundrechts
+
+Prüfung von Art. 3 I GG
+
+I.
+[[Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#verfUngleichbehandlung)
+
+> **1.**
+> [[Ungleichbehandlung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Ungleichbehandlung)
+>
+> *Problemfälle* [[Gleichheitsverstöße der Exekutive (Selbstbindung der
+> Verwaltung)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#SelbstbindungVw),
+> [[keine Gleichheit im
+> Unrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#gleichUnrecht)
+>
+> **2.** [[Verfassungsrechtliche
+> Relevanz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#verfRelevanz)
+
+II\. [[Verfassungsrechtliche
+Rechtfertigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#verfRechtfertigung)
+
+> **1.**
+> [[Prüfungsmaßstab]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Prüfungsmaßstab)
+>
+> **2.**
+> [[Verhältnismäßigkeitsgrundsatz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Verhältnismäßigkeitsgrundsatz)
+>
+> a\) [[Legitime
+> Zwecke]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#legZwecke)
+>
+> b\) [[Geeignetheit und
+> Erforderlichkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#GeeignetheitErforderlichkeit)
+>
+> c\)
+> [[Angemessenheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Angemessenheit)
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}

@@ -1,0 +1,432 @@
+# § 25.2 Freizügigkeit -- Art. 11 GG
+
+**Autorin:** Isabell Jandl
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung),
+> [[Grundrechtsbindung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung),
+> [[Freiheitsgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Konkurrenzen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen),
+> [[Art. 2 II 2, 104
+> GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freiheit_der_Person_-_Art._2_II_2,_104_GG)
+>
+> **Lernziel:** Grundrecht auf Freizügigkeit verstehen und abgrenzen
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Art. 11 GG garantiert die Freizügigkeit im Bundesgebiet. Sie stellt die
+Grundvoraussetzung personaler Lebensgestaltung[^1] dar und gewährleistet
+die selbstbestimmte Lebensgestaltung durch die freie Wahl eines
+Aufenthalts- und Wohnorts[^2]. Die Freizügigkeit steht im engen
+Zusammenhang mit dem Schutz der Freiheit der Person nach [[Art. 2 II 2,
+104
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freiheit_der_Person_-_Art._2_II_2,_104_GG)[^3].
+Art. 11 GG ist ein Abwehrrecht; Ansprüche auf staatliches Tätigwerden
+bestehen nicht.[^4]
+
+**Klausurtaktik**
+
+Art. 11 GG wird in Klausuren meistens mit Art. 2 II 2 GG kombiniert,
+damit die Studierenden eine Abgrenzung der Schutzbereiche der beiden
+Grundrechte vornehmen müssen. Die verschiedenen Ansichten zum Merkmal
+„vorübergehend" zu kennen ist daher sinnvoll.
+
+## A. Schutzbereich
+
+### I. Sachlicher Schutzbereich
+
+Geschützt von Art. 11 I GG ist die „Freizügigkeit". Die
+**Freizügigkeit** ist die Freiheit, an jedem Ort innerhalb des
+Bundesgebiets Aufenthalt und Wohnsitz zu nehmen, also jeden Ort im
+Bundesgebiet aufzusuchen und sich dort unter Umständen auch länger
+aufzuhalten. [^5]
+
+Der **Wohnsitz** ist die ständige Niederlassung mit dem Willen, nicht
+nur vorübergehend zu bleiben und den Ort zum Mittelpunkt der
+Lebensverhältnisse zu machen.[^6]
+
+Der **Aufenthalt** umfasst das vorübergehende Verweilen an einem Ort.
+Umstritten ist hierbei, wie das Tatbestandsmerkmal „vorübergehend" zu
+verstehen ist. Dabei wird teilweise auf die Relevanz des Aufenthalts für
+den:die Grundrechtsträger:in abgestellt.[^7] Der Aufenthalt muss der
+persönlichen Entfaltung dienen. Diese Einschätzung macht den
+Grundrechtsschutz jedoch von Umständen, die nicht in der Person selbst
+liegen, abhängig und erschwert die Abgrenzung.[^8] Eine andere
+Auffassung stellt auf die Dauer des Aufenthalts ab, wobei es auch hier
+unterschiedliche Ansichten zur erforderlichen Mindestaufenthaltsdauer
+gibt. Nach einer Auffassung reicht schon das Verweilen von wenigen
+Minuten aus, um in den Schutzbereich des Art. 11 I GG zu fallen.[^9]
+Problematisch hieran ist jedoch, dass es nach dieser Auffassung zu einer
+Grundrechtskonkurrenz mit Art. 2 II GG kommt, da sich die jeweiligen
+Schutzbereiche dieser Grundrechte dann deckten. Eine genaue Abgrenzung
+der beiden Grundrechte wäre also nicht möglich. Eine andere Ansicht
+verlangt eine gewisse Dauer des Aufenthalts, eine Übernachtung muss also
+miteingeschlossen sein.[^10] Begründet wird dies unter anderem damit,
+dass die Einschränkungsmöglichkeiten des Art. 11 II GG (keine
+ausreichende Lebensgrundlage etc.) typischerweise eine solche
+Grundrechtsausübung betreffen, welche mit dem Wohnort von Personen
+zusammenhängt, beziehungsweise mit einer Aufenthaltsdauer, die über die
+des Art. 2 II GG hinausgeht. Die Anknüpfung an eine zeitliche Komponente
+erscheint zwar willkürlich (Minuten, Stunden, Übernachtungen etc.), ist
+aber nötig, um eine Abgrenzung zu Art. 2 II 2 GG ziehen zu können.
+
+**Weiterführendes Wissen**
+
+Das BVerfG stellt darauf ab, ob es sich um eine Verhaltensweise handelt,
+bei der ein Ortswechsel stattfindet und die dadurch eine über die
+körperliche Bewegungsfreiheit nach Art. 2 GG hinausgehende persönliche
+Bedeutung hat.[^11] Der Schutzbereich sei zumindest dann nicht eröffnet,
+wenn man einen Ort nur zur Freizeitgestaltung oder zur Verrichtung von
+Alltagsangelegenheiten aufsuche.[^12] Das BVerfG hat jedoch ausdrücklich
+offengelassen, inwiefern diese Entscheidung verallgemeinerungsfähig ist.
+
+Geschützt wird von Art. 11 I GG nicht nur die positive, sondern auch die
+**negative** Freizügigkeit. Jede:r hat damit das Recht, einen
+Ortswechsel nicht vorzunehmen. Umfasst ist davon auch der Schutz vor
+Zwangsumsiedlung.[^13] Ebenfalls geschützt ist die Einreise, um
+Aufenthalt in der Bundesrepublik Deutschland zu nehmen, sowie die
+Einwanderung, um Wohnsitz zu erlangen. [^14]
+
+**Nicht** umfasst vom Schutzbereich des Art. 11 I GG ist die Benutzung
+eines bestimmten Beförderungsmittels.
+
+**Examenswissen**
+
+Ebenfalls nicht umfasst von Art. 11 I GG ist die **Ausreise** und
+**Auswanderung**.[^15] Begründet wird dies zum einen mit dem Wortlaut
+„im ganzen Bundesgebiet"; bei einer Ausreise liegen die Endpunkte der
+Ortswechsel nicht in der Bundesrepublik. Zum anderen ist die
+Entstehungsgeschichte des Art. 11 I GG zu beachten. Der Gesetzgeber hat
+bei der Formulierung der Einschränkungstatbestände offensichtlich an
+Beschränkungen der innerstaatlichen Freizügigkeit gedacht, aber nicht an
+die in Deutschland schon seit dem Ersten Weltkrieg ununterbrochenen
+Beschränkungen der Ausreisefreiheit.[^16]
+
+**Examenswissen**
+
+In der Covid-19-Pandemie ist Art. 11 GG sehr relevant geworden, da es
+teilweise zu Grenzschließungen gekommen ist, wodurch Menschen aus
+Deutschland nicht mehr ausreisen konnten. Auch wurde von manchen
+Gerichten beschlossen, dass das zeitweise herrschende
+Beherbergungsverbot gegen Art. 11 I GG verstößt.[^17] Ebenfalls betrafen
+die Ausgangsbeschränkungen den Schutzbereich der Freizügigkeit. Weitere
+Ausführungen zur Covid-19-Pandemie finden sich im Kapitel 18.3 zu [Art.
+2 II
+GG](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG#PandemiePflichten).
+
+### II. Persönlicher Schutzbereich
+
+Art. 11 I GG ist ein sogenanntes „Deutschengrundrecht". Träger:in des
+Grundrechts auf Freizügigkeit ist damit jede natürliche Person, die
+Deutsche:r im Sinne des Art. 116 GG ist. Für EU-Bürger:innen ist
+ein [äquivalenter
+Grundrechtsschutz](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Deutschengrundrechte_und_EU-Ausl%C3%A4nder:innen)[^18]
+herzustellen. Von Art. 11 GG sind auch ohne
+Weiteres [**Minderjährige**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Minderj%C3%A4hrige)[^19] umfasst.
+
+Auch inländische **juristische Personen des Privatrechts** können sich
+auf Art. 11 GG berufen, wie sich aus [Art. 19 III
+GG](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:Art._19_III_GG)[^20] ergibt.
+Sie sind zwar nicht in ihrer personalen Lebensgestaltung betroffen,
+allerdings dient die Freizügigkeit auch der Entwicklung des
+Wirtschaftslebens.[^21] Dies beinhaltet die freie Wahl sowie Verlagerung
+oder Beibehaltung eines Sitzes. Wichtig ist hier, dass meist eine
+Abgrenzung zu Art. 12 GG erforderlich ist. [Juristischen Personen aus
+Mitgliedstaaten der
+EU](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:EU-jP)
+[^22] kommt der gleiche Grundrechtsschutz zu.
+
+## B. Eingriff
+
+Ein Eingriff in Art. 11 I GG wäre beispielsweise ein Aufenthaltsverbot,
+ein Platzverweis oder die Sperrung eines Gebiets. Allgemeine Gesetze,
+die die Freizügigkeit nicht gezielt betreffen, stellen keinen Eingriff
+in Art. 11 dar. Begründet wird dies unter anderem damit, dass Art. 11 II
+GG nur Einschränkungsmöglichkeiten für unmittelbare Eingriffe
+enthält.[^23]
+
+> **Beispiel:** Wohnortzuweisungsgesetz hindert nur mittelbar an der
+> Wahl eines anderen Wohnorts als dem Zugewiesenen[^24]
+
+## C. Rechtfertigung
+
+### I. Einschränkbarkeit des Grundrechts
+
+Das Grundrecht auf Freizügigkeit unterliegt einem [qualifizierten
+Gesetzesvorbehalt](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Pr%C3%BCfung_Freiheitsgrundrecht/_Einschr%C3%A4nkbarkeit_des_Grundrechts_-_Schranken#Anker:QualGesetzesvorb)[^25] (Art. 11 II GG).
+In das Recht auf Freizügigkeit kann nur durch Gesetz oder aufgrund eines
+Gesetzes eingegriffen werden und nur aus einem legitimen Zweck im Sinne
+des Art. 11 II GG. Gesetze im Sinne des Art. 11 II GG können
+grundsätzlich Bundes‐ und Landesgesetze sein. Die ausschließliche
+Gesetzgebungszuständigkeit des Bundes nach Art. 73 I Nr. 3 GG umfasst
+zwar die gesetzliche Ausgestaltung der Freizügigkeit, verdrängt aber
+nicht die herkömmliche Regelungszuständigkeit der Länder im Bereich der
+Abwehr unmittelbarer Gefahren. Beispielsweise ist der in Art. 11 II GG
+genannte Katastrophenschutz Gegenstand der Landesgesetzgebung.
+
+### II. Grenzen der Einschränkbarkeit
+
+Weiterhin sind die
+sogenannten [Schranken-Schranken](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Pr%C3%BCfung_Freiheitsgrundrecht/_Grenzen_der_Einschr%C3%A4nkbarkeit_-_Schranken-Schranken)[^26],
+also bestimmte materiellrechtliche Anforderungen an die gesetzliche
+Grundlage, zu beachten. Dazu gehört insbesondere der Grundsatz
+der [Verhältnismäßigkeit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Pr%C3%BCfung_Freiheitsgrundrecht/_Grenzen_der_Einschr%C3%A4nkbarkeit_-_Schranken-Schranken#Anker:Verh%C3%A4ltnism%C3%A4%C3%9Figkeit)[^27].
+Es ist daher sinnvoll, die in Art. 11 II GG gestellten Anforderungen im
+Rahmen der Prüfung des legitimen Zwecks zu untersuchen. Welche **Zwecke
+legitim** sind, wird in Art. 11 II GG abschließend aufgeführt.
+
+Der **Notstandsvorbehalt** besagt, dass die Freizügigkeit beim
+sogenannten inneren Staatsnotstand (Art. 91 GG) eingeschränkt werden
+kann.
+
+**Weiterführendes Wissen**
+
+Damit gemeint sind Revolutionen, Staatsstreiche und andere Handlungen,
+die darauf abzielen, die Bundesrepublik in ihrer Staatsform oder
+Existenz zu verändern oder beseitigen. Bislang wurde von dem
+Notstandsvorbehalt noch kein Gebrauch gemacht.
+
+Zur Bekämpfung von Seuchen und Katastrophen kann die Freizügigkeit
+ebenfalls eingeschränkt werden (**Seuchen- und Katastrophenvorbehalt**).
+Für eine Seuchengefahr ist erforderlich, dass es sich um eine Krankheit
+handelt, die unmittelbar oder mittelbar auf den Menschen übertragen
+werden kann (vgl. [§ 1
+Infektionsschutzgesetz](https://www.gesetze-im-internet.de/ifsg/__1.html#abs1%7C)).
+Naturkatastrophen und Unglücksfälle erfordern eine Unvorhersehbarkeit
+der Gefahrverwirklichung sowie die Bedrohung einer Vielzahl von Menschen
+oder eines größeren Gebiets. Naturkatastrophen entstehen durch
+Naturgewalten, während Unglücksfälle auf menschlicher Gefahrsetzung
+beruhen.[^28]
+
+> **Beispiel:** Aufgrund einer Bombenentschärfung wird die Bevölkerung
+> in einem bestimmten Gebiet evakuiert.
+
+**Examenswissen**
+
+In der Covid-19-Pandemie ist dieser Vorbehalt sehr relevant geworden. In
+den Bundesländern wurden Rechtsverordnungen erlassen, die sich auf [§§
+28](https://www.gesetze-im-internet.de/ifsg/__28.html#abs1%7C), [28a](https://www.gesetze-im-internet.de/ifsg/__28a.html#abs1%7C), [32
+Satz 1
+IfSG](https://www.gesetze-im-internet.de/ifsg/__32.html#abs1%7C) stützten.
+Für diese Corona-Verordnungen ist im Einzelfall zu prüfen, inwiefern sie
+in den Schutzbereich des Art. 11 GG eingreifen und ob dieser Eingriff
+aufgrund des Seuchen- und Katastrophenvorbehalts gerechtfertigt ist.
+
+Die Freizügigkeit kann außerdem eingeschränkt werden, um die Jugend vor
+Verwahrlosung zu schützen (**Jugendschutzvorbehalt**). Unter „Jugend"
+versteht man in diesem Sinne alle Personen, die das 18. Lebensjahr noch
+nicht erreicht haben.[^29] Verwahrlosung meint dabei eine Gefährdung des
+Wohls von Kindern und Jugendlichen in körperlicher, seelischer oder
+geistiger Hinsicht.[^30]
+
+> **Beispiel:** Der 16-jährige A reißt von Zuhause aus, um bei seinem
+> alkoholabhängigen Freund zu leben. Seine Eltern wenden sich an das
+> Jugendamt, welches A
+> gemäß [§ 42 Sozialgesetzbuch VIII](https://www.gesetze-im-internet.de/sgb_8/__42.html#abs1%7C) in
+> Obhut nimmt. Ein Eingriff in sein Recht auf Freizügigkeit liegt vor.
+> Dieser lässt sich allerdings durch den Jugendschutzvorbehalt
+> verfassungsrechtlich rechtfertigen.
+
+Auch um strafbaren Handlungen vorzubeugen, kann die Freizügigkeit
+eingeschränkt werden (**Kriminalvorbehalt**). Vorschriften zur
+Einschränkung der Freizügigkeit ergeben sich in der Regel aus dem StGB
+(z.B. §§ 56 ff., §§ 68 ff. StGB) oder aus den Landespolizeigesetzen.
+Erforderlich ist, dass es sich um präventive Maßnahmen handelt; ein
+repressives Einschreiten (z.B. Untersuchungshaft) wird also nicht
+erfasst.
+
+> **Beispiel:** [ 56c II Nr. 1
+> StGB](https://www.gesetze-im-internet.de/stgb/__56c.html#abs1%7C) (aufenthaltsbezogene
+> Weisungen bei Strafaussetzung zur Bewährung), [§ 68b
+> StGB](https://www.gesetze-im-internet.de/stgb/__68b.html#abs1%7C) (aufenthaltsbezogene
+> Weisungen der Führungsaufsicht) und [§ 10 I Nr.
+> 1 und 2 JGG](https://www.gesetze-im-internet.de/jgg/__10.html#abs1%7C) (aufenthaltsbezogene
+> Erziehungsmaßnahmen).
+
+Zusätzlich sind kollidierendes Verfassungsrecht sowie
+das [Zitiergebot](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Pr%C3%BCfung_Freiheitsgrundrecht/_Grenzen_der_Einschr%C3%A4nkbarkeit_-_Schranken-Schranken#Anker:Zitiergebot)[^31]
+des Art. 19 I 2 GG zu beachten. Außerdem wird Art. 11 I GG durch Art.
+17a II GG eingeschränkt. Hiernach kann die Freizügigkeit von
+Wehrpflichtigen und Zivildienstleistenden beschränkt werden, wenn dies
+der Verteidigung und dem Schutz der Bevölkerung dient.[^32]
+
+## D. Grundrechtskonkurrenzen
+
+Zwischen Art. 11 GG und  [Art. 2 II 2, 104
+GG](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilit%C3%A4t/_Freiheit_der_Person_-_Art._2_II_2,_104_GG)[^33]
+gibt es kein Konkurrenzverhältnis, da beide Grundrechte unterschiedliche
+Schutzgüter haben. Art. 11 GG schützt die Hinbewegungsfreiheit, also
+Fälle, in denen der:die Grundrechtsträger:in einen Ort aufsuchen will,
+um dort Aufenthalt oder Wohnsitz zu nehmen. Art. 2 II 2, 104 GG hingegen
+schützt die körperliche Fortbewegungsfreiheit, also die Freiheit, einen
+Ort zu verlassen.
+
+> **Beispiel:** Evakuierung wegen Bombenentschärfung
+> (Freiheitsentziehung, um Aufenthalt in einem bestimmten Gebiet zu
+> verhindern; daher Art. 11 GG einschlägig)
+
+Die allgemeine Handlungsfreiheit aus Art. 2 I GG schützt
+Ortsveränderungen, die von Art. 11 GG und Art. 2 II 2, 104 GG nicht
+erfasst sind (wie beispielsweise die Ausreisefreiheit).[^34]
+
+**Weiterführendes Wissen**
+
+Auch gegenüber Art. 6 II GG gibt es kein Konkurrenzverhältnis, selbst
+wenn die Kinder selbst Grundrechtsträger:innen sind. Nach Art. 6 II GG
+und § 163 BGB wird der Aufenthaltsort der Kinder durch die Eltern
+bestimmt. Diese Entscheidungen der Eltern sind von Art. 11 GG geschützt.
+Wegen Art. 6 II GG kann es kein eigenes Recht der Kinder auf Bestimmung
+ihres Aufenthalts geben, das mit einem solchen der Eltern kollidieren
+würde.
+
+## E. Europäische und internationale Bezüge
+
+Im internationalen Kontext nimmt die Freizügigkeit eine wichtige
+Stellung ein. Sie ist eine völkerrechtlich anerkannte
+Menschenrechtsgarantie.[^35] Diese völkerrechtlichen Gewährleistungen
+gehen über den Schutz des Art. 11 GG hinaus, da sie nicht auf die
+Staatsangehörigkeit der betroffenen Personen abstellen. Auch in der
+Grundrechte-Charta ([Art. 45 I
+GRCh](https://dejure.org/gesetze/GRCh/45.html#:~:text=1)%20Die%20Unionsb%C3%BCrgerinnen%20und%20Unionsb%C3%BCrger,frei%20zu%20bewegen%20und%20aufzuhalten.%7CArt.))
+und in der Europäischen Menschenrechtskonvention ([Art. 2 des 4. ZP zur
+EMRK](https://www.menschenrechtskonvention.eu/protokoll-nr-4-emrk-9266/#1-artikel-2---freiz%C3%BCgigkeit))
+ist die Freizügigkeit verankert.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Das Grundrecht auf Freizügigkeit schützt die Freiheit, im Bundesgebiet
+  Aufenthalt und Wohnsitz zu nehmen. Auch juristische Personen können
+  sich auf Art. 11 I GG berufen. Ob und inwiefern sich
+  EU-Ausländer:innen auf Art. 11 I GG berufen können, ist umstritten.
+
+- Im Rahmen der Prüfung der Verhältnismäßigkeit des Eingriffs sind die
+  in Art. 11 II GG genannten legitimen Zwecke zu beachten.
+
+## Weiterführende Studienliteratur
+
+- Binke Hamdan, Das Grundrecht auf Freizügigkeit nach Art. 11 GG, JA
+  2019, S. 165--171
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+[^1]: Jarass, in: Jarass/Pieroth, GG, 16. Aufl. 2020, Art. 11 Rn. 1.
+
+[^2]: [[BVerfG, Urt. v. 17.12.2013, Az.: 1 BvR 3139/08, Rn.
+    252]{.underline}](http://www.bverfg.de/e/rs20131217_1bvr313908.html#abs252|)
+    = NVwZ 2014, 211 (223) -- Garzweiler.
+
+[^3]: Siehe zu Art. 2 II 2, 104 GG Würkert, § 25.1 in diesem Lehrbuch.
+
+[^4]: OVG Bremen, Beschl. v. 24.11.2008, Az.: S 2 B 558/08 = NVwZ-RR
+    2009, 424; Gusy, in: v. Mangoldt/Klein/Starck, Kommentar zum
+    Grundgesetz, 7. Aufl. 2018, Art. 11 Rn. 49.
+
+[^5]: [[[Beschl. v. 7.5.1953, Az.: 1 BvL 104/52, Rn.
+    27]{.underline}](https://www.servat.unibe.ch/dfr/bv002266.html#abs1%7CBVerfG,) =
+    BVerfGE 2, 266 (273) --
+    Notaufnahme;](http://servat.unibe.ch/dfr/bv002266.html|) [[BVerfG,
+    Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn.
+    65]{.underline}](https://www.servat.unibe.ch/dfr/bv080137.html#abs65|)
+    = BVerfGE 80, 137 (150) -- Reiten im Walde; [[BVerfG, Urt. v.
+    17.3.2004, Az.: 1 BvR 1266/00, Rn.
+    44]{.underline}](http://www.bverfg.de/e/rs20040317_1bvr126600.html#abs44|)
+    = BVerfGE 110, 177 (190 f.).
+
+[^6]: Pieroth, JuS 1985, 81 (83); in Anlehnung an § 7 BGB.
+
+[^7]: Kunig, Jura 1980, 306 (308).
+
+[^8]: Hamdan, JA 2019, 165 (166).
+
+[^9]: Dicke, in: v. Münch, 2. Aufl. 1981, GG-Kommentar, Art. 11 Rn. 8,
+    heute in Münch/Kunig, 7. Aufl. 2021, von Kunig/Graf von Kielmansegg
+    nicht mehr vertreten.
+
+[^10]: Jarass, in: Jarass/Pieroth, GG, 16. Aufl. 2020, Art. 11 Rn. 2.
+
+[^11]: BVerfG, Beschl. v. 25.3.2008, Az.: 1 BvR 1548/02, Rn. 25.
+
+[^12]: BVerfG, Beschl. v. 25.3.2008, Az.: 1 BvR 1548/02, Rn. 26.
+
+[^13]: [[BVerfG, Urt. v. 17.12.2013, Az.: 1 BvR 3139/08, Rn.
+    254]{.underline}](http://www.bverfg.de/e/rs20131217_1bvr313908.html#abs254|)
+    = NVwZ 2014, 211 (223) -- Garzweiler.
+
+[^14]: [[Beschl. v. 7.5.1953, Az.: 1 BvL 104/52, Rn.
+    27](https://www.servat.unibe.ch/dfr/bv002266.html#abs1%7CBVerfG,) ]{.underline}=
+    BVerfGE 2, 266 (273) -- Notaufnahme.
+
+[^15]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn.
+    6]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html#abs6|)
+    = BVerfGE 6, 32 (34).
+
+[^16]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn.
+    11]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html#abs11|)
+    = BVerfGE 6, 32 (34).
+
+[^17]: VGH Baden-Württemberg, Beschl. v. 15.10.2020, Az.: 1 S 3156/20;
+    OVG Berlin-Brandenburg, Beschl. v. 16.10.2020, Az.: 11 S 87/20; OVG
+    Niedersachsen, Beschl. v. 15.10.2020, Az.: 13 MN 371/20.
+
+[^18]: Siehe zum Grundrechtsschutz für EU-Bürger:innen González Hauck, §
+    2 A.II., in diesem Lehrbuch.
+
+[^19]: Siehe zum Grundrechtsschutz von Minderjährigen González Hauck, §
+    2 B., in diesem Lehrbuch.
+
+[^20]: Siehe zum Grundrechtsschutz für juristische Personen Ramson, § 3
+    A., in diesem Lehrbuch.
+
+[^21]: Epping, Grundrechte, 9. Aufl. 2021, Rn. 742.
+
+[^22]: Siehe zum Grundrechtsschutz für ausländische juristische Personen
+    Ramson, § 3 A.II.2., in diesem Lehrbuch.
+
+[^23]: Kunig, in: v. Münch/Kunig, GG-Kommentar, 7. Aufl. 2021, Art. 11
+    Rn. 40.
+
+[^24]: [[BVerfG, Urt. v. 17.3.2004, Az.: 1 BvR 1266/00, Rn.
+    34]{.underline}](http://www.bverfg.de/e/rs20040317_1bvr126600.html#abs34|)
+    = BVerfGE 110, 177 (191).
+
+[^25]: Siehe zum qualifizierten Gesetzesvorbehalt Milas, § 6 C.II.2., in
+    diesem Lehrbuch.
+
+[^26]: Siehe zu Schranken-Schranken Milas, § 7, in diesem Lehrbuch.
+
+[^27]: Siehe zur Verhältnismäßigkeit Milas, § 7 A.II.6., in diesem
+    Lehrbuch.
+
+[^28]: Epping, Grundrechte, 9. Aufl. 2021, Rn. 754.
+
+[^29]: Durner, in: Maunz/Dürig, GG-Kommentar, 92. EL August 2020, Art.
+    11 Rn. 148.
+
+[^30]: BVerfG, Beschl. v. 17.2.1982, Az.: 1 BvR 188/80, Rn. 43 = BVerfGE
+    60, 79 (91).
+
+[^31]: Siehe zum Zitiergebot Milas, § 7 A. II. 5., in diesem Lehrbuch.
+
+[^32]: Durner, in: Maunz/Dürig, GG-Kommentar, 92. EL August 2020, Art.
+    11 Rn. 156.
+
+[^33]: Siehe zu Art. 2 II 2, 104 GG Würkert, § 25.1, in diesem Lehrbuch.
+
+[^34]: Gusy*,* in: v. Mangoldt/Klein/Starck, Kommentar zum Grundgesetz,
+    7. Aufl. 2018, Art. 11 Rn. 68.
+
+[^35]: Wollenschläger, in: Dreier, Grundgesetz-Kommentar, 3. Aufl. 2013,
+    Art. 11 Rn. 10; Kunig/Graf von Kielmansegg, in: von Münch/Kunig,
+    GG-Kommentar, 7. Aufl. 2021, Art. 11 Rn. 10.

@@ -1,0 +1,1106 @@
+# § 22 Religion & Familie
+
+Die [[Religions-, Weltanschauungs- und
+Gewissensfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG)
+aus Art. 4 GG stellt die Entfaltung persönlicher religiöser,
+weltanschaulicher oder gewissensbezogener Überzeugungen im öffentlichen
+Raum unter Schutz, entfacht aber auch Debatten über den Umgang mit
+Religion in der pluralen Gesellschaft. Der grundrechtliche Schutz von
+[[Ehe &
+Familie]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Ehe_%26_Familie_-_Art._6_GG)
+aus Art. 6 GG normiert besondere Rechte für Ehe und Familie, ist aber
+mit einer besonderen Verantwortung, wie etwa der Elterverantwortung,
+verbunden. Art. 7 GG stellt das ganze
+[[Schulwesen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Schule_-_Art._7_GG)
+unter staatliche Aufsicht und bringt dadurch deutlich zum Ausdruck, dass
+Bildung in der öffentlichen Verantwortung liegt. Die allgemeine
+Schulaufsicht erstreckt sich dabei auch auf die Einrichtung und
+Durchführung des Religionsunterrichts sowie auf den Betrieb von
+Privatschulen.
+
+Diese drei Grundrechtsnormen stehen in engen sachlichen
+**Zusammenhängen** und haben signifikante Schnittmengen: Art. 4 GG und
+Art. 6 GG befassen sich mit der **Reichweite des religiösen
+Erziehungsrechts der Eltern** -- auch und gerade im Hinblick auf die
+eigenständige Religionsfreiheit des Kindes. Im Kontext von Art. 4 GG und
+Art. 7 GG geht es unter anderem um die Frage, welcher
+**verfassungsrechtliche Spielraum für den Religionsunterricht an
+Schulen** besteht. Mit Art. 7 II, III GG bestehen hierfür auch
+gesonderte Bestimmungen, die einerseits die Einrichtung des
+Religionsunterrichts garantieren, gleichzeitig jedoch die (negative)
+Glaubens- und Weltanschauungsfreiheit von Schüler:innen, Eltern und
+Lehrer:innen berücksichtigen. Art. 6 GG und Art. 7 GG werfen im
+Verhältnis untereinander vor allem die Frage auf, welche Möglichkeiten
+für Eltern bestehen, im Bildungssystem für eine angemessene
+**Berücksichtigung ihrer elterlichen Überzeugungen** und Interessen
+sorgen zu können.
+
+Vor dem Hintergrund, dass die drei Grundrechtsnormen in diesem Kapitel
+an komplexe Spannungsfelder zwischen individualrechtlichen Ansprüchen
+und öffentlicher Verantwortung ansetzen, ist es wenig verwunderlich,
+dass Diskussionen über thematisch einschlägige verfassungsrechtliche
+beziehungsweise verfassungsrechtsrelevante Paradigmenwechsel meist sehr
+kontrovers verlaufen. Dies zeigte sich beispielsweise in der
+einfachgesetzlichen Ausdehnung des Ehebegriffs[^1], in der Debatte über
+eine mögliche Hinzufügung von expliziten Kinderrechten im
+Grundgesetz[^2] oder aber im Gesetzgebungsverfahren über
+beamtenrechtliche Vorschriften[^3], die Grenzen für ein selbstbestimmtes
+Erscheinungsbild setzen. Im Spannungsfeld von staatlicher Schulaufsicht
+und elterlichem Erziehungsrecht gilt dies auch für das Thema
+Schulpflicht, das im Hinblick auf das sogenannte „home-schooling" immer
+wieder Gegenstand nationaler wie auch internationaler Entscheidungen und
+Debatten ist.[^4] Ferner sorgte die Kollision von Versammlungsfreiheit
+und Schulpflicht mit Beginn der „Fridays for future"-Demonstrationen für
+kontroverse rechtspolitische Debatten.[^5] Während islamischer
+Religionsunterricht bereits in mehreren Bundesländern -- zum Teil im
+Rahmen von Modellversuchen -- an öffentlichen Schulen eingeführt worden
+ist,[^6] bleibt die Kontroverse um dessen formelle, materielle wie auch
+tatsächliche Voraussetzungen bestehen.[^7]
+
+# § 22.1 Religions-, Weltanschauungs- und Gewissensfreiheit -- Art. 4 GG
+
+**Autor:** [[Stephan
+Gerbig]{.underline}](https://de.wikibooks.org/wiki/Benutzer:StephanGerbig)
+
+> **Notwendiges Vorwissen:** [[Prüfung eines
+> Freiheitsgrundrechts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[allgemeine Handlungsfreiheit -- Art. 2 I
+> GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG)
+>
+> **Lernziel:** Religions- und Weltanschauungsfreiheit sowie die
+> Gewissensfreiheit als höchstpersönliche Grundrechte kennenlernen,
+> Überblick über den Prüfungsaufbau in der Klausur gewinnen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Art. 4 GG statuiert die **Religions- und Weltanschauungsfreiheit** sowie
+die **Gewissensfreiheit**. Zur Religions- und Weltanschauungsfreiheit
+gehört auch die ungestörte Religionsausübung (Art. 4 II GG). Sie ist als
+**einheitliches Grundrecht** zu verstehen, welches sich aus den ersten
+beiden Absätzen des Art. 4 GG zusammensetzt.[^8]
+
+**Examenswissen**
+
+Die Religionsfreiheit ist stark durch historische Vorläufer geprägt.
+Dies zeigt sich auch darin, dass Art. 140 GG immer noch auf einzelne
+Artikel der Weimarer Reichsverfassung zum Religionsverfassungsrecht
+Bezug nimmt und diese so in das Grundgesetz inkorporiert. Während auch
+die Gewissensfreiheit schon Bestandteil der Weimarer Reichsverfassung
+war (Art. 135 WRV), sind das Recht auf Kriegsdienstverweigerung sowie
+die Weltanschauungsfreiheit als individuelle Grundrechte erstmals mit
+dem Grundgesetz verfassungsrechtlich normiert worden; die Weimarer
+Reichsverfassung hatte Weltanschauungsgemeinschaften aber schon den
+Religionsgemeinschaften gleichgestellt (Art. 137 VII WRV).
+
+## A. Religions- und Weltanschauungsfreiheit
+
+Die Religions- und Weltanschauungsfreiheit ist stark durch die
+Menschenwürde geprägt[^9] und gehört zu den Grundrechten, die nicht nach
+Art. 18 GG verwirkt werden können.[^10] Sie wird durch eine Vielzahl
+weiterer verfassungsrechtlicher Bestimmungen flankiert.[^11]
+
+### I. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Unter einer **Religion** oder einer Weltanschauung ist eine mit der
+Person des Menschen verbundene Gewissheit „über bestimmte Aussagen zum
+Weltganzen sowie zur Herkunft und zum Ziel des menschlichen Lebens zu
+verstehen"; einer Religion liegt dabei eine den Menschen überschreitende
+und umgreifende Wirklichkeit (transzendent) zugrunde, während sich eine
+Weltanschauung demgegenüber auf rein innerweltliche Bezüge (immanent)
+beschränkt.[^12] Unerheblich ist, um welche Religion bzw. Weltanschauung
+es sich handelt: Das Grundgesetz kennt keine Staatsreligion (Art. 140 GG
+i.V.m. Art. 137 I WRV) und ist dem religionsverfassungsrechtlichen
+Grundsatz der Gleichbehandlung von Religionsgemeinschaften (sogenannte
+„**Parität**") verpflichtet: Hieraus folgt, dass der Staat allen
+Religions- und Weltanschauungsgemeinschaften inhaltlich neutral
+gegenüberstehen muss und sich nicht mit einer bestimmten Religions- oder
+Weltanschauungsgemeinschaft identifizieren darf.[^13] Dies gilt auch im
+Hinblick auf etablierte Religions- und
+Weltanschauungsgemeinschaften.[^14]
+
+Klassischerweise wird bei der Religions- und Weltanschauungsfreiheit
+zwischen der inneren Freiheit (**forum internum**) und der äußeren
+Freiheit (**forum externum**) unterschieden[^15]:
+
+Zur **inneren Freiheit** gehört nicht nur die Freiheit, einen Glauben zu
+haben -- oder keinen Glauben haben zu wollen (sog. negative
+Religionsfreiheit[^16]) --, sondern auch die Religionsausübung im
+privaten Bereich.
+
+> **Beispiel:** der häusliche Gottesdienst; die Möglichkeit zum Reden
+> über den eigenen Glauben und zum religiösen Bekenntnis im
+> nachbarschaftlich-kommunikativen Bereich; das Gebet und der
+> Gottesdienst abseits der Öffentlichkeit in persönlicher Gemeinschaft
+> mit anderen Gläubigen dort, wo man sich nach Treu und Glauben unter
+> sich wissen darf (sogenanntes „religiöses Existenzminimum")[^17]
+
+Zur **äußeren Freiheit** gehört es, den Glauben zu manifestieren, zu
+bekennen und zu verbreiten. Hier ist ein umfassendes Verständnis
+geboten: Von der äußeren Freiheit sind nicht nur kultische Handlungen,
+die Ausübung sowie die Beachtung religiöser Gebräuche, die religiöse
+Erziehung, freireligiöse und atheistische Feiern sowie andere Äußerungen
+des religiösen und weltanschaulichen Lebens umfasst[^18]; vielmehr
+umfasst die äußere Freiheit auch das Recht, sein gesamtes Verhalten an
+den Lehren seines Glaubens auszurichten und seiner inneren
+Glaubensüberzeugung gemäß zu handeln. Nicht erforderlich ist, dass
+bestimmte Verhaltensweisen von der jeweiligen Lehre als zwingend
+erwartet werden.[^19]
+
+Dies führt dazu, dass die Religions- und Weltanschauungsfreiheit einen
+sehr weiten Schutzbereich haben kann und im Einzelfall klärungsbedürftig
+ist, ob eine gewisse Verhaltensweise als zum Schutzbereich der
+Religions- und Weltanschauungsfreiheit zugehörig betrachtet werden kann.
+Für die **Klärung im Einzelfall** sind folgende Kriterien maßgeblich:
+Die Religions- und Weltanschauungsfreiheit nach Art. 4 GG überlässt es
+der einzelnen Person, selbst zu entscheiden, welche religiösen oder
+weltanschaulichen Verhaltensweisen sie für sich annimmt und befolgt oder
+ablehnt.[^20] Vor diesem Hintergrund ist die Frage, welche
+Verhaltensweise schon oder noch in den sachlichen Schutzbereich der
+Religions- und Weltanschauungsfreiheit fällt, maßgeblich abhängig von
+dem **Selbstverständnis** der betroffenen Personen. Staatliche Stellen
+sind deshalb dazu verpflichtet, sich im Kontext von etwaigen
+Grundrechtseingriffen mit den individuellen religiösen oder
+weltanschaulichen Ansichten der betroffenen Personen
+auseinanderzusetzen.[^21]
+
+Indes würde eine alleinige Bestimmung nach dem subjektiven
+Selbstverständnis dazu führen, dass die Religions- und
+Weltanschauungsfreiheit grenzenlos werden kann. Vor diesem Hintergrund
+dürfen staatliche Stellen eine religiöse oder weltanschauliche
+Überzeugung zwar nicht bewerten, aber zumindest prüfen, ob die
+Motivation für eine gewisse Verhaltensweise hinreichend **substantiiert
+dargelegt** ist und sich in plausibler Weise als eine religiöse bzw.
+weltanschauliche Motivation qualifizieren lässt.[^22]
+
+**Weiterführendes Wissen**
+
+Das BVerfG hat auch bereits Mitgliedern der sogenannten Osho-Bewegung
+zugesprochen, sich jedenfalls auf die Weltanschauungsfreiheit berufen zu
+können; in diesem Kontext erklärte es auch eine gleichzeitige
+wirtschaftliche Betätigung als unschädlich, solange die ideellen
+Zielsetzungen nicht nur als Vorwand für wirtschaftliche Aktivitäten
+dienen.[^23]
+
+Umstritten ist, ob auch Mitglieder der Scientology-Kirche -- oder gar
+diese selbst im Wege der kollektiven Religions- bzw.
+Weltanschauungsfreiheit -- den Schutz der Religions- bzw. der
+Weltanschauungsfreiheit in Anspruch nehmen können; das BVerwG hat dies
+im Hinblick auf Mitglieder der Scientology-Kirche in der Vergangenheit
+schon bejaht, das BVerfG hat dies bisher offen gelassen.[^24] Der EGMR
+hat in einem gegen Russland gerichteten Verfahren die Scientology-Kirche
+im Schutzbereich der Vereinigungsfreiheit nach Art. 11 EMRK verortet,
+diese aber ergänzend im Lichte der Religionsfreiheit nach Art. 9 EMRK
+ausgelegt.[^25]
+
+Im Rahmen einer neutralen, allgemeingültigen und nicht konfessionell
+oder weltanschaulich gebundenen Betrachtung ist deshalb bei der Frage,
+ob eine gewisse Verhaltensweise in den Schutzbereich der Religions- und
+Weltanschauungsfreiheit zu lesen ist, auch das Selbstverständnis der
+Religions- und Weltanschauungsgemeinschaft zu berücksichtigen.[^26] Dies
+führt jedoch keineswegs zu dem Automatismus, dass das
+Mehrheitsverständnis innerhalb einer Religions- oder
+Weltanschauungsfreiheit maßgeblich ist: Insbesondere dann, wenn
+innerhalb einer Religions- oder Weltanschauungsgemeinschaft
+divergierende Ansichten vertreten werden, käme eine Orientierung am
+Mehrheitsverständnis einer unzulässigen Bewertung gleich.[^27] Bei der
+zulässigen Plausibilitätsprüfung müssen deshalb alle in Betracht
+kommenden Deutungsmöglichkeiten berücksichtigt werden.[^28]
+
+**Examenswissen**
+
+Dies beschränkt sich nicht nur auf Deutungsmöglichkeiten, die von
+Autoritäten innerhalb der jeweiligen Religions- und
+Weltanschauungsgemeinschaft vertreten werden, sondern gilt auch für
+hinreichend plausible eigenständige Deutungen der individuellen Person;
+dies folgt notwendigerweise aus dem Umstand, dass die Religions- und
+Weltanschauungsfreiheit von der Würde des Menschen und der freien
+Entfaltung der Persönlichkeit in Selbstbestimmung und Eigenverantwortung
+geprägt ist.[^29]
+
+Es gibt jedoch Formen vermeintlich religiös oder weltanschaulich
+motivierter Verhaltensweisen, die vom Schutzbereich der Religions- und
+Weltanschauungsfreiheit **ausgenommen** sind: Dies ist der Fall, wenn
+die Religions- oder Weltanschauungsfreiheit missbräuchlich dafür
+verwendet wird, um die Würde anderer Personen zu verletzen.[^30]
+
+> **Beispiel:** religiöse Riten der Tempelunzucht, der Menschopfer, der
+> Witwenverbrennung oder Polygamie[^31]
+
+Demgegenüber ist nicht bereits automatisch jede tatbestandliche
+Verwirklichung von Strafnormen automatisch vom Schutzbereich der
+Religions- und Weltanschauungsfreiheit ausgenommen, vielmehr kann Art. 4
+GG auch auf die Auslegung und Anwendung von Strafnormen
+ausstrahlen.[^32]
+
+#### 2. Persönlicher Schutzbereich
+
+Jede natürliche Person kann sich auf die individuelle Religionsfreiheit
+im Sinne des Art. 4 I, II GG berufen. Dies gilt auch für Kinder.
+
+**Weiterführendes Wissen**
+
+Folgerichtig prüfen das BVerwG und das BVerfG Sachverhalte, die die
+Religionsfreiheit von Kindern unter 14 Jahren betreffen, auch primär am
+Maßstab der Religionsfreiheit des Kindes, nicht aber am Maßstab des
+religiösen Erziehungsrechts.[^33] Zwar wird im Hinblick auf die
+Religionsfreiheit von Kindern in der Literatur häufig Bezug genommen auf
+das Gesetz über die religiöse Kindererziehung (KErZG), welches als
+vorkonstitutionelles Recht gemäß Art. 123 I GG fort gilt. [§ 5
+KErZG](https://www.gesetze-im-internet.de/kerzg/__5.html) schreibt vor,
+dass Kinder ab 14 Jahren das Recht haben, über das eigene Bekenntnis
+frei entscheiden zu können, und bereits ab 12 Jahren nicht mehr gegen
+ihren Willen in einem anderen als dem bisherigen Bekenntnis erzogen
+werden können. Diese Altersgrenzen haben jedoch lediglich eine
+Indizwirkung für die Prozessfähigkeit im Kontext der Religionsfreiheit
+und markieren zudem, ab welchem Alter etwaige Konflikte zwischen der
+Religionsfreiheit des Kindes und dem religiösen Erziehungsrecht der
+Eltern in jedem Fall unerheblich sind, weil das religiöse
+Erziehungsrecht der Eltern verdrängt wird. Die Altersgrenzen stellen
+jedoch weder die Grundrechtsträgerschaft von Kindern im Hinblick auf die
+Religionsfreiheit in Frage, noch die Fähigkeit von Kindern, ihre
+Religionsfreiheit selbst auszuüben. Jedenfalls mit der Ratifizierung der
+UN-Kinderrechtskonvention (UN-KRK), dessen [Art. 14
+UN-KRK](https://www.ohchr.org/en/professionalinterest/pages/crc.aspx)
+explizit die eigenständige Religionsfreiheit von Kindern
+festschreibt[^34], dürfte es hieran keinen Zweifel mehr geben.
+
+Trotz der Neutralität des Staates in Religionsfragen können sich auch
+Amtsträger:innen und Beamt:innen im öffentlichen Dienst sowie
+vergleichbare Personen, die den Staat repräsentierende Aufgaben ausüben,
+auf die Religions- und Weltanschauungsfreiheit berufen.[^35]
+
+Die Religions- und Weltanschauungsfreiheit steht auch **Vereinigungen**
+zu, die sich die partielle Pflege des religiösen oder weltanschaulichen
+Lebens ihrer Mitglieder zum Ziel gesetzt haben.[^36] Auch
+Religionsgemeinschaften, die gemäß Art. 140 GG i.V.m. Art. 137 V WRV
+über den Status als Körperschaft des öffentlichen Rechts verfügen,
+können sich auf die Religionsfreiheit nach Art. 4 I, II GG berufen; sie
+nehmen grundsätzlich keine Staatsaufgaben wahr, sind nicht in die
+Staatsorganisation eingebunden und unterliegen keiner staatlichen
+Aufsicht.[^37]
+
+### II. Eingriff
+
+Beim Eingriff in die Religions- und Weltanschauungsfreiheit sind, neben
+den allgemeinen Grundlagen zu einem Grundrechtseingriff[^38],
+Besonderheiten zu berücksichtigen.
+
+Das Neutralitätsgebot verpflichtet den Staat zu einer gewissen
+Zurückhaltung: Vor diesem Hintergrund sind staatliche **Warnungen** vor
+religiösen oder weltanschaulichen Gruppen, insbesondere dann, wenn
+entsprechende Warnungen ein deutliches Werturteil enthalten, als
+rechtfertigungsbedürftiger Grundrechtseingriff zu qualifizieren; der
+Staat muss sich hier zurechnen lassen, dass er durch derartige
+Äußerungen mittelbar-faktische Wirkungen auslösen kann.[^39]
+Demgegenüber greifen staatliche Darstellungen von Religions- und
+Weltanschauungsgemeinschaften, die keine diffamierende oder
+verfälschende Ausrichtung haben, sondern im Rahmen einer sachlich
+geführten Informationstätigkeit erfolgen, nicht in die Religions- und
+Weltanschauungsfreiheit ein.[^40]
+
+Auch die hoheitlich verursachte **Konfrontation mit religiösen
+Symbolen** kann einen Grundrechtseingriff darstellen: Zwar folgt aus der
+negativen Religions- und Weltanschauungsfreiheit kein Anspruch, von
+jeglicher Konfrontation mit anderen religiösen oder weltanschaulichen
+Einstellungen verschont zu werden.[^41] Ein rechtfertigungsbedürftiger
+Grundrechtseingriff in die negative Religions- und
+Weltanschauungsfreiheit Dritter liegt aber in den Fällen vor, in denen
+die in hoheitlicher Verantwortung liegenden Rahmenumstände (insbesondere
+die Dauer und die Intensität der Konfrontation mit einem religiösen
+Symbol) es fast unmöglich machen, der Konfrontation zu entgehen.
+
+> **Beispiel:** in Unterrichtsräumen oder Gerichtssälen hängende
+> Kreuze[^42]; Rechtsreferendarinnen, die im staatsanwaltlichen
+> Sitzungsdienst oder vergleichbaren Tätigkeiten (in denen die besondere
+> Neutralität sogar durch staatliche Bekleidungsvorschriften vorgegeben
+> ist) ein Kopftuch tragen[^43]
+
+Von Lehrkräften, die im Schulalltag ein Kopftuch oder vergleichbare
+religiös konnotierte Bekleidung tragen, geht hingegen nicht automatisch
+ein Eingriff in die negative Religionsfreiheit der Schüler:innen aus;
+dies ist erst dann der Fall, wenn die Lehrkräfte verbal für ihre
+religiöse Überzeugung werben und versuchen, Schüler:innen gezielt zu
+beeinflussen.[^44]
+
+### III. Rechtfertigung
+
+#### 1. Einschränkbarkeit des Grundrechts
+
+Die Religions- und Weltanschauungsfreiheit zählt zu den wenigen
+Grundrechten, die nur durch **verfassungsimmanente Schranken**
+beschränkt werden können.[^45] Hierbei ist ein schonender Ausgleich
+zwischen den betroffenen verfassungsrechtlich geschützten Positionen
+vorzunehmen (sogenannte [[praktische
+Konkordanz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#dd)_Angemessenheit)).[^46]
+Der Gesetzgeber ist jedoch dazu verpflichtet, in komplexen
+Kollisionsfällen durch eine gesetzliche Regelung die „Schranken der
+widerstreitenden Freiheitsgarantien jedenfalls so weit selbst zu
+bestimmen, wie eine solche Festlegung für die Ausübung dieser
+Freiheitsrechte wesentlich ist".[^47]
+
+**Weiterführendes Wissen**
+
+Zum Teil wird/wurde in Literatur und Rechtsprechung angenommen, dass in
+Art. 140 GG i.V.m. Art. 136 I WRV ein allgemeiner Gesetzesvorbehalt zur
+Religionsfreiheit aus Art. 4 I, II GG enthalten sei: Art. 140 GG i.V.m.
+Art. 136 I WRV normiert, dass die staatsbürgerlichen Rechte und
+Pflichten nicht durch die Ausübung der Religionsfreiheit bedingt oder
+beschränkt werden, und die oberste staatsbürgerliche Pflicht sei die
+Einhaltung der Gesetze. Das BVerfG hat sich einer solchen Lesart des
+Art. 140 GG i.V.m. Art. 136 I WRV nicht angeschlossen.[^48] Auch
+Schrankenleihen über Art. 2 I GG oder Art. 5 II GG wurden schon in der
+Literatur diskutiert, das BVerfG hat sich hierzu aber ebenfalls
+unmissverständlich ablehnend positioniert.[^49] In Prüfungen können hier
+jedoch vertiefende Ausführungen erforderlich sein.
+
+**Klausurtaktik**
+
+Vergleiche hierzu [[Fall
+9]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#a)_Einschränkbarkeit)
+im Grundrechte-Fallbuch.
+
+#### 2. Grenzen der Einschränkbarkeit
+
+Im Rahmen von konkreten Abwägungsfragen ist grundsätzlich zu
+berücksichtigen, dass die staatliche Neutralität in Religions- und
+Weltanschauungssachen nicht auf einer strikten Trennung zwischen Staat
+und Religion bzw. Weltanschauung beruht. Vielmehr ist das deutsche
+Verfassungsrecht durch eine für alle Religionen und Weltanschauungen
+gleichermaßen „**fördernde Haltung"** des Staates geprägt.[^50] Art. 4
+I, II GG verpflichtet den Staat deshalb auch im positiven Sinn, „den
+Raum für die aktive Betätigung der Glaubensüberzeugung und die
+Verwirklichung der autonomen Persönlichkeit auf
+weltanschaulich-religiösem Gebiet zu sichern".[^51]
+
+**Weiterführendes Wissen**
+
+Diese Grundausrichtung wird auch als „fördernde Neutralität" bezeichnet.
+Sie unterscheidet sich grundlegend von anderen
+religionsverfassungsrechtlichen Modellen in anderen europäischen
+Staaten, insbesondere einer strikten Trennung zwischen Staat und
+Religion bzw. Weltanschauung, wie es sie in laizistisch ausgerichteten
+Staaten wie Frankreich gibt.
+
+Klassischerweise ist die im sachlichen Schutzbereich der Religions- und
+Weltanschauungsfreiheit vorgenommene Differenzierung zwischen dem forum
+internum und dem forum externum auch relevant für den
+**Abwägungsmaßstab**: Eingriffe in das forum internum sollen demnach nur
+dann zulässigerweise in Betracht kommen, „sofern etwa die besondere Art
+und Weise des Bekenntnisses oder der Glaubensbekundung in erheblich
+friedenstörender Weise in die Lebenssphäre anderer Bürger hinübergriffe
+oder mit dem Grundbestand des ordre public nicht vereinbar wäre."[^52]
+In der Konsequenz wären die verfassungsrechtlichen Anforderungen an die
+Rechtfertigung eines Eingriffs in das forum internum weitaus höher als
+an die Rechtfertigung eines Eingriff in das forum externum. Der EuGH hat
+diese klassische Differenzierung in ein forum internum und ein forum
+externum jedenfalls für den Kontext des europäischen Asylrechts
+verworfen und stellt für Differenzierungen ausschließlich auf die
+Intensität des Grundrechtseingriffs ab.[^53] Ein solcher Umgang
+erleichtert eine sorgfältige Abwägung, da Eingriffe in das forum
+internum nicht zwingenderweise eine höhere Eingriffsintensität als
+Eingriffe in das forum externum haben müssen; dies gilt umso mehr
+angesichts der Tatsache, dass die tatsächliche Eingriffsintensität stark
+individuell sein kann.
+
+Die Reichweite der Religions- und Weltanschauungsfreiheit soll
+nachfolgend durch unterschiedliche Fallgruppen, die vielfach Gegenstand
+einer gerichtlichen Auseinandersetzung geworden sind, verdeutlicht
+werden:
+
+##### a) Kollision mit Strafnormen
+
+Die Religions- und Weltanschauungsfreiheit strahlt auch auf die
+Auslegung und Anwendung von Strafnormen aus.[^54] Das BVerfG hatte vor
+diesem Hintergrund die Verurteilung eines Mannes wegen unterlassener
+Hilfeleistung aufgehoben, der die Einweisung seiner Ehefrau, die sich in
+einem lebensbedrohlichen Zustand befand, ins Krankenhaus unterließ, und
+stattdessen gemeinsam mit ihr (erfolglos) für ihre Genesung betete. Nach
+den Feststellungen der Instanzgerichte handelte der Mann dabei auf
+Bitten seiner Ehefrau und aus tiefer religiöser Überzeugung. Das BVerfG
+hielt fest, dass ein unterlassenes Handeln, das für einen Menschen
+aufgrund der eigenen Glaubensüberzeugung nicht vollziehbar ist, im
+Lichte der Religions- und Weltanschauungsfreiheit nicht zwingend
+strafrechtlich geahndet werden darf.[^55] Maßgeblich für die Bewertung
+im Einzelfall ist, ob der „konkrete Konflikt zwischen einer nach
+allgemeinen Anschauungen bestehenden Rechtspflicht und einem
+Glaubensgebot den Täter in eine seelische Bedrängnis bringt, der
+gegenüber die kriminelle Bestrafung, die ihn zum Rechtsbrecher stempelt,
+sich als eine übermäßige und daher seine Menschenwürde verletzende
+soziale Reaktion darstellen würde."[^56]
+
+##### b) Religions- und Weltanschauungsfreiheit im schulischen Kontext
+
+Insbesondere die Frage, ob Lehrer:innen im Schulunterricht ein Kopftuch
+bzw. vergleichbare religiös motivierte Bekleidung tragen dürfen, hat in
+der Vergangenheit für viele kontroverse Diskussionen gesorgt. Das BVerfG
+entschied, dass ein entsprechendes pauschales Verbot unverhältnismäßig
+ist. Lediglich bezogen auf Einzelfälle, in denen es eine hinreichend
+konkrete Gefahr gibt, dass der Schulfrieden gestört wird, kann -- das
+Bestehen einer gesetzlichen Ermächtigungsgrundlage und die Einhaltung
+des Verhältnismäßigkeitsgrundsatzes vorausgesetzt -- ein solches Verbot
+in Betracht kommen.[^57] In diesen Fällen muss ein Verbot jedoch
+unterschiedslos für alle äußeren religiösen Bekundungen gelten.[^58]
+Auch im Hinblick auf Schüler:innen werden entsprechende Verbote
+zunehmend diskutiert[^59]; diesbezüglich ist bei Abwägungsfragen
+zusätzlich zu berücksichtigen, dass Schüler:innen der Schulpflicht
+unterliegen und, anders als Lehrkräfte, keine hoheitlichen Aufgaben
+wahrnehmen.
+
+**Weiterführendes Wissen**
+
+Bei Abwägungsfragen zur Religionsfreiheit im schulischen Kontext sind
+auch die menschenrechtlich verbrieften Bildungsziele zu berücksichtigen.
+[Art. 29 I lit. d)
+UN-KRK](https://www.ohchr.org/en/professionalinterest/pages/crc.aspx)
+sieht vor, dass Bildung Kinder auf ein verantwortungsbewusstes Leben in
+einer freien Gesellschaft vorbereiten soll; hierzu gehört explizit auch,
+Toleranz zwischen unterschiedlichen religiösen Gruppen zu erlernen. Mit
+diesem Bildungsziel ist es nicht vereinbar, wenn pauschal jede Form von
+Religiosität -- egal ob von Lehrkräften[^60], oder von Schüler:innen --
+aus dem schulischem Raum herausgehalten werden soll, ohne im konkreten
+Fall zu prüfen, ob der
+[[Schulfrieden]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Schule_-_Art._7_GG)
+tatsächlich gestört wird.
+
+Religiös konnotierte Symbole können nicht nur von Personen in den
+schulischen Raum getragen werden, sondern auch von behördlicher Seite,
+etwa in Form von Kreuzen, die in Unterrichtsräumen angebracht werden.
+Diesbezüglich sind Abwägungsfragen klarer und eindeutiger zu klären,
+weil in solchen Fällen die negative Religionsfreiheit eines größeren
+Personenkreises betroffen ist, ohne aber, dass die positive
+Religionsfreiheit einer Einzelperson hierzu in Konkurrenz tritt. Da der
+Staat zu einer Neutralität in Religions- und Weltanschauungsfragen
+verpflichtet ist, ist das Anbringen eines Kreuzes in Unterrichtsräumen
+in staatlichen Pflichtschulen unzulässig.[^61]
+
+**Examenswissen**
+
+Die Religions- und Weltanschauungsfreiheit kann auch mit konkreten
+Unterrichtsinhalten kollidieren. Eine Befreiung von
+Unterrichtsveranstaltungen aus religiösen oder weltanschaulichen Gründen
+kann jedoch nur in Ausnahmefällen in Betracht kommen.[^62] Voraussetzung
+hierfür ist, dass zunächst die Möglichkeiten einer kompromisshaften
+Konfliktentschärfung ausgelotet werden.[^63] Eine Befreiung vom
+koedukativen Schwimmunterricht für muslimische Schülerinnen, die sich
+aus religiösen Gründen gegenüber ihren Mitschüler:innen nicht in
+gewöhnlicher Badekleidung zeigen möchten, kommt nach Auffassung des
+BVerwG deshalb nicht in Betracht, weil durch bestimmte Badebekleidung
+(sog. Burkini) die Möglichkeit eines schonenden Ausgleichs zwischen der
+Religionsfreiheit der Schülerinnen und dem Bildungsauftrag besteht.[^64]
+Betroffene dürfen indes nicht pauschal auf solche Alternativen verwiesen
+werden bzw. sie haben die Gelegenheit, plausibel darzulegen, weshalb
+auch solche Alternativen nicht mit ihren individuellen
+Glaubensüberzeugen vereinbar sind.[^65]
+
+##### c) Religions- und Weltanschauungsfreiheit im Kontext öffentlicher Amtsübung
+
+Im Hinblick auf eine Rechtsreferendarin, die im Rahmen des juristischen
+Vorbereitungsdienstes auch während eigenständig durchzuführender
+Aufgaben, bei denen sie als Repräsentantin des Staates wahrgenommen wird
+(wie etwa die staatsanwaltschaftliche Sitzungsvertretung), ein Kopftuch
+tragen wollte, hat das BVerfG entschieden, dass ein entsprechendes
+Verbot verfassungsrechtlich zulässig sein kann; maßgebliche
+Verfassungsgüter, die zur Religionsfreiheit der Rechtsreferendarin in
+Widerstreit traten, waren der Grundsatz der religiös-weltanschaulichen
+Neutralität, der Grundsatz der Funktionsfähigkeit der Rechtspflege sowie
+die mögliche negative Religionsfreiheit Dritter; das Kopftuch stellte
+jedoch nicht das Gebot richterlicher Unparteilichkeit in Frage.[^66]
+
+**Klausurtaktik**
+
+Vergleiche hierzu [[Fall
+9]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#a)_Einschränkbarkeit)
+im Grundrechte-Fallbuch.
+
+Die Anbringung eines Kreuzes in einem Gerichtssaal verletzt jedenfalls
+dann die Religions- und Weltanschauungsfreiheit, wenn eine beteiligte
+Person die Durchführung der Verhandlung ohne Kreuz begehrt und das
+Gericht dem nicht entspricht; der Zwang zum „Verhandeln unter dem Kreuz"
+stellt eine unzumutbare innere Belastung dar.[^67]
+
+### IV. Konkurrenzen
+
+Die Religions- und Weltanschauungsfreiheit kann vielfach im
+Zusammenspiel mit anderen Grundrechten betroffen sein. Bei
+entsprechenden Fallkonstellationen gelten die allgemeinen Grundsätze zu
+den
+[Grundrechtskonkurrenzen](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen).
+
+### V. Europäische und internationale Bezüge
+
+Neben Art. 9 EMRK ist die Religions- und Weltanschauungsfreiheit auch in
+Art. 10 der Charta der Grundrechte der Europäischen Union (GRCh), in
+Art. 18 des Internationalen Pakts über bürgerliche und politische
+Rechte[^68] (UN-Zivilpakt) und in Art. 14 des Übereinkommens über die
+Rechte des Kindes[^69] (UN-KRK) verbrieft.
+
+Mit Blick auf das internationale Mehrebenensystem ist zu
+berücksichtigen, dass der Umgang mit dem religiösen oder
+weltanschaulichen Bekenntnis zu den wesentlichen Bereichen
+demokratischer Selbstgestaltung eines Staates gehört;[^70] insofern gibt
+es sowohl nach dem Verständnis des BVerfG, als auch nach dem Verständnis
+des EGMR bei der Anwendung der Religions- und Weltanschauungsfreiheit
+nach Art. 9 EMRK einen „**erheblichen Spielraum"** für eine
+innerstaatliche Ausgestaltung der Religions- und
+Weltanschauungsfreiheit.[^71] Dies gilt insbesondere bei rechtlichen
+Fragestellungen, die stark die nationale bzw. kulturelle Identität eines
+Staates berühren -- wie etwa die Ausgestaltung des Bildungssektors oder
+des öffentlichen Dienstes. Demgegenüber sind gerade in Politikfeldern,
+die maßgeblich durch die Europäische Union geregelt werden -- wie etwa
+das Arbeitsrecht -- Perspektiven des EuGH und des EGMR zwingend
+maßgeblich zu berücksichtigen.
+
+**Weiterführendes Wissen**
+
+Gerade das (kirchliche) Arbeitsrecht ist in den letzten Jahren vielfach
+Gegenstand einschlägiger Rechtsprechung des EuGH gewesen. Mit Blick auf
+private Arbeitgeber ist hier zunächst maßgeblich, dass aufgrund der
+Gleichbehandlungsrahmenrichtlinie (RL 2000/78/EG) der Anwendungsbereich
+der GRCh eröffnet ist und insofern bei etwaigen Konfliktfällen der
+Religions- und Weltanschauungsfreiheit nach Art. 10 GRCh wie auch der
+unternehmerischen Freiheit nach Art. 16 GRCh Rechnung zu tragen ist.
+
+Der EuGH hat dem Direktionsrecht des Arbeitgebers im Hinblick auf
+Verbote religiöser Bekleidung am Arbeitsplatz enge Grenzen gesetzt;
+maßgebliche Abwägungskriterien können insbesondere der Wunsch eines
+Unternehmens nach Neutralität, die nationale Verfassungsidentität oder
+das konkrete Ausmaß der Störungen betrieblicher Abläufe sein.[^72]
+Strittig ist mit Blick für Deutschland insbesondere, ob der Arbeitgeber
+bei dem allgemeinen Aufstellen eines Bekleidungsverbotes bereits eine
+umfassende Abwägung der widerstreitenden Interessen garantieren muss,
+oder erst im Falle einer Anwendung der entsprechenden Regel im
+Einzelfall.[^73]
+
+B. Gewissensfreiheit
+
+Die Gewissensfreiheit ist durch die Menschenwürde geprägt[^74] und
+gehört ebenfalls zu den Grundrechten, die nicht nach Art. 18 GG verwirkt
+werden können. Sie gewährt nicht nur subjektive Rechte, sondern gilt
+zugleich als eine „wertentscheidende Grundsatznorm", die bei jedem
+staatlichen Handeln „ihre Wertmaßstäbe setzende Kraft entfaltet und
+Beachtung verlangt."[^75]
+
+### I. Schutzbereich
+
+#### 1. Sachlicher Schutzbereich
+
+Die Gewissensfreiheit schützt jede ernste sittliche, d. h. an den
+Kategorien von „gut" und „böse" orientierte Entscheidung, die der
+Einzelne in einer bestimmten Situation für sich als bindend wahrnimmt,
+so dass er nicht ohne Gewissensnot gegen sie handeln könnte.[^76] Einer
+Gewissensentscheidung liegt stets eine Werterkenntnis und -entscheidung
+zugrunde und hat durch das individuelle Erkennen von „gut" und „böse"
+insofern einen ethischen Bezug; diese ethischen Gebote können auch auf
+den Lehren einer Religion oder einer Weltanschauung beruhen.[^77]
+
+Die Gewissensfreiheit schützt „nicht nur die Freiheit, ein Gewissen zu
+haben, sondern grundsätzlich auch die Freiheit, von der öffentlichen
+Gewalt nicht verpflichtet zu werden, gegen Gebote und Verbote des
+Gewissens zu handeln."[^78] Die Gewissensfreiheit enthält deshalb nicht
+nur ein Abwehrrecht gegen staatliche Eingriffe, sondern aus ihr erwächst
+auch ein Anspruch gegen den Staat, den Raum für eine aktive Betätigung
+des Gewissens zu sichern und geeignete und erforderliche Maßnahmen zur
+Ermöglichung gewissenskonformen Verhaltens zu treffen.[^79]
+
+#### 2. Persönlicher Schutzbereich
+
+Jede natürliche Person kann sich auf die Gewissensfreiheit nach Art. 4 I
+GG berufen. Auch Personen, die hoheitliche Aufgaben wahrnehmen, sind
+hierbei vom Schutz der Gewissensfreiheit nicht ausgenommen; dies gilt
+auch für Soldat:innen im Hinblick auf ihnen erteilte
+Vorgesetztenbefehle.[^80]
+
+Die Gewissensfreiheit ist nicht auf juristische Personen anwendbar.[^81]
+
+### II. Eingriff
+
+Einen Eingriff in die Gewissensfreiheit liegt in jeder staatlichen
+Maßnahme, die dem Grundrechtsberechtigten ein nach seinem Gewissen
+(nicht) gebotenes Handeln verbietet bzw. dazu verpflichtet.[^82] Ein
+Eingriff in die Gewissensfreiheit liegt jedoch nicht vor, wenn dem
+Grundrechtsberechtigten eine zumutbare Handlungsalternative offen
+steht.[^83]
+
+### III. Rechtfertigung
+
+#### 1. Einschränkbarkeit des Grundrechts
+
+Die Gewissensfreiheit gehört zu den vorbehaltslos gewährleisteten
+Grundrechten, kann jedoch durch verfassungsimmanente Schranken
+beschränkt werden.[^84] Der Gesetzgeber ist dazu verpflichtet, in
+komplexen Kollisionsfällen durch eine gesetzliche Regelung die
+„Schranken der widerstreitenden Freiheitsgarantien jedenfalls so weit
+selbst zu bestimmen, wie eine solche Festlegung für die Ausübung dieser
+Freiheitsrechte wesentlich ist."[^85]
+
+#### 2. Grenzen der Einschränkbarkeit
+
+Die Gewissensfreiheit verpflichtet die Grundrechtsberechtigten zu einem
+konstruktiven Dialog mit hoheitlichen Stellen: Im Falle eines drohenden
+Gewissenskonflikts obliegt es -- soweit möglich -- dem
+Grundrechtsberechtigten, Vorschläge für eine gewissensschonende(re)
+Alternative darzulegen.[^86] Sofern keine zumutbaren Alternativen in
+Betracht kommen, ist die Gewissensfreiheit mit der entgegenstehenden
+verfassungsrechtlichen Position nach den allgemeinen Regeln abzuwägen.
+
+## C. Konkurrenzen
+
+Das Recht der Kriegsdienstverweigerung nach Art. 4 III GG ist lex
+specialis zur Gewissensfreiheit aus Art. 4 I GG[^87]; durch die
+Aussetzung der Wehrpflicht beschränkt sich die gegenwärtige praktische
+Bedeutung des Rechts der Kriegsdienstverweigerung auf den Spannungs- und
+Verteidigungsfall.
+
+## D. Europäische und internationale Bezüge
+
+Neben Art. 9 EMRK ist die Gewissensfreiheit auch in Art. 10 der Charta
+der Grundrechte der Europäischen Union (GRCh), in Art. 18 des
+Internationalen Pakts über bürgerliche und politische Rechte
+(UN-Zivilpakt)[^88] und in Art. 14 des Übereinkommens über die Rechte
+des Kindes (UN-KRK)[^89] verbrieft.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Religions- und Weltanschauungsfreiheit wie auch die
+  Gewissensfreiheit unterliegen lediglich verfassungsimmanenten
+  Schranken.
+
+- Der Staat darf sich mit keiner Religion oder Weltanschauung
+  identifizieren und ist zur Gleichbehandlung der Religions- und
+  Weltanschauungsgemeinschaften verpflichtet (Grundsatz der Parität).
+  Das deutsche religionsverfassungsrechtliche Modell ist aber dadurch
+  gekennzeichnet, dass der Staat Religions- und
+  Weltanschauungsgemeinschaften grundsätzlich fördernd gegenübersteht
+  (Grundsatz der sogenannten fördernden Neutralität).
+
+- Ob eine Verhaltensweise in den Schutzbereich der Religions- und
+  Weltanschauungsfreiheit fällt, muss von den Berechtigten lediglich
+  hinreichend plausibel dargelegt werden. Dabei ist primär die
+  individuelle Motivation und Haltung des Berechtigten maßgebend.
+
+- Bei etwaigen staatlich bewirkten Gewissenskonflikten ist die Person,
+  die sich auf die Gewissensfreiheit beruft, dazu verpflichtet, der
+  staatlichen Stelle mögliche Vorschläge für eine gewissensschonende(re)
+  Alternative zu unterbreiten.
+
+## Weiterführende Studienliteratur
+
+- Rudi Lang, Fall 9 zur Religionsfreiheit im OpenRewi Grundrechte
+  Fallbuch
+
+- Christoph Schröder, Religionsfreiheit im Beruf, GRZ 2020, [[S.
+  19--24]{.underline}](https://www.goettinger-rechtszeitschrift.de/wp-content/uploads/2020/12/GRZ_20-1_Schröder-Religionsfreiheit-im-Beruf.pdf)
+
+- Daniel Weidemann, Religiöse Symbole vor Gericht -- Teil 1, ZJS 2016,
+  [[S.
+  286--296]{.underline}](http://www.zjs-online.com/dat/artikel/2016_3_1006.pdf)
+
+- Daniel Weidemann, Religiöse Symbole vor Gericht -- Teil 2, ZJS 2016,
+  [[S.
+  404--413]{.underline}](http://www.zjs-online.com/dat/artikel/2016_4_1023.pdf)
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+[^1]: Siehe zum Meinungsspektrum beispielsweise die
+    [[Beiträge]{.underline}](https://verfassungsblog.de/tag/same-sex-marriage/)
+    auf dem Verfassungsblog, insbesondere Volkmann,
+    [VerfBlog](https://verfassungsblog.de/warum-die-ehe-fuer-alle-vor-dem-bverfg-nicht-scheitern-wird/),
+    2.7.2017; Hong,
+    [VerfBlog](https://verfassungsblog.de/warum-das-grundgesetz-die-ehe-fuer-alle-verlangt/),
+    29.6.2017. Die Kontroverse dieser Thematik zeigt sich letztlich auch
+    darin, dass im entsprechenden Gesetzgebungsverfahren die
+    Fraktionsdisziplin aufgehoben wurde.
+
+[^2]: Siehe zum Meinungsspektrum beispielsweise die
+    [[Beiträge]{.underline}](https://verfassungsblog.de/tag/kinderrechte/)
+    auf dem Verfassungsblog, insbesondere Wapler,
+    [VerfBlog](https://verfassungsblog.de/und-ewig-grust-das-kindeswohl/),
+    14.1.2021; von Landenberg-Roberg,
+    [VerfBlog](https://verfassungsblog.de/symbolpolitik-ohne-kollateralschaden/),
+    13.1.2021; Gerbig,
+    [VerfBlog](https://verfassungsblog.de/kinderrechte-ins-grundgesetz-potenzial-fuer-eine-menschenrechtliche-erfolgsgeschichte/),
+    5.3.2020; Donath,
+    [VerfBlog](https://verfassungsblog.de/warum-kinderrechte-ins-grundgesetz-gehoeren/),
+    1.1.2020.
+
+[^3]: Siehe hierzu die
+    [[Gesetzgebungsmaterialien]{.underline}](http://dipbt.bundestag.de/extrakt/ba/WP19/2722/272243.html),
+    insbesondere die Beschlussempfehlung und den Bericht des
+    Innenausschusses, [BT-Drs.
+    19/28836](https://dserver.bundestag.de/btd/19/288/1928836.pdf), S.
+    12 f.
+
+[^4]: Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 50;
+    Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32 Rn. 37
+    m.w.N. zur Rechtsprechung. Konkret geht es hier nicht um den während
+    der Covid-19-Pandemie praktizierten Fernunterricht, sondern um die
+    vollständige Übernahme der Lehre durch die Eltern (bzw. von Eltern
+    ausgesuchten Personen) im häuslichen und familiären Kontext.
+
+[^5]: Siehe hierzu unter anderem Rux, NJW Aktuell 2019, 1517 ff.;
+    Friedrich, NVwZ 2019, 598 ff.
+
+[^6]: Für Details hierzu siehe Mediendienst Integration, [Islamischer
+    Religionsunterricht in
+    Deutschland](https://mediendienst-integration.de/fileadmin/Dateien/MDI_Informationspapier_Islamischer_Religionsunterricht_Mai_2020.pdf),
+    Mai 2020.
+
+[^7]: Für einen Überblick über die einzelnen Voraussetzungen siehe
+    Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 92--94.
+    Allgemein zum islamischen Religionsunterricht siehe Grzeszick ZevKR
+    62 (2017), 362 ff.; Hillgruber KuR 2017, 225 ff.; Bock, Islamischer
+    Religionsunterricht?, 2. Aufl. 2007.
+
+[^8]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    37]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs37)
+    = BVerfGE 108, 282 (297) -- Kopftuch; [[BVerfG, Beschl. v.
+    16.10.1968, Az.: 1 BvR 241/66, Rn.
+    19]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn019)
+    = BVerfGE 24, 236 (245) -- (Aktion) Rumpelkammer.
+
+[^9]: Vgl. [[BVerfG, Beschl. v. 16.10.1979, Az. 1 BvR 647/70 u.a., Rn.
+    63]{.underline}](https://www.servat.unibe.ch/dfr/bv052223.html#rn063)
+    = BVerfGE 52, 223 (247) -- Schulgebet; [[BVerfG, Beschl. v.
+    1.7.1987, Az.: 2 BvR 478, 962/86, Rn.
+    41]{.underline}](https://www.servat.unibe.ch/dfr/bv076143.html#rn041)
+    = BVerfGE 76, 143 (158) -- Ahmadiyya-Glaubensgemeinschaft; [[BVerfG,
+    Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    42]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs42)
+    = BVerfGE 108, 282 (300) -- Kopftuch.
+
+[^10]: Dass Art. 4 GG in der Liste der nach Art. 18 GG verwirkbaren
+    Grundrechte nicht genannt wird, gründet sich darauf, dass die
+    Religions- und Weltanschauungsfreiheit in besonderem Ausmaß auf der
+    Menschenwürde beruht und damit partiell auch einen absoluten Schutz
+    genießt; siehe vertiefend zum Verhältnis von Art. 4 GG und Art. 18
+    GG Wissenschaftliche Dienste des Bundestages, Zur Aufnahme des
+    Grundrechts der ungestörten Religionsausübung in die
+    Verwirkungsregelung des Art. 18 GG, Az.: WD 3 -3000 -221/17, 2017.
+
+[^11]: Hierzu zählen neben den Bestimmungen aus der Weimarer
+    Reichsverfassung, die über Art. 140 GG in das Grundgesetz
+    inkorporiert wurden, Art. 3 III, Art. 33 III sowie Art. 7 II, II GG,
+    siehe [[BVerfG, Beschl. v. 16.10.1968, Az.: 1 BvR 241/66, Rn.
+    20]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn020)
+    = BVerfGE 24, 236 (246) -- (Aktion) Rumpelkammer.
+
+[^12]: BVerwG, Urt. v. 27.3.1992, Az.: 7 C 21/90, Rn. 23 -- juris.
+
+[^13]: [[BVerfG, Beschl. v. 16.10.1968, Az.: 1 BvR 241/66, Rn.
+    20]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn020)
+    = BVerfGE 24, 236 (246) -- (Aktion) Rumpelkammer; [[BVerfG, Urt. v.
+    24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    42]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs42)
+    = BVerfGE 108, 282 (300) -- Kopftuch.
+
+[^14]: Bereits in den 1970ern hat das BVerfG die früher vertretene
+    sogenannte „Kulturadäquanzformel" -- die Auffassung, dass vom
+    Schutzbereich der Religions- oder Weltanschauungsfreiheit nur die
+    Verhaltensweisen umfasst seien, „die sich bei den heutigen
+    Kulturvölkern auf dem Boden gewisser übereinstimmender sittlicher
+    Grundanschauungen im Laufe der geschichtlichen Entwicklung
+    herausgebildet" haben, vgl. [[BVerfG, Beschl. v.]{.underline}
+    [8.11.1960, Az.: 1 BvR 59/56, Rn.
+    9]{.underline}](https://www.servat.unibe.ch/dfr/bv012001.html#rn009)
+    = BVerfGE 12, 1 (4) -- Glaubensabwerbung -- aufgegeben, siehe hierzu
+    [[BVerfG, Beschl. v. 17.12.1975, Az.: 1 BvR 63/68, Rn.
+    102]{.underline}](https://www.servat.unibe.ch/dfr/bv041029.html#rn102)
+    = BVerfGE 41, 29 (50) -- Simultanschule.
+
+[^15]: Der EuGH hat diese klassische Differenzierung in ein forum
+    internum und ein forum externum jedenfalls für den Kontext des
+    europäischen Asylrechts verworfen und stellt für Differenzierungen
+    ausschließlich auf die Intensität des Grundrechtseingriffs ab, siehe
+    EuGH, Urt. v. 5.9.2012, Az.: C-71/11 u. C-99/11, Rn. 62 ff.
+
+[^16]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    104]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs104)
+    = BVerfGE 138, 296 (336) -- Kopftuchverbot NRW.
+
+[^17]: [[BVerfG, Beschl. v. 1.7.1987, Az.: 2 BvR 478, 962/86, Rn.
+    41]{.underline}](https://www.servat.unibe.ch/dfr/bv076143.html#rn041)
+    = BVerfGE 76, 143 (158) -- Ahmadiyya-Glaubensgemeinschaft.
+
+[^18]: [[BVerfG, Beschl. v. 16.10.1968, Az.: 1 BvR 241/66, Rn.
+    21]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn021)
+    = BVerfGE 24, 236 (246) -- (Aktion) Rumpelkammer.
+
+[^19]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    21]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn021)
+    = BVerfGE 32, 98 (106) -- Gesundbeter; [[BVerfG, Beschl. v.
+    27.1.2015, Az.: 1 BvR 471/10, Rn.
+    89]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs89)
+    = BVerfGE 138, 296 (330) -- Kopftuchverbot NRW.
+
+[^20]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    46]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs46)
+    = BVerfGE 108, 282 (302) -- Kopftuch.
+
+[^21]: Siehe exemplarisch [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR
+    471/10, Rn.
+    96]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs96)
+    = BVerfGE 138, 296 (332) -- Kopftuchverbot NRW.
+
+[^22]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    86]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs86)
+    = BVerfGE 138, 296 (329) -- Kopftuchverbot NRW.
+
+[^23]: [[BVerfG, Beschl. v. 26.6.2002, Az.: 1 BvR 670/91, Rn.
+    51]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/06/rs20020626_1bvr067091.html#abs51)
+    = BVerfGE 105, 279 (293) -- Osho.
+
+[^24]: Vgl. BVerwG, Urt. v. 15.12.2005, Az.: 7 C 20.04, Rn. 12 -- juris;
+    BVerfG, Beschl. v. 28.3.2002, Az.: 2 BvR 307/01, Rn. 21 -- juris.
+
+[^25]: EGMR, Urt. v. 5.4.2007, Church of Scientology Moscow gegen
+    Russland, Az.: 18147/02, Rn. 64.
+
+[^26]: [[BVerfG, Beschl. v. 16.10.1968, Az.: 1 BvR 241/66, Rn.
+    25]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn025)
+    = BVerfGE 24, 236 (247) -- (Aktion) Rumpelkammer.
+
+[^27]: Vgl. [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    86]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs86)
+    = BVerfGE 138, 296 (329) -- Kopftuchverbot NRW; [[BVerfG, Urt. v.
+    24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    40]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs40)
+    = BVerfGE 108, 282 (299) -- Kopftuch.
+
+[^28]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    50]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs50)
+    = BVerfGE 108, 282 (304) -- Kopftuch.
+
+[^29]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    42]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs42)
+    = BVerfGE 108, 282 (300) -- Kopftuch.
+
+[^30]: [[BVerfG, Beschl. v. 8.11.1960, Az.: 1 BvR 59/56, Rn.
+    9]{.underline}](https://www.servat.unibe.ch/dfr/bv012001.html#rn009)
+    = BVerfGE 12, 1 (4) -- Glaubensabwerbung.
+
+[^31]: BVerwG, Urt. v. 21.6.2005, Az.: 2 WD 12.04, Rn. 303 -- juris.
+
+[^32]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    31]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn031)
+    = BVerfGE 32, 98 (107) -- Gesundbeter.
+
+[^33]: Vgl. BVerwG, Urt. v. 11.9.2013, 6 C 25.12 -- juris; BVerfG,
+    Beschl. v. 08.11.2016, Az.: 1 BvR 3237/13 -- juris.
+
+[^34]: Während andere Vertragsstaaten zu Art. 14 UN-KRK bei der
+    Ratifizierung einen Vorbehalt hinterlegt haben, der sich darauf
+    bezieht, dass die Religionsfreiheit erst ab 18 Jahren greift, hat
+    Deutschland hiervon keinen Gebrauch gemacht.
+
+[^35]: BVerfG, Beschl. v. 14.1.2020, Az.: 2 BvR 1333/17, Rn. 79 --
+    juris; [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    84]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs84)
+    = BVerfGE 138, 296 (328) -- Kopftuchverbot NRW. In der abweichenden
+    Meinung der Richter Jentsch, Di Fabio und Mellinghoff zum Urt. des
+    BVerfG v. 24.9.2003 (Az.: 2 BvR 1436/02 = BVerfGE 108, 282 (314) --
+    Kopftuch) gehen diese demgegenüber davon aus, dass sich Beamt:innen
+    in freier Willensentscheidung auf die Seite des Staates stellen
+    würden und sich nur insoweit auf Grundrechte berufen können, wie
+    dies mit dem grundsätzlichen Vorrang der Dienstpflichten vereinbar
+    ist.
+
+[^36]: [[BVerfG, Beschl. v. 16.10.1968, Az.: 1 BvR 241/66, Rn.
+    22]{.underline}](https://www.servat.unibe.ch/dfr/bv024236.html#rn022)
+    = BVerfGE 24, 236 (246) -- (Aktion) Rumpelkammer.
+
+[^37]: [[BVerfG, Beschl. v. 30.6.2015, Az.: 2 BvR 1282/11, Rn.
+    91]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/06/rs20150630_2bvr128211.html#abs91)
+    = BVerfGE 139, 321 (350) -- Zeugen Jehovas Bremen.
+
+[^38]: Siehe hierzu vertiefend die allgemeinen Ausführungen zu einem
+    [[Grundrechtseingriff]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff).
+
+[^39]: [[BVerfG, Beschl. v. 26.6.2002, Az.: 1 BvR 670/91, Rn.
+    92]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/06/rs20020626_1bvr067091.html#abs92)
+    = BVerfGE 105, 279 (309) -- Osho.
+
+[^40]: [[BVerfG, Beschl. v. 26.6.2002, Az.: 1 BvR 670/91, Rn.
+    56]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/06/rs20020626_1bvr067091.html#abs56)
+    = BVerfGE 105, 279 (295) -- Osho.
+
+[^41]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471, 1181/10, Rn.
+    104]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs104)
+    = BVerfGE 138, 296 (336) -- Kopftuchverbot NRW.
+
+[^42]: [[BVerfG, Beschl. v. 16.5.1995, Az.: 1 BvR 1087/91, Rn.
+    40]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1995/05/rs19950516_1bvr108791.html#abs40)
+    = BVerfGE 93, 1 (18) -- Kruzifix; BVerwG, Urt. v. 30.11.2011, Az. 6
+    C 20.10, Rn. 30 -- juris; [[BVerfG, Beschl. v. 17.7.1973, Az.: 1 BvR
+    308/69, Rn.
+    28]{.underline}](https://www.servat.unibe.ch/dfr/bv035366.html#rn028)
+    = BVerfGE 35, 366 (375) -- Kreuz im Gerichtssaal.
+
+[^43]: BVerfG, Beschl. v. 14.1.2020, Az.: 2 BvR 1333/17, Rn. 95.
+
+[^44]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    105]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs105)
+    = BVerfGE 138, 296 (337) -- Kopftuchverbot NRW.
+
+[^45]: BVerfG, Beschl. v. 28.3.2002, Az.: 2 BvR 307/01, Rn. 22 -- juris.
+
+[^46]: BVerfG, Beschl. v. 28.3.2002, Az.: 2 BvR 307/01, Rn. 23 -- juris.
+
+[^47]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    67]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs67)
+    = BVerfGE 108, 282 (311) -- Kopftuch.
+
+[^48]: [[BVerfG, Beschl. v. 11.4.1972, Az.: 2 BvR 75/71, Rn.
+    18]{.underline}](https://www.servat.unibe.ch/dfr/bv033023.html#rn018)
+    = BVerfGE 33, 23 (30) -- Eidesverweigerung aus Glaubensgründen.
+
+[^49]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    23]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn023)
+    = BVerfGE 32, 98 (107) -- Gesundbeter.
+
+[^50]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    43]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs43)
+    = BVerfGE 108, 282 (300) -- Kopftuch.
+
+[^51]: [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    43]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs43)
+    = BVerfGE 108, 282 (300) -- Kopftuch.
+
+[^52]: [[BVerfG, Beschl. v. 1.7.1987, Az.: 2 BvR 478, 962/86, Rn.
+    41]{.underline}](https://www.servat.unibe.ch/dfr/bv076143.html#rn041)
+    = BVerfGE 76, 143 (158) -- Ahmadiyya-Glaubensgemeinschaft.
+
+[^53]: EuGH, Urt. v. 5.9.2012, Az.: C-71/11 u. C-99/11, Rn. 62 ff.
+
+[^54]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    29]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn029)
+    = BVerfGE 32, 98 (109) -- Gesundbeter.
+
+[^55]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    33]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn033)
+    = BVerfGE 32, 98 (109) -- Gesundbeter.
+
+[^56]: [[BVerfG, Beschl. v. 19.10.1971, Az.: 1 BvR 387/65, Rn.
+    28]{.underline}](https://www.servat.unibe.ch/dfr/bv032098.html#rn028)
+    = BVerfGE 32, 98 (109) -- Gesundbeter.
+
+[^57]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    113]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs113)
+    = BVerfGE 138, 296 (341) -- Kopftuchverbot NRW.
+
+[^58]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    128]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs128)
+    = BVerfGE 138, 296 (348) -- Kopftuchverbot NRW.
+
+[^59]: Siehe zum Sach- und Streitstand Hecker, NVwZ 2021, 286.
+
+[^60]: Auch gegen Lehrerinnen verhängte Kopftuchverbote können das
+    Verständnis von Kindern von Toleranz und Religionsfreiheit negativ
+    beeinträchtigen, vgl. UN Committee on the Rights of the Child,
+    Concluding observations: Germany, 26.2.2004, [UN Doc.
+    CRC/C/15/Add.226](https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=6QkG1d%2fPPRiCAqhKb7yhsgnXZ0ChBsrwmcy8%2f%2bFNoDH8GClHpAoPyEj3crT%2fKNnC4q%2b0e62r%2boDZNpxk4glocfPHJ596z0pRvdl4egqxq4jbNPZ9yE5Kdl%2f3DocA6gM9),
+    Rn. 30.
+
+[^61]: [[BVerfG, Beschl. v. 16.5.1995, Az.: 1 BvR 1087/91, Rn.
+    48]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1995/05/rs19950516_1bvr108791.html#abs48)
+    = BVerfGE 93, 1, 21 -- Kruzifix.
+
+[^62]: BVerwG, Urt. v. 11.9.2013, Az.: 6 C 25.12, Rn. 17 -- juris.
+
+[^63]: BVerwG, Urt. v. 11.9.2013, Az.: 6 C 25.12, Rn. 18 -- juris.
+
+[^64]: BVerwG, Urt. v. 11.9.2013, Az.: 6 C 25.12, Rn. 25 -- juris.
+
+[^65]: Vgl. BVerfG, Beschl. v. 8.9.2016, Az.: 1 BvR 3237/13, Rn. 30 --
+    juris.
+
+[^66]: BVerfG, Beschl. v. 14.1.2020, Az.: 2 BvR 1333/17, Rn. 86 --
+    juris. Anders hierzu die abweichende Meinung des Richters Maidowski,
+    der für die rechtliche Abwägung vor allem differenzierter auf die
+    Spezifika des juristischen Vorbereitungsdienstes abstellt (Rn. 14).
+
+[^67]: [[BVerfG, Beschl. v. 17.7.1973, Az.: 1 BvR 308/69, Rn.
+    29]{.underline}](https://www.servat.unibe.ch/dfr/bv035366.html#rn029)
+    = BVerfGE 35, 366 (376) -- Kreuz im Gerichtssaal.
+
+[^68]: BGBl. 1973 II S. 1533, 1534.
+
+[^69]: BGBl. 1992 II S. 121, 122.
+
+[^70]: [[BVerfG, Urt. v. 30.6.2009, Az.: 2 BvE 2/08, Rn.
+    260]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/06/es20090630_2bve000208.html#abs260)
+    = BVerfGE 123, 267 (363) -- Lissabon.
+
+[^71]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    150]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs150)
+    = BVerfGE 138, 296(357) -- Kopftuchverbot NRW; EGMR, Urt. v.
+    18.03.2011, Lautsi und andere gegen Italien, Az.: 30814/06, Rn. 70.
+    Der vom EGMR entwickelte Beurteilungsspielraum wird als „margin of
+    appreciation"-Doktrin bezeichnet.
+
+[^72]: Siehe hierzu vertiefend unter Auswertung der einschlägigen Rspr.
+    des EuGH Schröder, Religionsfreiheit im Beruf, GRZ 2020, S. 21 ff.
+
+[^73]: Siehe hierzu das noch anhängige Vorlageverfahren nach Art. 267
+    AEUV, BAG, Beschl. v. 30.1.2019, Az. 10 AZR 299/18 (A), Rn. 75 ff.
+    -- juris.
+
+[^74]: Vgl. [[BVerfG, Beschl. v. 26.5.1970, Az.:1 BvR 83 u.a., Rn.
+    70]{.underline}](https://www.servat.unibe.ch/dfr/bv028243.html#rn070)
+    = BVerfGE 28, 243 (260) -- Dienstpflichtverweigerung.
+
+[^75]: [[BVerfG, Beschl. v. 5.3.1968, Az.: 1 BvR 579/67, Rn.
+    20]{.underline}](https://www.servat.unibe.ch/dfr/bv023127.html#rn020)
+    = BVerfGE 23, 127 (134) -- Zeugen Jehovas.
+
+[^76]: [[BVerfG, Beschl. v. 20.12.1960, Az.: 1 BvL 21/60, Rn.
+    30]{.underline}](https://www.servat.unibe.ch/dfr/bv012045.html#rn030)
+    = BVerfGE 12, 45 (55) -- Kriegsdienstverweigerung.
+
+[^77]: BVerwG, Urt. v. 21.6.2005, Az.: 2 WD 12.04, Rn. 152 -- juris.
+
+[^78]: [[BVerfG, Beschl. v. 30.6.1988, Az.: 2 BvR 701/86, Rn.
+    16]{.underline}](https://www.servat.unibe.ch/dfr/bv078391.html#rn016)
+    = BVerfGE 78, 391 (395) -- Totalverweigerung I.
+
+[^79]: BVerwG, Urt. v. 18.6.1997, Az.: 6 C 5/96, Rn. 33 -- juris.
+
+[^80]: BVerwG, Urt. v. 21.6.2005, Az.: 2 WD 12.04, Rn. 143 -- juris.
+
+[^81]: BVerwG, Urt. v. 5.11.1981, Az.: 3 C 10/81, Rn. 23 -- juris.
+
+[^82]: Vgl. Germann, in: BeckOK GG, 46. Edition, Art. 4 GG Rn. 94.
+
+[^83]: BVerwG, Urt. v. 21.6.2005, Az. 2 WD 12.04, Rn. 95 - juris.
+
+[^84]: BVerwG, Urt. v. 18.6.1997, Az.: 6 C 5/96, Rn. 35 -- juris.
+
+[^85]: BVerwG, Urt. v. 21.6.2005, Az.: 2 WD 12.04, Rn. 308 -- juris;
+    [[BVerfG, Urt. v. 24.9.2003, Az.: 2 BvR 1436/02, Rn.
+    67]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/09/rs20030924_2bvr143602.html#abs67)
+    = BVerfGE 108, 282 (311) -- Kopftuch.
+
+[^86]: Vgl. BVerwG, Urt. v. 18.6.1997, Az.: 6 C 5/96, Rn. 67 -- juris;
+    BVerfG, Beschl. v. 20.3.2000, Az. 1 BvR 1834/97, Rn. 7 - juris.
+
+[^87]: Vgl. [[BVerfG, Beschl. v. 4.10.1965, Az.: 1 BvR 112/63, Rn.
+    9]{.underline}](https://www.servat.unibe.ch/dfr/bv019135.html#rn009)
+    = BVerfGE 19, 135 (138) -- Ersatzdienstverweigerer.
+
+[^88]: BGBl. 1973 II S. 1533, 1534.
+
+[^89]: BGBl. 1992 II S. 121, 122.

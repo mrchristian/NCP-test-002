@@ -9,6 +9,47 @@ book:
   date: today
   chapters:
     - index.qmd
+    - 01_chapter.qmd
+    - 02_chapter.qmd
+    - 03_chapter.qmd
+    - 04_chapter.qmd
+    - 05_chapter.qmd
+    - 06_chapter.qmd
+    - 07_chapter.qmd
+    - 08_chapter.qmd
+    - 09_chapter.qmd
+    - 10_chapter.qmd
+    - 11_chapter.qmd
+    - 12_chapter.qmd
+    - 13_chapter.qmd
+    - 14_chapter.qmd
+    - 15_chapter.qmd
+    - 16_chapter.qmd
+    - 17_chapter.qmd
+    - 18_chapter.qmd
+    - 19_chapter.qmd
+    - 20_chapter.qmd
+    - 21_chapter.qmd
+    - 22_chapter.qmd
+    - 23_chapter.qmd
+    - 24_chapter.qmd
+    - 25_chapter.qmd
+    - 26_chapter.qmd
+    - 27_chapter.qmd
+    - 28_chapter.qmd
+    - 29_chapter.qmd
+    - 30_chapter.qmd
+    - 31_chapter.qmd
+    - 32_chapter.qmd
+    - 33_chapter.qmd
+    - 34_chapter.qmd
+    - 35_chapter.qmd
+    - 36_chapter.qmd
+    - 37_chapter.qmd
+    - 38_chapter.qmd
+    - 39_chapter.qmd
+    - 40_chapter.qmd
+    - 41_chapter.qmd
     - quiz.ipynb
   repo-url: https://github.com/mrchristian/NCP-test-002
   repo-actions: [edit, source, issue]

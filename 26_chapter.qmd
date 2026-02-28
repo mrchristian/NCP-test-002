@@ -1,0 +1,884 @@
+# § 23 Kunst & Wissenschaft
+
+Das Grundgesetz garantiert in Art. 5 III GG die Kunst- und
+Wissenschaftsfreiheit. Das mag zunächst überraschen, weil beide
+Grundrechte keinen **unmittelbaren** materiellen Zusammenhang aufweisen.
+Gemein ist beiden Grundrechten aber der geistige **Schaffensprozess**
+und die Präsentation der erzielten Endergebnisse nach außen. Sowohl
+Kunst als auch Wissenschaft brauchen einen geschützten Bereich, der
+durch staatliche Absicherungen garantiert wird. Das gilt besonders für
+eine von externen Interessen unabhängige wissenschaftliche Forschung,
+die auf ausgebaute Infrastrukturen angewiesen ist.[^1] Kunst wie
+Wissenschaft sind wichtige Inspirationsquellen der pluralen
+Gesellschaft.
+
+Der
+[Wissenschaftsfreiheit](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Wissenschaftsfreiheit_-_Art._5_III_GG#1._Wissenschaft)
+liegt „der Gedanke zugrunde, dass eine von gesellschaftlichen
+Nützlichkeits- und politischen Zweckmäßigkeitsvorstellungen freie
+Wissenschaft Staat und Gesellschaft im Ergebnis am besten dient".[^2]
+Die Trias „Wissenschaft, Forschung und Lehre" in Art. 5 II GG ist nicht
+als Aufzählung jeweils eigenständiger Grundrechte zu verstehen;
+[[Forschung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Wissenschaftsfreiheit_-_Art._5_III_GG#2._Forschungsfreiheit)
+und
+[[Lehre]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Wissenschaftsfreiheit_-_Art._5_III_GG#3._Lehrfreiheit)
+stellen vielmehr Konkretisierungen der Wissenschaft dar.
+
+Die
+[[Kunstfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Kunstfreiheit_-_Art._5_III_GG)
+stellt die Rechtsanwender:in vor allem vor die Herausforderung, Kunst
+definieren zu müssen: Um den Schutzbereich zu bestimmen, ist eine klare
+Definition notwendig. Eine zu enge Definition würde den Schutz ins
+Gegenteil verkehren, eine zu weitgehende Definition droht konturlos zu
+sein. Die herrschende Meinung bemüht sich hier mit einem [[offenen
+Kunstbegriff]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft/_Kunstfreiheit_-_Art._5_III_GG#c)_Offener_Kunstbegriff)
+ein hohes Maß an Einzelfallgerechtigkeit zu ermöglichen, dies aber
+zulasten der Bestimmbarkeit. Maßgeblich geprägt sind die Zugriffe auf
+den Begriff der Kunst von dem „Gebot der Neutralität und Toleranz
+gegenüber dem Pluralismus im Kunstverständnis"[^3].
+
+# § 23.1 Kunstfreiheit -- Art. 5 III GG
+
+**Autor:** [[Jaschar
+Kohal]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Jkohal)
+
+> **Notwendiges Vorwissen:**
+> [[Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#B._Schutzbereiche),
+> [[Eingriff]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#IV._Abgrenzung_der_Schutzbereiche),
+> [Rechtfertigung](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken),
+> [[Meinungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG)
+>
+> **Lernziel:** Schutzbereichsdefinition der Kunstfreiheit beherrschen,
+> Schranken der Kunstfreiheit verstehen
+
+Aufgabe: Dieses Kapitel darf gerne kommentiert und verändert werden.
+Jeder Link in der PDF-Version des Textes führt zur
+Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete
+Anleitung zur Mitarbeit findet sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+\--\> Bitte Code-13-Beteiligung (QR-Code) einfügen
+
+**Aufgabe:** Für dieses Kapitel gibt es frei zugängliche interaktive
+Übungen. Halte einfach deine Smartphone-Kamera vor den Kasten mit den
+Punkten (QR-Code).
+
+\--\> Code-10-Religion (QR-Code) einfügen
+
+Die in Art. 5 III GG verankerte Kunstfreiheit ist eine **[objektiv
+wertentscheidende
+Norm](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#2._Objektive_Dimension_von_Grundrechten).**[^4]
+Als solche hat sie eine weitreichende Ausstrahlungswirkung für die
+gesamte Rechtsordnung. So ist sie regelmäßig bei Ermessensentscheidungen
+oder auch bei zivilrechtlichen Generalklauseln ([mittelbare
+Drittwirkung](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten))[^5]
+zu beachten. Auch und gerade aber schützt sie das individuelle Schöpfen
+und Wirken von Künstler:innen.[^6]
+
+**Weiterführendes Wissen**
+
+Nach der nationalsozialistischen Verfolgung sogenannter „entarteter
+Kunst" kann die Implementierung der sehr offen formulierten
+Kunstfreiheit im Grundgesetz als expliziter Gegenentwurf hierzu
+verstanden werden. Auch die fehlenden Grundrechtsschranken und das damit
+hohe Schutzniveau lassen dies vermuten. Tatsächlich aber kannte bereits
+die Weimarer Reichsverfassung mit ihrem Art. 142 eine zum heutigen Art.
+5 III GG sehr ähnlich lautende Norm.[^7] Im Zuge historischer Auslegung
+ist der repressiv-propagandistische Umgang der Nationalsozialisten mit
+der Kunstfreiheit zu berücksichtigen.[^8]
+
+## A. Schutzbereich
+
+### I. Sachlicher Schutzbereich
+
+Für das Verständnis der Kunstfreiheit sind der Kunstbegriff und dessen
+Reichweite essenziell.
+
+#### 1. Kunst
+
+Die Definition des Kunstbegriffs ist umstritten.[^9] Im Zuge der
+autarken Auslegung verfassungsrechtlicher Begriffe ist es dem einfachen
+Gesetzgeber verwehrt, den Begriff „Kunst" auf Verfassungsebene
+vorzugeben.[^10] Die juristische Methodik ist hier mit dem Problem
+konfrontiert, einen Schutzbereich definieren zu müssen, gleichzeitig
+jedoch je nach Definition die Schutzgarantie bereits zu
+unterwandern.[^11]
+
+**Weiterführendes Wissen**
+
+Es ist wichtig, sich zu verinnerlichen, wieso genau dieses
+Definitionsproblem auftaucht: Für die Rechtsanwendung muss eine
+Kunstdefinition vorliegen, da anderenfalls keine Differenzierung
+zwischen anderen grundrechtsrelevanten Handlungsweisen und solchen, die
+unter die Kunstfreiheit fallen, vorgenommen werden kann. Dem
+weltanschaulich neutralen Staat (Art. 20 I GG -- Demokratieprinzip) ist
+es jedoch verwehrt, zwischen „guter" und „schlechter" Kunst zu
+unterscheiden.[^12] Dieses Ergebnis wird durch die historischen
+Eingangsüberlegungen bestätigt: Eine Aufteilung in „gute" und
+„schlechte" beziehungsweise „schützenswerte" und „nicht schützenswerte"
+Kunst soll nach Möglichkeit vermieden werden.
+
+Drei Definitionsannäherungen wurden vom BVerfG mit der Zeit entwickelt.
+Diese Definitionen widersprechen sich untereinander nicht, sondern
+akzentuieren unterschiedliche Aspekte von Kunst. Die Definitionen finden
+regelmäßig nebeneinander Anwendung und dienen zur Operationalisierung
+der Feststellung, ob Kunst vorliegt.[^13]
+
+**Klausurtaktik**
+
+In den allermeisten Fällen dürfte der formale Kunstbegriff bereits für
+eine brauchbare Subsumtion ausreichen. Es bietet sich folgendes Vorgehen
+an:
+
+1.  Kurze Definition aller drei Kunstbegriffe
+
+2.  Subsumtion unter den formalen Kunstbegriff
+
+3.  Darlegung, dass dieser der Engste aller Kunstbegriffe ist und
+    dementsprechend die Voraussetzungen bei allen drei Kunstbegriffen
+    damit vorliegen.
+
+Beispiel: Ein Gemälde, eine Statue und klassische Musikwerke sind in
+ihrer Kunsteigenschaft so anerkannt, dass keine tiefgreifenden
+Erläuterungen notwendig sind. Anders aber bei teilweise „Gangstarap"
+oder Videospielen als Kunstgattung, welche diese Anerkennung gerade erst
+in Ansätzen erstritten haben.
+
+Hier bietet es sich an, die unterschiedlichen Kunstbegriffe
+darzustellen, um dann aufzuzeigen, dass bereits der formale Kunstbegriff
+einschlägig ist. Damit sind auch „erst recht" die Anforderungen an die
+anderen Kunstbegriffe erfüllt.
+
+##### a) Materialer Kunstbegriff
+
+In seiner Mephisto-Entscheidung[^14] äußerte sich das BVerfG zur
+Kunstdefinition wie folgt: „Das Wesentliche der künstlerischen
+Betätigung ist die freie schöpferische Gestaltung, in der Eindrücke,
+Erfahrungen, Erlebnisse des Künstlers durch das Medium einer bestimmten
+Formensprache zu unmittelbarer Anschauung gebracht werden."[^15] Die
+Frage nach der Kunstqualität ist entsprechend abhängig von dem Inhalt
+des fraglichen Werks.[^16]
+
+##### b) Formaler Kunstbegriff
+
+Der formale Kunstbegriff konzentriert sich zur Bestimmung der
+Kunstqualität auf die zur Erzeugung des Kunstwerks notwendige Handlung,
+beispielsweise „Malen, Bildhauen oder Dichten"[^17]. Hierbei ist
+problematisch, dass nur schon als solche anerkannte Kunstformen unter
+diese Definition fallen. Dies führt zu dem Problem, dass neue Phänomene
+nicht adäquat erfasst werden können und der Schutzbereich entsprechend
+restriktiv ausgelegt wird. Verfassungsrechtliche Begriffe dürfen, im
+Regelfall, nicht durch den einfachen Gesetzgeber definiert werden. Auch
+müssen die Definitionen so breit sein, dass sie die fraglichen
+Schutzbereiche nicht a priori soweit verkürzen, dass lediglich
+Mehrheitsauffassungen geschützt werden. Der formale Kunstbegriff läuft
+hierbei Gefahr neue, gerade in der Entwicklung befindliche, oder auch
+noch nicht anerkannte Kunstformen zu diskriminieren, indem Ihnen der
+Schutz verwehrt wird.
+
+> **Beispiel:** „Art brut" oder auch „Outsider Art" (also Kunst, welche
+> von Laien erschaffen wurde); nach mathematischen Modellen erzeugte
+> Musik/Bilder[^18]
+
+##### c) Offener Kunstbegriff
+
+Letztlich behält sich das BVerfG vor, den Kunstbegriff völlig offen zu
+definieren. Hierbei ist auf die „Mannigfaltigkeit ihres
+Aussagegehalts"[^19] abzustellen. Entsprechend macht gerade die
+Vielschichtigkeit der Interpretationsmöglichkeiten ein Werk als Kunst
+aus. Dieser offene Kunstbegriff reagiert am weitreichendsten auf die
+bereits beschriebene Schwierigkeit, Kunst überhaupt zu definieren.
+
+> **Beispiel:** Ein pornografischer Roman ist nach dem offenen
+> Kunstbegriff auf etwaige tiefergehende Interpretationsschichten
+> („Mannigfaltigkeit") zu überprüfen, was auch auf weitreichendere
+> Interpretationen schließen lässt.
+
+#### 2. Reichweite
+
+Regelmäßig diskussionswürdig ist die Reichweite der Kunstfreiheit.
+Grundsätzlich wird hier zwischen „**Werk- und Wirkbereich**"
+unterschieden. Unter den **Werkbereich** fallen die für das
+künstlerische Endprodukt notwendigen Handlungen und damit der
+Entstehungsprozess. Der **Wirkbereich** hingegen schützt die Möglichkeit
+der Zurschaustellung des Kunstwerkes (Verbreitung,
+Veröffentlichung).[^20]
+
+#### 3. Schutzbereichseinschränkungen
+
+Diskutiert wird, ob Kunstaktionen, welche unmittelbar in fremde Rechte
+eingreifen, überhaupt in den Schutzbereich der Kunstfreiheit fallen oder
+von vornherein von diesem ausgeschlossen sind. Hierbei ist insbesondere
+an ungenehmigte Graffiti-Kunst zu denken, welche auf fremdes Eigentum
+gesprüht wird. Eine Auffassung möchte hier bereits die Eröffnung des
+sachlichen Schutzbereichs verneinen. Sie beruft sich darauf, dass eine
+solch evidente Überschreitung fremder Interessen schon nicht als zum
+Schutzbereich eines Grundrechts zugehörig angesehen werden kann.[^21]
+Die Mehrheit erachtet den Schutzbereich wohl als eröffnet, sieht aber
+etwaige Eingriffe in die Kunstfreiheit (beispielsweise aufgrund einer
+Verurteilung wegen Sachbeschädigung) als gerechtfertigt an.[^22]
+
+### II. Persönlicher Schutzbereich
+
+Der [[persönliche
+Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#I._Persönlicher_und_sachlicher_Schutzbereich)
+weist keine Besonderheiten auf. Die Kunstfreiheit kann von „jedermann"
+geltend gemacht werden.[^23] Auch [[juristische
+Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen)
+können sich grundsätzlich nach Art. 19 III GG auf die Kunstfreiheit
+berufen.[^24]
+
+> **Beispiel:** Buchverlage, Filmverleih, Musikveranstalter:innen
+
+**Weiterführendes Wissen**
+
+Die Mehrheit der Autor:innen behandelt Fragen zur Reichweite des
+Grundrechts als solche des persönlichen Schutzbereichs.[^25]
+Richtigerweise sind diese Ausführungen aber eine Frage des sachlichen
+Schutzbereichs und sollten entsprechend auch nur dort erörtert
+werden.[^26] Der Schwerpunkt dieser Erweiterungen des Personenkreises
+ergibt sich letztlich direkt aus der Tätigkeit. Beide Wege sind in einer
+Prüfung jedenfalls vertretbar.
+
+## B. Eingriff
+
+Eingriffe in die Kunstfreiheit weisen keine Besonderheiten auf. Denkbar
+sind auch [[faktische
+Eingriffe]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#2._Mittelbare_und_faktische_Eingriffe,_spezifische_Eingriffe).
+
+> **Beispiel:** faktischer Eingriff durch staatliche Unterstützung
+> (insbesondere finanzielle) bestimmter Kunstformen
+
+## C. Rechtfertigung
+
+#### I. Einschränkbarkeit der Kunstfreiheit
+
+Art. 5 III GG nennt keine
+[[Einschränkungsmöglichkeiten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#C._Aufbau_der_Prüfung_von_Einschränkbarkeit_eines_Grundrechts)
+der Kunstfreiheit. In Betracht kommen daher **verfassungsimmanente
+Schranken** (kollidierendes Verfassungsrecht).[^27] Typische
+Fallkonstellationen sind hierbei Persönlichkeitsrechte Dritter (Art. 2 I
+i.V.m. Art. 1 I GG)[^28], Eigentum (Art. 14 GG)[^29], auch aber das
+Ansehen des Staates und seiner Institutionen (siehe § 90a StGB[^30]) und
+der Jugendschutz, welcher nach Art. 6 I GG Verfassungsrang genießt[^31].
+
+#### II. Grenzen der Einschränkbarkeit
+
+Die Rechtsprechung sieht die Kunstfreiheit als sehr gewichtiges Recht
+an, welches sich in der Verhältnismäßigkeitsprüfung regelmäßig
+durchsetzt.[^32] Das BVerfG sieht dabei Verfassungsbeschwerden zur
+Kunstfreiheit bereits dann als begründet an, wenn die vorherige Instanz
+sich **nicht** näher mit der potenziellen **Kunsteigenschaft des Werks
+befasst** hat. Bereits in seiner Entscheidung „Josefine Mutzenbacher"
+hat das BVerfG diesen Grundsatz aufgestellt.[^33] Das Werk „Josefine
+Mutzenbacher" -- ein pornografischer Roman -- wurde von der
+Bundesprüfstelle für jugendgefährdende Medien als jugendgefährdend
+eingestuft, was den öffentlichen Verkauf stark erschwerte. Die
+Verfassungsbeschwerde hatte primär deshalb Erfolg, weil das OVG Münster
+sich überhaupt nicht mit der Frage auseinandergesetzt hatte, ob das Werk
+unter den Schutzbereich der Kunstfreiheit fallen könnte. Nach
+erfolgreicher Verfassungsbeschwerde entschied das OVG Münster nochmals
+gegen den Antragsteller und für die Jugendgefährdung -- diesmal aber
+auch unter Berücksichtigung der Kunstfreiheit.[^34]
+
+**Weiterführendes Wissen**
+
+Die Düsseldorfer Staatsanwaltschaft stellte jüngst ein Strafverfahren
+wegen [§ 130 StGB](https://dejure.org/gesetze/StGB/130.html) gegen die
+Rapper Kollegah und Farid Bang wegen der Zeile „Mein Körper definierter
+als der von Auschwitzinsassen" bereits mangels Anfangsverdacht ein. Zur
+Begründung führte die Staatsanwaltschaft aus, dass das Genre des
+„Gangstarap" gerade darauf ausgerichtet ist, auch mit völlig
+geschmacklosen Aussagen zu provozieren und auch anzuekeln. Der Tabubruch
+sei hierbei gerade als Teil der Kunst zu verstehen und damit auch vom
+Schutzbereich erfasst. Die Staatsanwaltschaft sah hier auch letztlich
+die Kunstfreiheit als höherrangig an.
+
+Bei der Abwägung ist eine **werkgerechte Interpretation** der Kunst
+vorzunehmen.[^35] Sie ist also nach den der Kunstform eigenen
+Strukturmerkmalen zu beurteilen.[^36]
+
+> **Beispiel:** Der (regelmäßig überspitzt dargestellte) Aussagekern
+> einer Karikatur ist für diese gerade essenziell. Eine werkgerechte
+> Interpretation muss diese Tatsache besonders berücksichtigen. Ähnlich
+> verhält es sich bei Gangsta-Rap: Der Tabubrechende Charakter mitsamt
+> grenzüberschreitender Tatsachen macht gerade den Kern dieser Kunstform
+> aus.
+
+**Klausurtaktik**
+
+Wo die Grenze zwischen der Kunstfreiheit und den kollidierenden
+Verfassungsgütern verläuft, ist durch eine werkgerechte Interpretation
+und Abwägung im Einzelfall zu bestimmen.[^37] Sofern der Sachverhalt das
+Kunstwerk abdruckt oder sehr genau beschreibt, sollte das Werk kurz in
+der Lösung wiedergegeben und interpretiert werden. Entsprechend bietet
+es sich an, das Werk, sofern möglich, einem Werktyp zuzuordnen, eine
+kurze historische Eingrenzung vorzunehmen und die letztlich von dem:der
+Künstler:in intendierte, tieferliegende Aussage herauszuarbeiten. Siehe
+hierzu auch das BVerfG-Urteil zur Verunglimpfung des Staates und seiner
+Symbole durch Kunst: Hier stellt das BVerfG Überlegungen zu einem
+Musikstück der Band SLIME an und vergleicht es mit einem klassischen
+Werk von Heinrich Heine.[^38] So weitläufig wie dort müssen die
+Ausführungen in einer Klausur natürlich nicht sein.[^39]
+
+Bezüglich der **Persönlichkeitsrechte anderer** verlangt das BVerfG von
+Romanen, welche reale Gegebenheiten wiedergeben, die Verfälschung der
+Personen. Weiterhin ist zu beachten, inwieweit die Persönlichkeiten
+solche des öffentlichen Lebens sind (Esra-Entscheidung)[^40]. Je
+prominenter eine Person ist, desto eher muss sie solche Einschränkungen
+ertragen. Die Abwägung fällt dann zugunsten der Kunstfreiheit und
+zulasten einer Unterlassung der Weiterverbreitung des Werks aus.
+
+> **Beispiel:** Zur Eigentumsfreiheit urteilte das BVerfG jüngst
+> bezüglich der Frage, inwieweit „Sampling", also das immer weiter
+> fortwährende Wiederholen eines nur wenige Sekunden dauernden
+> Ausschnitts eines anderen Stücks innerhalb eines neuen Stücks, von der
+> Kunstfreiheit gedeckt ist.[^41] Hierbei sah es, insbesondere in Bezug
+> auf Rapmusik, welche von dieser Methodik lebt, die Interessen des
+> unfreiwilligen Samplegebers als untergeordnet an. Entsprechend ist ein
+> solches Sampling zu dulden.
+
+Sofern Kunst auf öffentlichen Straßen dargestellt wird, kommt es zu
+Spannungen mit der Notwendigkeit einer etwaigen straßenrechtlichen
+**Sondernutzungserlaubnis**. Während eine Kunstausstellung auf
+öffentlichen Straßen selbst noch keine Straßenkunst darstellt,[^42] ist
+die sonstige Rechtslage verworren und unklar. Das BVerwG scheint dazu zu
+tendieren, eine solche Sondernutzungserlaubnis zu verlangen, sofern es
+sich nicht um eine spontane Kunstaktion handelt.[^43]
+
+## D. Konkurrenzen
+
+Die Kunstfreiheit konkurriert regelmäßig mit der
+[[Meinungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG).[^44]
+So zeigen politische Karikaturen sowohl ein Kunst-, als auch ein
+Meinungsmoment auf. Hier bietet es sich an, nach dem **Schwerpunkt** der
+Grundrechtsausübung zu fragen. Bei politischen Karikaturen ist die Kunst
+das Übertragungsmittel für eine politische Botschaft. Entsprechend ist
+hier die Meinungsfreiheit als Grundrecht einschlägig.
+
+Denkbar sind auch Abgrenzungsfälle zur Versammlungsfreiheit,
+beispielsweise bei einem Straßentheater.[^45] Hier hilft es sich
+zunächst zu fragen, ob die Versammlungsfreiheit einschlägig ist. Dies
+dürfte regelmäßig dann der Fall sein, wenn staatliche Stellen
+eingreifen, um eine „versammlungsspezifische Gefahr" zu beseitigen.
+Sofern dies nicht der Fall ist, ist mit der Prüfung der Kunstfreiheit
+fortzufahren.
+
+## E. Europäische und internationale Bezüge
+
+Die EMRK nennt die Kunstfreiheit nicht ausdrücklich. Der Schutz der
+Kunstfreiheit wird vielmehr über die Meinungsfreiheit in Art. 10 EMRK
+vermittelt. Die Kunstfreiheit wird hier als spezifische Meinungsäußerung
+verstanden, wobei sich dieselben Probleme bei der Kunstdefinition
+ergeben wie bereits ausgeführt („offener Kunstbegriff"). Werk- und
+Wirkbereich werden geschützt, sowie auch Intermediäre. Die
+Grundrechtecharta garantiert die Kunstfreiheit in Art. 13 GrCh.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Definition des sachlichen Schutzbereichs bereitet bei der
+  Kunstfreiheit regelmäßig Probleme.
+
+- Das Grundgesetz trifft kein Werturteil über die Qualität von Kunst.
+
+- Die Kunstfreiheit ist nur durch verfassungsimmanente Schranken
+  einschränkbar und genießt dementsprechend einen hohen Stellenwert.
+
+- Innerhalb der Klausur ist der Gesamtinhalt des Kunstwerks zunächst
+  darzustellen, um dann in der Rechtfertigung die notwendige Abwägung
+  präzise vornehmen zu können.
+
+## Weiterführende Studienliteratur
+
+- Johann Friedrich Henschel, Die Kunstfreiheit in der Rechtsprechung des
+  BVerfG, NJW 1990, S. 1937--1944
+
+- Mustafa Temmuz Oglakcioglu/Christian Rückert, Anklage ohne Grund --
+  Ehrschutz contra Kunstfreiheit am Beispiel des sogenannten
+  Gangsta-Rap, ZUM 2015, S. 876--883
+
+- Michael Betzinger, Grenzen der Kunstfreiheit, JA 2009, S. 125--130
+
+Aufgabe: Dieses Kapitel darf gerne kommentiert und verändert werden.
+Jeder Link in der PDF-Version des Textes führt zur
+Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete
+Anleitung zur Mitarbeit findet sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+\--\> Bitte Code-13-Beteiligung (QR-Code) einfügen
+
+# § 23.2 Wissenschaftsfreiheit -- Art. 5 III GG
+
+**Autor** [[Jaschar
+Kohal]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Jkohal)
+
+> **Notwendiges Vorwissen:**
+> [[Schutzbereich]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#B._Schutzbereiche),
+> [[Eingriff]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#A._Untrennbarkeit_von_Schutzbereich_und_Grundrechtseingriff),
+> [[Rechtfertigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken)
+>
+> **Lernziel:** Schutzbereichsdefinition der Wissenschaftsfreiheit in
+> Beziehung setzen zu den Schranken der Wissenschaftsfreiheit
+
+**Aufgabe:** Dieses Kapitel kann kommentiert und verändert werden. Jeder
+Link in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit
+bei Wikibooks. Wir freuen uns über jeden Verbesserungsvorschlag! Eine
+konkrete Anleitung zur Mitarbeit über die Plattform Wikibooks findet
+sich auf unserer Projektseite:
+<https://openrewi.org/projekte/das-grundrechte-projekt>
+
+\--\> Bitte Code-1-Grundrechte-Projekt (QR-Code) einfügen
+
+**Aufgabe:** Für dieses Kapitel gibt es frei zugängliche interaktive
+Übungen. Halte einfach deine Smartphone-Kamera vor den Kasten mit den
+Punkten (QR-Code).
+
+\--\> Code-10-Religion (QR-Code) einfügen
+
+Die Freiheit von Forschung, Wissenschaft und Lehre beinhaltet ein
+Abwehrrecht, entfaltet weitergehend aber auch eine leistungsrechtliche
+Funktion (objektives Verfassungsrecht).[^46] Sie stellt im
+demokratischen Rechtsstaat die freiheitliche Betätigung der Wissenschaft
+als Impulsgeberin für gesellschaftliche Debatten und Fortschritt sicher
+und ermöglicht einen Resonanzraum zum planmäßigen Erkenntnisgewinn.[^47]
+
+## A. Schutzbereich
+
+### I. Sachlicher Schutzbereich
+
+Der sachliche Schutzbereich umfasst das Betreiben von Wissenschaft.
+
+Wissenschaft ist hierbei der **ernsthafte und planmäßige Versuch,
+Wahrheit** zu ermitteln.[^48] Entsprechend wird der Wissenschaftsbegriff
+durch das BVerfG insbesondere durch die dahinterstehende Methode
+bestimmt.[^49] Diese muss reproduzierbar, in sich schlüssig und eben
+planmäßig sein. Auch bestimmte Gedankenschulen wissenschaftlicher
+Strömungen stellen Wissenschaft dar. Ihre Prämissen, welche zumeist als
+Paradigmen die Grundlagen für die weitere Forschung bilden, stehen der
+Annahme der Ergebnisoffenheit nicht entgegen, wenn sie sich in einen
+Gesamtkontext wissenschaftlicher Tätigkeit integrieren können.[^50]
+
+An das Tatbestandsmerkmal der Wissenschaftlichkeit sind keine
+**überzogenen Anforderungen** zu stellen. So wird auch theologische
+Forschung, wenngleich nicht gänzlich ergebnisoffen, unter den
+Schutzbereich subsumiert.[^51] Das Tatbestandsmerkmal der
+„Ernsthaftigkeit" spielt auf das Sammeln und Entwickeln weiterer
+Kenntnisse unter Grundlage einer Diskussion an; auf die Möglichkeit
+eigene Paradigmen auch gänzlich zu verwerfen, ohne den eigenen
+Forschungsgegenstand zu verlieren.
+
+> **Gegenbeispiel zur Wissenschaft:** Verschwörungserzählungen stellen
+> keine Wissenschaft dar. Sie können keine planmäßige Methode vorweisen.
+> Ihre Ergebnisse sind regelmäßig nicht reproduzierbar. Ihre Forschung
+> ist zumeist ergebnisgebunden und zielt damit eben nicht auf eine
+> ergebnisoffene Erforschung der Wahrheit ab.
+
+**Forschung und Lehre** sind als Unterbegriffe zur Wissenschaftsfreiheit
+zu verstehen. **Forschung** ist das Werkzeug der Wissenschaft zum
+weiteren Erkenntnisgewinn. Erfasst werden damit insbesondere die
+**Organisation** und Vorbereitung, spezifisch der wissenschaftlichen
+Forschung.[^52] Die **Lehrfreiheit** erfasst das Recht den **Inhalt
+und** **Ablauf von Lehrveranstaltungen**, welche Wissenschaft
+vermitteln, selbst zu bestimmen.[^53] Das Grundrecht hat in der
+Rechtsprechung des BVerfG bisher nur eine untergeordnete Bedeutung. Es
+ist etwa dann betroffen, wenn die Hochschulleitung die Ausgestaltung der
+Lehrveranstaltungen genau vorschreibt und beispielsweise verbietet,
+bestimmte Themengebiete zu lehren.[^54]
+
+### II. Persönlicher Schutzbereich
+
+Geschützt wird durch die Wissenschaftsfreiheit jede Person, die in
+Wissenschaft, Forschung und Lehre tätig ist.[^55] Es bietet sich an zur
+Schutzbereichsbestimmung weitergehend auf die **Nähe und Intensität**
+zur genuin wissenschaftlichen Arbeit bei der eigenen Tätigkeit
+abzustellen.[^56] Erfasst werden nur eigene wissenschaftliche
+Tätigkeiten, entsprechend können sich ausschließlich administrativ
+tätige Personen in Wissenschaftsorganisationen nicht auf das Grundrecht
+berufen.[^57] Einzelne Fakultäten hingegen können sich auf die
+Wissenschaftsfreiheit berufen.[^58]
+
+> **Beispiel:** rein administrative Tätigkeiten sind die des
+> Geschäftszimmers eines Lehrstuhls, der Poststelle, der
+> Finanzierungsstelle, wohl auch die der studentischen Hilfskräfte,
+> sofern sie nicht unmittelbar an Forschung und Lehre partizipieren
+
+Auch **Studierende** sind vom Schutzbereich erfasst, sofern sie
+wissenschaftlich tätig werden.[^59] Hochschullehrer:innen
+wissenschaftliche Mitarbeiter:innen und Fachhochschullehrer:innen sind
+ebenfalls geschützt.[^60] Hochschulen dürfen sich, obgleich nicht direkt
+erwähnt, ebenfalls auf das Grundrecht berufen.
+
+Zu beachten ist außerdem, dass auch weitere juristische Personen abseits
+der „klassischen Hochschule" erfasst werden. So können sich auch
+**private Forschungseinrichtungen** auf Art. 5 III 1 GG berufen. Zu
+denken ist hier etwa an forschende Pharmaunternehmen.[^61]
+Problematische Grenzfälle sind hierbei die Forschungsabteilungen
+größerer Unternehmen („Research & Development"). Diese nehmen nicht
+aktiv am wissenschaftlichen Diskurs teil. Ihre Forschung bezieht sich
+zielgerichtet auf die Verbesserung eines konkreten Produkts.
+
+Die sogenannte **Treueklausel** des Art. 5 III 2 GG beschränkt bereits
+den **Schutzbereich** des Grundrechts.[^62] Forschung- und Lehre, welche
+auf die Abschaffung der Verfassung abzielt, werden nicht geschützt.
+**Wissenschaftlich fundierte Kritik** an der Verfassung bleibt jedoch
+weiterhin möglich.
+
+## B. Eingriff
+
+Die Prüfung des
+[[Eingriff](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#E._Grundrechtseingriff_und_Verhältnismäßigkeit)s]{.underline}
+in die Wissenschaftsfreiheit weist keine Besonderheiten auf.
+Insbesondere ist hier an Verbote und besondere
+**Genehmigungserfordernisse** für die wissenschaftliche Forschung zu
+denken. Hierzu gehören auch Ethikkommissionen oder Zivilklauseln, welche
+militärische Forschung unterbinden.[^63]
+
+## C. Rechtfertigung
+
+#### I. Einschränkbarkeit 
+
+Der Wortlaut von Art. 5 III GG kennt keinen eigenen Gesetzesvorbehalt.
+Die
+[[Schranken]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#I._Vorhandensein_einer_Schranke)
+der
+[[Meinungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG#I._Einschränkbarkeit_des_Grundrechts)
+sind aufgrund der systematischen Stellung nicht auf Art. 5 III GG
+übertragbar. Entsprechend kann die Wissenschaftsfreiheit nur durch
+[**[verfassungsimmanente
+Schranken]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#3._Verfassungsimmanente_Schranken)
+(kollidierendes Verfassungsrecht) eingeschränkt werden.
+
+**Examenswissen**
+
+Die grammatikalische Auslegung ist insofern unergiebig, da nicht klar
+wird, ob Hochschullehrende generell besonders verfassungstreu sein
+müssen oder dies nur für Angelegenheiten mit Lehrbezug gilt. Letztere
+Auffassung ist klar vorzugswürdig: Durch systematische Auslegung wird
+ersichtlich, dass spezifisch auf den Vorgang des Lehrens Bezug genommen
+wird. Auch die historische Auslegung zeigt, dass der Gesetzgeber
+insbesondere das Bild des Hochschullehrers vor Augen hatte, welcher
+gerade im Hörsaal die Studierenden anstachelt.[^64] Gerade hieraus
+ergibt sich weiterhin, dass bloße, auch heftige Kritik an der
+Verfassung, noch kein Problem darstellt. Die Norm erfasst aber
+aktiv-kämpferisches Animieren zum Agieren gegen die Verfassung. Der
+Anwendungsbereich der Norm ist letztlich verschwindend gering.[^65]
+Insbesondere die historische Betrachtung lässt letztlich darauf
+schließen, dass der verfassungsgebende Gesetzgeber aus der historischen
+Erfahrung heraus nur nochmals betonen wollte, dass die freie
+Wissenschaft eben nicht als Instrument zum Kampf gegen den Staat
+gebraucht werden darf.
+
+**Weiterführendes Wissen**
+
+Strittig ist bereits, ob es sich hierbei nicht um einen ganz eigenen
+Typus einer sogenannten „Grundpflicht" im Grundgesetz handelt, welcher
+quasi spiegelbildlich zu den Grundrechten eben Pflichten auferlegt.[^66]
+Diese Frage ist aber sehr theoretischer Natur.
+
+#### II. Grenzen der Einschränkbarkeit
+
+Bezüglich der theologischen Forschung erkennt das BVerfG aufgrund der
+[**[Selbstverwaltung der
+Religionsgemeinschaften]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#V._Europäische_und_internationale_Bezüge)
+(Art. 140 GG i.V.m Art. 137 III WRV) weitreichende Ausnahmen an. So kann
+für theologische Fakultäten ein Glaubensbekenntnis abverlangt
+werden.[^67]
+
+- Einige typische Fallkonstellationen betreffen Normen, die
+  [**Tierversuche** erschweren (Art. 20a
+  GG)](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Staatszielbestimmungen/_Tierschutz,_20a_GG),[^68]
+  sowie [**[urheberrechtliche
+  Fragen]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#bb)_Ausdehnung_auf_privatrechtliche_Rechtspositionen_über_das_Eigentum_i.S.d._bürgerlichen_Rechts_hinaus)
+  (Art. 14 GG, beispielsweise bezüglich des Kopierens aus anderen
+  Werken). Auch sind Fragen der
+  [**[Privatsphäre]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre)
+  bei der Einsicht in Patientenakten oder auch in Gerichtsurteile, sowie
+  Fragen staatlicher Geheimhaltungsbedürfnisse gegenüber
+  wissenschaftlicher Forschung problematisch. Weiterhin sind, im Sinne
+  der [**[praktischen
+  Konkordanz]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#dd)_Angemessenheit),
+  gegebenenfalls andere Güter von Verfassungsrang, zum Ausgleich zu
+  bringen. Hier sind an Tierversuche (von Verfassungsrang nach Art. 20a
+  GG) zu denken, welche durch [[§ 7a
+  TierschutzG]{.underline}](https://dejure.org/gesetze/TierSchG/7a.html)
+  geregelt werden. Auch der Jugendschutz (Art. 6 I GG) kann ein
+  abwägungsrelevanter Gesichtspunkt sein.[^69] Das Allgemeine
+  Persönlichkeitsrecht (Recht auf informationelle Selbstbestimmung) ist
+  insbesondere beim Sammeln von Daten (Datenbanken) zu
+  wissenschaftlichen Zwecken relevant.[^70] Auch denkbar sind
+  Sicherheitsvorkehrungen für Forschungsanlagen und Labore
+  (beispielsweise Brandschutz), wobei hier das Recht auf Leben und
+  körperliche Unversehrtheit, Art. 2 II GG, das abwägungsrelevante
+  Rechtsgut ist.[^71] Forschungen an nicht einwilligungsfähigen Personen
+  sind wohl nach Art. 1 I GG immer verboten.[^72] Gerade im Zuge der
+  Digitalisierung gewinnen auch urheberrechtliche Fragestellungen
+  (Kopieren von Material für einen Kurs) immer mehr an Relevanz, wobei
+  hier der Ausgleich in Relation zu Art. 14 GG vorzunehmen ist.[^73]
+
+## D. Konkurrenzen
+
+Rein politisch motivierte Äußerungen, auch an der Hochschule selbst (zum
+Beispiel im Hörsaal), fallen unter die Meinungsfreiheit. Zur dieser
+besteht regelmäßig ein Konkurrenzverhältnis, welches sich im Rahmen der
+Spezialität klären lässt. Hierbei ist auf den **Schwerpunkt** der
+fraglichen Aussage abzustellen.
+
+## E. Europäische und internationale Bezüge
+
+Art. 10 EMRK schützt die gesamte Wissenschafts- und Lehrtätigkeit,
+welche als Meinungsäußerung verstanden wird.[^74] Die EMRK kennt keine
+Beschränkungen auf die Verfassungstreue. In Analogie zur weiten
+Interpretation der Meinungsfreiheit werden hier auch
+Vorbereitungshandlungen mit einbezogen, welche Forschung und Lehre erst
+ermöglichen.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Der Schutzbereich der Wissenschaftsfreiheit beinhaltet den ernsthaften
+  und planmäßigen Versuch, die Wahrheit zu ermitteln.
+
+- Typische Spannungsverhältnisse entstehen in den Bereich Urheberrecht
+  und Tierschutz und mit dem allgemeinen Persönlichkeitsrecht.
+
+## Weiterführende Studienliteratur
+
+- Friedhelm Hufen, NVwZ 2017, S. 1265--1268
+
+- Martin Nettesheim, Grund und Grenzen der Wissenschaftsfreiheit, DVBl
+  2005, S. 1072--1082
+
+**Aufgabe:** Dieses Kapitel kann kommentiert und verändert werden. Jeder
+Link in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit
+bei Wikibooks. Wir freuen uns über jeden Verbesserungsvorschlag! Eine
+konkrete Anleitung zur Mitarbeit über die Plattform Wikibooks findet
+sich auf unserer Projektseite:
+<https://openrewi.org/projekte/das-grundrechte-projekt>
+
+[^1]: Augsberg, in: Vesting/Korioth (Hrsg.), Der Eigenwert des
+    Verfassungsrechts, 2011, 187 (199).
+
+[^2]: [[BVerfG, Beschl.. v. 20.7.2010, Az.: 1 BvR 748/06 = BVerfGE 127,
+    87
+    (115)]{.underline}](https://www.servat.unibe.ch/dfr/bv127087.html#Rn90,).
+
+[^3]: BGH, Urt. v. 3.6.1975, Az.: VI ZR 123/74 = BGH NJW 1975, 1882
+    (1884).
+
+[^4]: [Siehe zur objektiven Dimension der Grundrechte Ruschemeier, § 1,
+    in diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung)
+
+[^5]: [Siehe zur mittelbaren Drittwirkung Wienfort, § 9, in diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung)
+
+[^6]: [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 435/68, Rn. 46 = BVerfG
+    30, 173,
+    188]{.underline}](https://www.servat.unibe.ch/dfr/bv030173.html#Rn46,).
+
+[^7]: [[Horst
+    Risse]{.underline}](file:///C:\Users\boeckmag\AppData\w\index.php%3ftitle=Horst_Risse&action=edit&redlink=1),
+    Akten und Protokolle in 14 Bänden (1986--2009), in:
+    [[Bundesarchiv](file:///C:\Users\boeckmag\AppData\w\index.php%3ftitle=Bundesarchiv_(Deutschland)&action=edit&redlink=1)
+    (Hrsg)]{.underline}, Band 5, 2010, 55.
+
+[^8]: [[BVerfG, Beschl. v. 4.11.2009, Az.: 1 BvR 2150/08 = BVerfGE 124,
+    300]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/11/rs20091104_1bvr215008.html,).
+
+[^9]: Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 502.
+
+[^10]: Barczak, JuS 2021, 1 (7).
+
+[^11]: Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 503 ff.
+
+[^12]: [[BVerfG, Beschl. v. 3.6.1987, Az.: 1 BvR 313/85 = BVerfGE 75,
+    369](https://www.servat.unibe.ch/dfr/bv075369.html).]{.underline}
+
+[^13]: Schröder, JA 2016, 641 (645).
+
+[^14]: [BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 435/68, Rn. 46 = BVerfG
+    30, 173.](https://www.servat.unibe.ch/dfr/bv030173.html)
+
+[^15]: [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 435/68, Rn. 46 =
+    BVerfG 30, 173
+    (188](https://www.servat.unibe.ch/dfr/bv030173.html#Rn47,))]{.underline}.
+
+[^16]: Lenski, Jura 2016,
+    [35](https://beck-online.beck.de/?typ=reference&y=300&b=2016&s=35&z=Jura).
+
+[^17]: [[BVerfG, Beschl. v. 17.7.1984, Az.: 1 BvR 816/82 = BVerfGE 67,
+    213 (226
+    f.)](https://www.servat.unibe.ch/dfr/bv067213.html#Rn36,).]{.underline}
+
+[^18]: Siehe beispielsweise die Software AIVA, welche eigene Musik
+    erzeugt; John Maizels: *Raw Creation -- outsider art and beyond.*
+
+[^19]: [[BVerfG, Beschl. v. 17.7.1984, Az.: 1 BvR 816/82 = BVerfGE 67,
+    213 (226
+    f.)]{.underline}](https://www.servat.unibe.ch/dfr/bv067213.html#Rn37,).
+
+[^20]: [[BVerfG, Beschl. v. 28.1.2019, Az.: 1 BvR
+    1738/16](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/01/rk20190128_1bvr173816.html,),
+    Rn. 14]{.underline}.
+
+[^21]: Schröder, JA 2016, 641 (646).
+
+[^22]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 279.
+
+[^23]: Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 499.
+
+[^24]: Ipsen, Staatsrecht II, 23. Aufl. 2020, Rn. 499.
+
+[^25]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 273.
+
+[^26]: Thiel, ZJS 2009, 160 (163).
+
+[^27]: Henschel, NJW 1990, 1937.
+
+[^28]: [[BVerfG, Beschl. v. 3.6.1987, Az.: 1 BvR 313/85 = BVerfGE 75,
+    369](https://www.servat.unibe.ch/dfr/bv075369.html)
+    (379).]{.underline}
+
+[^29]: BVerfG, Beschl. v. 19.3.1984, 2 BvR 1/84.
+
+[^30]: [[BVerfG, Beschl. v. 7.3.1990, Az.: 1 BvR 266/86 = BVerfGE 81,
+    278](https://www.servat.unibe.ch/dfr/bv081278.html).]{.underline}
+
+[^31]: [[BVerfG, Beschl. v. 27.11.1990, Az.: 1 BvR 402/87 = BVerfG 83,
+    130](https://www.servat.unibe.ch/dfr/bv083130.html).]{.underline}
+
+[^32]: Schröder, JA 2016, 641 (644).
+
+[^33]: [BVerfG, Beschl. v. 27.11.1990, Az.: 1 BvR 402/87 = BVerfGE 83,
+    130.](https://www.servat.unibe.ch/dfr/bv083130.html)
+
+[^34]: [[OVG Nordrhein-Westfalen, Urt. v. 11.9.1997, Az.: 20 A
+    6471/95](https://openjur.de/u/400761.html).]{.underline}
+
+[^35]: [[BVerfG, Beschl. v. 3.6.1987, Az.: 1 BvR 313/85 = BVerfGE 75,
+    369](https://www.servat.unibe.ch/dfr/bv075369.html)
+    (376).]{.underline}
+
+[^36]: [[BVerfG, Beschl. v. 3.6.1987, Az.: 1 BvR 313/85 = BVerfGE 75,
+    369](https://www.servat.unibe.ch/dfr/bv075369.html)
+    (377).]{.underline}
+
+[^37]: [[BVerfG, Beschl. v. 3.11.2000, Az.: 1 BvR 581/00, Rn.
+    20](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2000/11/rk20001103_1bvr058100.html#abs20).]{.underline}
+
+[^38]: [[BVerfG, Beschl. v. 3.11.2000, Az.: 1 BvR 581/00, Rn.
+    23](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2000/11/rk20001103_1bvr058100.html,).]{.underline}
+
+[^39]: [Siehe hierzu den Fall 1 im OpenRewi
+    Fallbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_1)
+
+[^40]: [BVerfG, Beschl. v. 13.6.2007, Az.: 1 BvR 1783/05 = BVerfGE 119,
+    1.](https://www.servat.unibe.ch/dfr/bv119001.html)
+
+[^41]: [BVerfG, Urt. v. 31.5.2016, Az.: 1 BvR 1585/13 = BVerfGE 142,
+    74.](https://www.servat.unibe.ch/dfr/bv142074.html)
+
+[^42]: [OVG Nordrhein-Westfalen, Beschl. v. 24.8.2017, Az. 11 B
+    938/17.](https://openjur.de/u/2139051.html)
+
+[^43]: [BVerwG, Urt. v. 20.3.2014, Az. 4 C 11/13, Rn. 21 = BVerwGE 149,
+    211 (213).](https://www.bverwg.de/200314U4C11.13.0)
+
+[^44]: [BVerfG, Beschl. v. 3.6.1987, Az.: 1 BvR 313/85 = BVerfGE 75, 369
+    (377)](https://www.servat.unibe.ch/dfr/bv075369.html).
+
+[^45]: [[Hessischer VGH, Urt. v. 17.3.2011 -- 8 A
+    1188/10](https://openjur.de/u/307017.html).]{.underline}
+
+[^46]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 288.
+
+[^47]: Habermas, Faktizität und Geltung. Beiträge zur Diskurstheorie des
+    Rechts und des demokratischen Rechtsstaates, 1992.
+
+[^48]: [[BVerfGE 35, 79
+    (112)]{.underline}](https://www.servat.unibe.ch/dfr/bv035079.html)
+    -- Hochschul-Urteil.
+
+[^49]: [[BVerfGE 35,
+    79]{.underline}](https://www.servat.unibe.ch/dfr/bv035079.html) --
+    Hochschul-Urteil.
+
+[^50]: [[BVerfG, Beschl. v. 26.5.1976, Az.: 2 BvR 294/76, Rn. 128 =
+    BVerfGE 90, 1
+    (13)](https://www.servat.unibe.ch/dfr/bv090001.html#Rn128,).]{.underline}
+
+[^51]: [[BVerfG, Beschl. v. 28.10.2008, Az.: 1 BvR 462/06 = BVerfGE 122,
+    89](https://www.servat.unibe.ch/Dfr/bv122089.html).]{.underline}
+
+[^52]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 284.
+
+[^53]: [[BVerfG, Urt. v. 29.5.1973, Az.: 1 BvR 424/71 und 325/72 =
+    BVerfGE 35, 79
+    (112)](https://www.servat.unibe.ch/dfr/bv035079.html#Rn117,).]{.underline}
+
+[^54]: [BVerfG, Beschl. v. 13.4.2010, Az.: 1 BvR 216/07 = BVerfGE 126,
+    1.](https://www.servat.unibe.ch/dfr/bv126001.html)
+
+[^55]: [[BVerfG, Beschl. v. 1.3.1978, Az.: 1 BvR 333/75 = BVerfG 47, 327
+    (367)](https://www.servat.unibe.ch/dfr/bv047327.html#Rn134,).]{.underline}
+
+[^56]: [[BVerfG, Beschl. v. 11.1.1994, Az.: 1 BvR 434/87 = BVerfG 90,
+    1]{.underline}](https://www.servat.unibe.ch/dfr/bv090001.html);
+    Classen, Wissenschaftsfreiheit außerhalb der Hochschule, 1994, 107
+    ff.
+
+[^57]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 283.
+
+[^58]: [BVerfG, Beschl. v. 16.01.1963, Az.: 1 BvR 316/60, Rn. 22 =
+    BVerfG 15, 256
+    (262).](https://www.servat.unibe.ch/dfr/bv015256.html)
+
+[^59]: [[BVerfG, Beschl. v. 07.10.1980, Az.: 1 BvR 1289/78 = BVerfGE 55,
+    37 (67
+    f.)](https://www.servat.unibe.ch/dfr/bv055037.html#Rn77,).]{.underline}
+
+[^60]: [[BVerfG, Beschl. v. 13.4.2010, Az.: 1 BvR 216/07 = BVerfGE 126,
+    1](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/04/rs20100413_1bvr021607.html,).]{.underline}
+
+[^61]: Anders Steinkemper*,* Die verfassungsrechtliche Stellung der
+    Privathochschule und ihre staatliche Förderung, 2002.
+
+[^62]: Kutscha, NvwZ, 2011, 1178 (1179).
+
+[^63]: Hufen, NVwZ 2007, 1265 (168).
+
+[^64]: [[Risse]{.underline}](file:///C:\Users\boeckmag\AppData\w\index.php%3ftitle=Horst_Risse&action=edit&redlink=1),
+    Akten und Protokolle in 14 Bänden (1986--2009), in:
+    [[Bundesarchiv](file:///C:\Users\boeckmag\AppData\w\index.php%3ftitle=Bundesarchiv_(Deutschland)&action=edit&redlink=1)
+    (Hrsg.)]{.underline}, Band 5, 2010, 681.
+
+[^65]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 290.
+
+[^66]: Luchterhand, Grundpflichten als Verfassungsproblem in
+    Deutschland, 1988, 23.
+
+[^67]: [BVerfG, Beschl. v. 28.10.2008, Az.: 1 BvR 462/06 = BVerfGE 122,
+    89.](https://www.servat.unibe.ch/Dfr/bv122089.html)
+
+[^68]: Siehe zum Staatsziel Tierschutz, Buser, [§ xxx,]{.mark} im
+    OpenRewi Lehrbuch „Staatsorganisationsrecht".
+
+[^69]: [BVerfG, Beschl. v. 11.1.1994, Az.: 1 BvR 434/87 = BVerfGE
+    90,1.](https://www.servat.unibe.ch/dfr/bv090001.html)
+
+[^70]: [Siehe zum allgemeinen Persönlichkeitsrecht in der Ausprägung des
+    Rechts auf informationelle Selbstbestimmung Ruschemeier, § 24.3 in
+    diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung)
+
+[^71]: [Siehe zum Recht auf Leben und körperliche Unversehrtheit
+    Senders, § 18.3 in diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG)
+
+[^72]: [Siehe zur Menschenwürde Schröder, § 18.1 in diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG)
+
+[^73]: [Siehe zum Eigentumsgrundrecht Eisentraut, § 21.1 in diesem
+    Lehrbuch.](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG)
+
+[^74]: EGMR, 28. 10. 1999 (GK), Wille ./. LIE, Nr. 28396/95, Z. 8,
+    36 ff.

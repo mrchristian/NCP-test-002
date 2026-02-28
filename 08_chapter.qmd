@@ -1,0 +1,795 @@
+## § 18 Körper & Persönlichkeit
+
+Die Verfassung stellt die Würde und die personale Autonomie des Menschen
+in Art. 1 und Art. 2 GG als vornehmste Versprechen des Grundgesetzes und
+als zentrale Bezugspunkte für die folgenden grundrechtlichen
+Gewährleistungen an ihren Anfang. Für die
+[[Menschenwürdegarantie]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG)
+ergibt sich die herausragende Bedeutung neben der Stellung dadurch, dass
+Art. 1 GG von der Ewigkeitsklausel des Art. 79 III GG umfasst und somit
+unveränderbar ist.
+
+Das [[Recht auf freie Entfaltung der
+Persönlichkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG)
+aus Art. 2 I GG ergänzt die der Verfassungsnorm nachfolgenden
+Gleichheits- und die speziellen Freiheitsrechte und sichert elementare
+Bedingungen für ein freies, selbstbestimmtes und gleichberechtigtes
+Leben. Es ist als dynamisches Grundrecht offen für neue Gefährdungen für
+den Menschen im Zusammenhang mit dem technischen, ökologischen und
+sozialen Wandel. Vor diesem Hintergrund hat es durch die Rechtsprechung
+als allgemeines Persönlichkeitsrecht (hergleitet aus Art. 2 I in
+Verbindung mit Art. 1 I GG) verschiedene Ausprägungen erfahren: als
+Recht auf Privatsphäre und Recht auf Selbstdarstellung, vor dem
+Hintergrund des gesellschaftlichen Wandels etwa als Recht auf
+Anerkennung der geschlechtlichen Identität und der sexuellen
+Selbstbestimmung, mit Blick auf den technologischen Fortschritt
+insbesondere als Recht auf informationelle Selbstbestimmung, Recht auf
+Vertraulichkeit informationstechnischer Systeme und zuletzt als Recht
+auf Vergessen.
+
+Dieses Kapitel behandelt außerdem das [[Recht auf Leben und körperliche
+Unversehrtheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG)
+aus Art. 2 II GG. Die Menschenwürdegarantie, der Schutz der Autonomie
+und der Integrität der Person werden hier in enger Verbindung
+dargestellt. Schwerwiegende Beeinträchtigungen der körperlichen
+Unversehrtheit weisen einen engen Bezug zur Menschenwürde auf; noch
+offensichtlicher ist dies mit Blick auf den Schutz des Lebens. Auch die
+staatlichen Schutzpflichten, die hinsichtlich zentraler Verfassungsgüter
+wie dem Leben, der körperlichen Unversehrtheit, der Freiheit und der
+sexuellen Selbstbestimmung bestehen, werden aus Art. 2 II GG in
+Verbindung mit der Menschenwürdegarantie aus Art. 1 I GG hergeleitet.
+
+## Aktuelle Debatten
+
+Der Klimawandel und die Covid-19-Pandemie fordern die grundrechtlichen
+Gewährleistungen aus Art. 1 und Art. 2 GG in besonderer Weise.
+Nachgegangen wird in diesem Kapitel der hoch aktuellen Frage nach den
+[[grundrechtlichen Bezügen des Umwelt- und
+Klimaschutzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Grundrechtliche_Bezüge_von_Umwelt-_und_Klimaschutz).
+
+Eine weitere höchst aktuelle Frage betrifft in der Covid-19-Pandemie das
+Unterlassen der staatlichen Regelung der Triage. Der Begriff der Triage
+bezeichnet die Auswahlsituation, die im Falle medizinischer
+Versorgungsengpässe eintritt, wie es in der Pandemie in Bezug auf die
+Verteilung von Beatmungsgeräten befürchtet wurde. Hierzu ist aktuell
+eine Verfassungsbeschwerde von Menschen mit Behinderungen beim BVerfG
+anhängig (Aktenzeichen: 1 BvR 1541/20). Sie sehen durch das
+gesetzgeberische Unterlassen, gesetzliche Kriterien für die Triage zu
+regeln, eine Verletzung staatlicher Schutzpflichten aus Art. 2 I GG und
+Art. 3 III 2 GG. Schließlich hat das BVerfG erst 2020 ausdrücklich
+klargestellt, dass das [[Recht auf selbstbestimmtes
+Sterben]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:RechtaufSterben)
+grundrechtlichen Schutz des Rechts auf freie Entfaltung der
+Persönlichkeit genießt. Damit wurde eine umstrittene Spannungslage
+zwischen staatlicher Schutzpflicht für das Leben und der
+Selbstbestimmung der Person aufgelöst.
+
+# § 18.1 Menschenwürde -- Art. 1 I GG
+
+**Autor:** Christoph Schröder
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung)
+>
+> **Lernziel:** Grundverständnis der Menschenwürdedogmatik entwickeln,
+> den ideengeschichtlichen Hintergrund in Grundzügen verstehen, die
+> konkrete Anwendung -- vor allem das Vorliegen eines Eingriffes und die
+> Darstellung des Schutzbereiches -- anhand verschiedener Fallgruppen
+> nachvollziehen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+[https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Der Menschenwürde kommt als zentrales objektiv-rechtliches
+**Konstitutionsprinzip**, als „Staatsfundamentalnorm"[^1] eine prägende
+Stellung im deutschen Verfassungsgefüge zu.[^2] Dies wird nicht nur
+durch die herausgehobene Stellung ganz am Anfang des Grundgesetzes
+deutlich, sondern auch durch die Entscheidung des
+Verfassungsgesetzgebers, durch die Aufnahme des Art. 1 I GG in die
+Ewigkeitsklausel des Art. 79 III GG die Menschenwürde von der
+Möglichkeit einer Änderung auszunehmen. Dies hat zur Folge, dass nicht
+einmal eine verfassungsändernde Mehrheit den Schutz der Menschenwürde
+aus dem Grundgesetz streichen könnte.
+
+**Klausurtaktik**
+
+Aufgrund dieser besonderen Eigenschaft ist es stets erforderlich, die
+Menschenwürde bei der Rechtsanwendung mitzudenken und zu beachten; sie
+stellt die „absolut unabänderliche Bedingung und Grenze jeglicher
+Rechtsanwendung"[^3] dar. Allerdings lässt sich der konkrete
+Schutzgehalt der Menschenwürde nicht ohne Weiteres bestimmen. Die
+maßgebliche Leistung in der juristischen Klausur stellt die saubere
+Arbeit bei der Prüfung des Schutzbereichs dar.
+
+## A. Schutzgehalt der Menschenwürde
+
+Für die Bestimmung des Schutzbereichs ist mehr noch als bei anderen
+Grundrechten eine zumindest grundlegende Kenntnis der historischen und
+weltanschaulichen Hintergründe der Menschenwürde erforderlich. Erste
+**Würdekonzepte**, wenn auch noch inhaltlich fernab von dem
+Menschenwürdebegriff des Grundgesetzes, finden sich bereits in der
+Antike bei den griechischen und römischen Philosophen.[^4] In die
+Interpretation der Menschenwürde in der Bundesrepublik fließen
+insbesondere weltanschauliche Aspekte des Christentums und Judentums,
+Gedanken der Aufklärung und -- für die deutsche Verfassungsordnung
+besonders relevant -- die Erfahrungen des Nationalsozialismus mit
+ein.[^5]
+
+**Weiterführendes Wissen**
+
+Davon ausgehend variieren Vorstellungen von Würdedefinition und
+geschütztem Verhalten. Dem vorgelagert ist die Frage nach der
+grundsätzlichen Grundrechtsqualität der Menschenwürde. Mitunter wird
+vertreten, der Menschenwürde käme kein subjektiv-rechtlicher
+Schutzgehalt zu, sie gehe nicht über ihre Rolle als objektiv-rechtliches
+Konstitutionsprinzip heraus.[^6] Dies steht aber zum einen der
+systematischen Stellung im 1. Abschnitt des Grundgesetzes, der die
+Grundrechte, also subjektive Abwehrrechte gegen den Staat beinhaltet,
+entgegen. Zum anderen hätte dies zur Folge, dass die Menschenwürde bei
+staatlichen Eingriffen nicht justiziabel wäre. Ein derartiges
+Schutzdefizit ist mit der herausgehobenen Bedeutung der Menschenwürde
+nur schwer vereinbar.[^7] Somit hat die Menschenwürdegarantie auch einen
+subjektiv-rechtlichen Gehalt.
+
+**Klausurtaktik**
+
+In der Klausur kann diese Diskussion an zwei Stellen thematisiert
+werden: Erstens im Rahmen der Beschwerdebefugnis. Dann ist zu prüfen, ob
+eine Verletzung subjektiver Rechte bereits von vornherein ausgeschlossen
+ist. Zweitens ist es möglich, den Streit im Rahmen der
+Begründetheitsprüfung vor der Eröffnung des Schutzbereichs zu
+thematisieren. Die Diskussion sollte allerdings nur angeführt werden,
+wenn die Prüfung der Verletzung der Menschenwürde den Schwerpunkt des
+Falls bildet.
+
+### I. Definitionsansätze
+
+#### 1. Negativdefinition durch die Objektformel
+
+Steht man in der Falllösung vor der Aufgabe, die Menschenwürde zu
+definieren, so führt ein erster Zugriff zu der von Staatsrechtslehrer
+Günter Dürig entwickelten sogenannten **Objektformel**, die auch das
+BVerfG in seiner Rechtsprechung heranzieht. Danach ist die Menschenwürde
+dann betroffen, „wenn der konkrete Mensch zum Objekt, zu einem bloßen
+Mittel, zur vertretbaren Größe herabgewürdigt wird."[^8] Maßgeblich für
+eine Verletzung der Menschenwürde soll also sein, dass einem konkreten
+Menschen ein selbstbestimmtes Verhalten abgesprochen wird. Die
+Menschenwürdeverletzung liegt insofern in einer Aberkennung der
+Subjektsqualität des Individuums. Diesen Ansatz hat das BVerfG
+aufgegriffen und nimmt eine Würdeverletzung an, wenn dem Individuum
+eigene Einflussmöglichkeiten auf Entscheidungen, die seine Rechte
+betreffen, genommen werden.[^9]
+
+> **Beispiel:** Beinhaltet ein Gesetz die Erlaubnis, dass die Luftwaffe
+> ein Flugzeug, das von Terrorist:innen entführt wurde und als
+> Angriffsmittel gegen eine Vielzahl von Personen gerichtet wird,
+> abschießt, obwohl sich neben den Terrorist:innen unbeteiligte
+> Passagiere an Bord des Flugzeugs befinden, liegt nach der Objektformel
+> eine Menschenwürdeverletzung vor. Denn die Passagiere, die ohne Wissen
+> um die bevorstehende Entführung des Flugzeugs den Flug angetreten
+> haben, sind dem Abschuss durch den Staat ausgeliefert, ohne selbst
+> irgendeine Form von Einfluss auf den gegen sie gerichteten Eingriff zu
+> haben.[^10]
+
+**Weiterführendes Wissen**
+
+Diese Herangehensweise zur Bestimmung des Schutzgehalts der
+Menschenwürde setzt sich zum einen dem Einwand aus, dass der
+Schutzbereich über den Eingriff definiert wird und somit von der
+herrschenden Grundrechtsdogmatik abweicht. Zum anderen mute die
+Objektformel auch vage an und tauge lediglich zur Identifikation
+evidenter Würdeverletzungen.[^11]
+
+#### 2. Versuche einer positiven Definition
+
+**Klausurtaktik**
+
+Eine Auseinandersetzung mit den nachfolgenden theoretischen Ideen kann
+zum Verständnis der Menschenwürde erheblich beitragen. Für Klausuren im
+Pflichtfach sind sie weniger relevant; erwartet wird ein solches Wissen
+allenfalls im Rahmen des Schwerpunktbereichstudiums.
+
+Die dogmatisch herrschende Auslegung greift theoretische Ideen der
+sogenannten **Wert- und Mitgifttheorien** auf. Im säkularen Staat nicht
+entscheidend, aber für das Verständnis dieser Lehre erkenntnisstiftend,
+ist eine in christlich-jüdischer Tradition wurzelnde Lesart, die dem
+Menschen aufgrund seiner Gottesebenbildlichkeit in jedweder Situation
+eine unveräußerliche Würde zuspricht. Argumentativ in der christlichen
+Mitgifttheorie wurzelnd, von dieser letztendlich aber losgelöst und
+fortentwickelt, ist die Auffassung Immanuel Kants, dass aufgrund der
+wenigstens potenziellen Vernunftbegabung des Menschen diesem Würde
+zukommen muss.[^12] Das bedeutet, dass dem Menschen um seiner selbst
+Willen und weil er in der Lage ist, durch seinen Verstand gesteuerte
+Handlungen selbstbestimmt durchzuführen, Menschenwürde zukommen muss.
+
+Weitere Ansätze zur Herleitung, die -- je nach Verständnis -- für die
+Auslegung der Menschenwürde relevant sein können, liefern
+**Interaktionsansätze** und **Kommunikations-** beziehungsweise
+**Anerkennungstheorien**.[^13] Auf eine prägnante Aussage
+runtergebrochen lässt sich Folgendes festhalten: Die Menschenwürde ist
+einerseits Grundlage, andererseits Sicherungsinstrument für
+**menschliche Selbstbestimmung und Freiheit**.
+
+### II. Würderelevantes Verhalten
+
+Im Grundsatz statuiert die Menschenwürdegarantie einen Achtungsanspruch
+hinsichtlich des Eigenwerts jedes menschlichen Individuums.[^14] Die
+Würde dient als Grundlage individueller Freiheitsentfaltung und soll die
+Fähigkeit zur **selbstbestimmten und autonomen Entfaltung** der
+einzelnen Person gewährleisten.[^15] Sähe man allerdings bei jeder
+Ausübung individueller Freiheiten ein menschenwürderelevantes Verhalten,
+so wären die übrigen Freiheitsgrundrechte überflüssig. Damit in der
+Fallbearbeitung überhaupt eine Thematisierung der Menschenwürde
+plausibel erscheint, muss eine erhebliche Beschneidung der individuellen
+Selbstbestimmung im Raum stehen.
+
+**Klausurtaktik**
+
+Das BVerfG bildet hierzu die im Folgenden dargestellten Fallgruppen, an
+denen sich auch Klausurlösungen orientieren sollten.[^16] Liegt in der
+Klausur ein Sachverhalt vor, der eine dieser Fallgruppen thematisiert,
+so sollte man die Menschenwürde --jedenfalls gedanklich -- in den
+Klausuraufbau einbeziehen. Die in den Fallgruppen angesprochenen
+Verhaltensweisen sind oft zugleich eine Konkretisierung in anderen
+Grundrechten. Dies liegt daran, dass viele Grundrechte des Grundgesetzes
+in ihrem Kern einen Menschenwürdebezug haben. Daraus folgt aber auch,
+dass die Menschenwürde immer erst dann betroffen ist, wenn in den
+absoluten Kerngehalt eines Grundrechts eingegriffen wird. Die
+wesentliche juristische Leistung besteht in der Klausur dann darin, die
+Berührung des Kernbereichs argumentativ darzulegen.
+
+#### 1. Schutz körperlicher und seelischer Integrität
+
+Die Menschenwürde gewährt einen Schutz des Individuums vor erheblichen
+Beeinträchtigungen der körperlichen und seelischen Integrität durch
+grausame und unmenschliche Behandlungen, wie etwa Folter.
+
+Anders als andere körperliche Beeinträchtigungen durch den Staat, die
+zwar in den Schutzbereich des [[Art. 2 II
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG)
+fallen, aber grundsätzlich abwägungsfähig sind, stellt die Folter
+aufgrund ihrer Zielsetzung zur Beeinflussung der freien Willensbildung
+des Individuums durch die Androhung und Zufügung körperlicher Schmerzen
+eine erhebliche Beeinträchtigung der freien Entfaltung und
+Selbstbestimmung des Individuums dar und macht dieses unter Missachtung
+des eigenen Achtungsanspruches zum Objekt hoheitlicher
+Strafverfolgung.[^17] Gleichzeitig verletzt selbst die erheblichste
+Beeinträchtigungen der körperlichen Integrität -- die staatliche
+Beendigung des Lebens -- nicht zwangsweise die Menschenwürde. Maßstab
+ist mitunter ausschließlich [[Art. 2 II
+GG](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG),
+der andernfalls überflüssig wäre]{.underline}. Würdeschutz und
+Lebensschutz sind insofern nicht untrennbar verknüpft.[^18]
+
+**Examenswissen**
+
+Dies wird deutlich, wenn man die Entscheidung des BVerfG zur
+Strafbarkeit der geschäftsmäßigen Sterbehilfe betrachtet.[^19] Das
+BVerfG betrachtet die Menschenwürde nicht als Grundlage eines absoluten
+Lebensschutzes, notfalls auch des Individuums vor sich selbst, sondern
+gewährt vor dem Hintergrund der Selbstbestimmung und Eigenverantwortung
+als wesentlicher Ausprägung der Menschenwürde ein [[Recht auf
+Selbsttötung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:RechtaufSterben).
+Dies umfasst laut BVerfG auch die Inanspruchnahme von Unterstützung
+durch fachkundige Dritte.[^20]
+
+**Weiterführendes Wissen**
+
+Es ist fragwürdig, ob auch die Konsultation von unterstützenden Dritten
+ohne Weiteres unter Selbstbestimmungsgesichtspunkten von der
+Menschenwürde umfasst ist. So ist etwa der Grad der Abhängigkeit von
+Dritten zur Verwirklichung des Sterbewunsches miteinzubeziehen[^21],
+sodass ein assistierter Suizid nur bei anderweitig nicht realisierbarem
+selbstbestimmten Sterben zulässig ist. Dies gewinnt auch durch die
+Entscheidung des BVerwG an Gewicht, ausnahmsweise den Zugang zu eine
+Selbsttötung ermöglichenden Medikamenten zuzulassen, wenn die
+sterbewillige Person sich in einer extremen Notlage befindet.[^22] So
+würde auch die staatliche Schutzpflicht hinsichtlich der Menschenwürde
+und des Lebens nicht in den Hintergrund treten. Auch vor dem Hintergrund
+des bundesverfassungsgerichtlichen Urteils zur Sterbehilfe steht der
+Augsburger-Münchener-Hallescher-Entwurf für ein Sterbehilfegesetz, in
+dem, sehr weitgehend wohlgemerkt, ein einfachgesetzlicher Anspruch auf
+Selbsttötung normiert werden soll.[^23]
+
+#### 2. Schutz des Kernbereichs privater Lebensgestaltung
+
+Ebenso von der Menschenwürde geschützt ist ein unantastbarer
+**Kernbereich privater Lebensgestaltung**. Dieser Schutz verbietet es,
+in die sogenannte Intimsphäre des Individuums vorzudringen und diese
+auszuforschen. So soll dem Individuum der Raum gegeben werden, seine
+höchstpersönliche Lebensgestaltung durchzuführen. Die Intimsphäre ordnet
+sich in die Sphärendogmatik des BVerfG zum [[allgemeinen
+Persönlichkeitsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG)
+ein, sodass sie [in dem entsprechenden Kapitel]{.underline} sinnvoller
+eingehend erörtert wird. Dennoch sei bereits an dieser Stelle gesagt,
+dass ein Eingriff in die Intimsphäre stets einen nicht zu
+rechtfertigenden Eingriff auch in die Menschenwürde darstellt. Denn je
+näher das eingreifende Verhalten dem Kernbereich der privaten
+Lebensgestaltung kommt, desto stärker werden die Intimsphäre prägende
+Menschenwürdebelange berührt.
+
+> **Beispiel:** Der Kernbereich privater Lebensgestaltung ist berührt,
+> wenn Strafverfolgungsbehörden durch die akustische Überwachung des
+> Wohnraums intimste Äußerungen einer Person mithören.[^24]
+
+#### 3. Schutz der Identität
+
+In eine ähnliche Richtung geht der Schutz der Identität des Individuums.
+Durch Art. 1 I GG ist auch die selbstständige Verfügung des Menschen
+über sich selbst geschützt. Dies umfasst, wie das Individuum sein
+Geschlecht versteht (dazu ausführlich das Kapitel zum [[allgemeinen
+Persönlichkeitsrecht](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG))]{.underline}.
+
+> **Beispiel:** Wird einer Person, die sich einer
+> geschlechtsangleichende Operation unterzogen hat, die Änderung ihres
+> personenstandsrechtlichen Geschlechtseintrags im Geburtenregister
+> versagt, so ist die Identität der betroffenen Person und damit ein
+> Aspekt der Menschenwürde betroffen.[^25]
+
+#### 4. Schutz der persönlichen Ehre
+
+Schützt die Menschenwürde den Achtungsanspruch des Individuums, so
+erschließt es sich leicht, dass hiervon auch die persönliche Ehre als
+Ausgestaltung der Würde umfasst ist. Hierbei ist allerdings nicht jedes
+ehrverletzende Verhalten gleichzeitig als Verletzung der Menschenwürde
+anzusehen; es bedarf vielmehr einer besonders erheblichen
+Beeinträchtigung der persönlichen Ehre, die die betroffene Person in
+ihrer gesellschaftlichen Stellung zu einem bloßen Objekt herabzustufen
+sucht.
+
+> **Beispiel:** Bei einer Bundeswehrübung wird ein Hauptgefreiter der
+> Reserve als Träger einer Übungsbombe eingesetzt. Ein Leutnant der
+> Reserve nimmt diesen gefangen, fesselt ihn, bedroht ihn mehrfach
+> verbal mit dem Tod und demütigt ihn vor anderen Soldaten mit
+> sadistischen sowie sexuellen Anspielungen, um seine Überlegenheit und
+> Machtstellung zu demonstrieren. Dieser eklatante Übergriff hat das
+> Bundesverwaltungsgericht bewogen, in der Ehrverletzung auch eine
+> Verletzung der Menschenwürde zu sehen.[^26]
+
+#### 5. Sicherung eines Existenzminimums
+
+In Verbindung mit dem **Sozialstaatsprinzip** leitet das BVerfG
+ebenfalls aus der Menschenwürde einen Anspruch auf die Gewährung eines
+Existenzminimums her.[^27] Aus Art. 1 I GG ergibt sich nicht lediglich
+ein Abwehrrecht, sondern auch ein eine positive
+**Gewährleistungspflicht**, aufgrund derer der Staat dem Individuum im
+Bedarfsfall die für eine menschenwürdige Lebensführung notwendigen
+Mittel zur Verfügung stellen muss.[^28] Dazu zählen sowohl die
+grundlegenden Mittel der physischen Existenz des Menschen, als auch die
+Mittel, um ein Mindestmaß an gesellschaftlicher und kultureller Teilhabe
+zu ermöglichen.[^29]
+
+**Weiterführendes Wissen**
+
+Diese Rechtsprechung des BVerfG kann für sich in Anspruch nehmen, im
+Grundsatz sozialen Ungleichheiten und ihren negativen Folgen für ein
+selbstbestimmtes Leben entgegenzutreten. Allerdings darf man die
+Rechtsprechung auch nicht überschätzen, überlässt sie doch dem
+Gesetzgeber bei der Ausgestaltung des Existenzminimums einen erheblichen
+Gestaltungsspielraum.[^30]
+
+Gleichzeitig hat das BVerfG es als zulässig angesehen, dass Bezüge
+staatlicher Sozialhilfemaßnahmen zur Existenzsicherung gekürzt werden
+können, sofern die Leistungsempfänger:innen ihren Mitwirkungspflichten
+zur Wiedereingliederung in die Erwerbstätigkeit nicht nachkommen. Weil
+die Bezieher:innen der Sozialhilfemaßnahmen die Folge einer fehlenden
+Mitwirkung kennen, werde der Eigenverantwortung des Individuums
+hinreichend Rechnung getragen.[^31] Auch wenn durch Sanktionen die
+staatlichen Leistungen unter ein Existenzminimum fallen, sei die
+Menschenwürde bei verhältnismäßigen Sanktionen nicht verletzt, wenn
+diese nicht repressiv Fehlverhalten ahnden wollen. Die
+Leistungsbezieher:innen müssen vielmehr dazu bewegt werden, an Maßnahmen
+teilzunehmen, die eine Bedürftigkeit in Zukunft verhindern können.[^32]
+
+**Weiterführendes Wissen**
+
+Diese Rechtsprechung des BVerfG irritiert zunächst. Es wirkt mit der
+absoluten Gewährleistung der Menschenwürde nicht vereinbar, wenn sie
+einer einzelfallabhängigen Verhältnismäßigkeitsprüfung zugänglich
+gemacht wird und sich so dem Vorwurf einer Relativierung ausgesetzt
+sieht.[^33] Zieht man allerdings die Objektformel zur Beurteilung heran,
+wird man feststellen, dass das Gericht dem Individuum die durch die
+Menschenwürde gesicherte Selbstbestimmung gerade nicht abspricht, wenn
+es die Kürzungen der Sozialleistungen davon abhängig macht, dass eine
+zumutbare Maßnahme aufgrund einer autonomen Entscheidung nicht
+wahrgenommen wurde.[^34]
+
+#### 6. Elementare Rechtsgleichheit
+
+Ebenso von der Menschenwürde umfasst ist die prinzipielle Gleichheit
+aller Menschen und das Verbot systematischer Diskriminierung und
+Demütigung.[^35] Auch hier stellt nicht jedwede Ungleichbehandlung einen
+Verstoß gegen die Menschenwürde dar. Vielmehr soll dieser Aspekt der
+Menschenwürde ihren egalitären Charakter sichern, also verhindern, dass
+die Individualität aufgrund der Zuschreibung zu einer bestimmten
+Kategorie, etwa „Herkunft, Rasse, Lebensalter, oder Geschlecht",
+aberkannt wird.[^36] Als besondere Ausgestaltung dieser elementaren
+Rechtsgleichheit finden sich auch in [[Art. 3 III
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Diskriminierungsverbote_-_Art._3_III_GG)
+die besonderen Diskriminierungsverbote.
+
+## B. Personelle Trägerschaft
+
+Die Menschenwürde ist ein Jedermann-Grundrecht: Sie ist universell
+gewährleistet und gilt für alle Menschen unabhängig von ihrer
+Nationalität oder ihrer Fähigkeit, dieses Grundrecht in seiner Tragweite
+zu begreifen.
+
+**Klausurtaktik**
+
+Nähere Ausführungen zur [Grundrechtsträgerschaft]{.underline} braucht es
+in der Klausur nur in den nachfolgend dargestellten Konstellationen: vor
+der Geburt und nach dem Tod.
+
+### I. Würdeträgerschaft vor der Geburt
+
+Ein Grenzbereich der personellen Trägerschaft ist die Zeit vor der
+Geburt. Es fragt sich, ab welchem Zeitpunkt ein Mensch als Mensch
+angesehen wird und damit **Träger:in der Menschenwürde** ist. In seinen
+Entscheidungen zur Strafbarkeit des Schwangerschaftsabbruchs hat das
+BVerfG den Beginn des menschlichen Lebens jedenfalls ab dem Zeitpunkt
+der Nidation, also der Einnistung der befruchteten Eizelle in die
+Gebärmutter, anerkannt.[^37] Ab diesem Zeitpunkt entwickelt sich der
+Nasciturus, dem bereits eine festgelegte Identität und Individualität
+zukomme, als Mensch und nicht erst zum Menschen.[^38]
+
+#### 1. Schutzpflicht für werdendes Leben
+
+Daraus leitet sich eine **Schutzpflicht** des Staates für das ungeborene
+Leben ab, deren Maß durch das Grundrecht auf Leben aus [[Art. 2 II
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG)
+konkretisiert wird. Aus Art. 1 I GG erwächst insbesondere ein
+**Untermaßverbot**, es sind also durch den Gesetzgeber
+Mindestanforderungen an den Schwangerschaftsabbruch zu stellen.[^39]
+Dies führt zu einer dogmatisch schwierig aufzulösenden Konfliktsituation
+gegenüberstehender Würdepositionen. Einerseits bedingt die Menschenwürde
+des ungeborenen Kindes wie gesehen eine Schutzpflicht, andererseits darf
+die schwangere Person[^40] aufgrund ihrer Würde nicht bedingungslos zur
+Austragung des Kindes verpflichtet werden. Zulässig ist es allerdings,
+einer schwangeren Person einen Beratungstermin aufzuerlegen, bevor diese
+sich zu einem Schwangerschaftsabbruch entscheidet, sofern ihr die
+Letztverantwortung über die Entscheidung zukommt. Dies entspricht auch
+einem Verständnis der Menschenwürde als Grundlage freier
+Selbstbestimmung, sofern auch die tatsächliche Handhabung der Beratung
+der schwangeren Person eine eigenverantwortliche, wenn auch für den
+grundgesetzlichen Lebensschutz sensibilisierte, Entscheidungsmöglichkeit
+überlässt.[^41]
+
+**Weiterführendes Wissen**
+
+Das BVerfG hat entschieden, dass nicht bereits der
+Schwangerschaftsabbruch als solcher die Menschenwürde des ungeborenen
+Kindes verletzt.[^42] Hiergegen könnte man wohl einwenden, dass durch
+die nicht selbstbestimmte Beendigung des Lebens dem Kind die Grundlage
+der Würdeträgerschaft genommen wird. Dagegen spricht allerdings, dass
+bei einem solchen Verständnis der explizite Schutz des Rechts auf Leben
+aus Art. 2 II GG redundant wäre, da man stets auf die Menschenwürde
+rekurrieren könnte.
+
+#### 2. Problematiken einer fortgeschrittenen Humangenetik
+
+Ein weiterer Grenzfall mit Bezug zur Menschenwürde bietet sich im Rahmen
+der sogenannten **Präimplantationsdiagnostik**. Im Vergleich zu der
+Problematik um den Schwangerschaftsabbruch ist die Frage der personellen
+Trägerschaft der Menschenwürde hier noch weiter vorverlagert. Bei dieser
+Technik wird ein außerhalb des Körpers der schwangeren Person erzeugter
+Embryo auf potenzielle Krankheiten untersucht, bevor er in die
+Gebärmutter eingesetzt wird.[^43] Die Rechtsprechung des BVerfG zum
+Schwangerschaftsabbruch lässt sich hier nicht analog heranziehen, da das
+BVerfG diese Frage explizit offengelassen hat.[^44] Die Einstufung des
+Embryos als Mensch im Sinne des Art. 1 I GG ist insbesondere deswegen
+relevant, weil hierdurch vielfältige wissenschaftliche Untersuchungen am
+Embryo, die diesen zum reinen Forschungsobjekt machen würden, rechtlich
+unmöglich wären. Anhand dieser Thematik wird wohl noch mehr als in der
+Beurteilung des Menschseins im Rahmen des Schwangerschaftsabbruchs
+deutlich, dass das Menschsein mehr eine ethisch-normative als eine
+medizinisch-naturwissenschaftlich zu beurteilende Frage ist. Es lässt
+sich also nicht primär anhand medizinischer Erkenntnisse das Menschsein
+bejahen, sondern man muss sich fragen, ob bestimmte
+medizinisch-naturwissenschaftlich festgestellte Tatsachen so zu werten
+sind, dass ein menschliches Leben vorliegt.
+
+> **Beispiel:** Erkennt man den Embryo als Menschen an, verbietet es
+> sich etwa, embryonale Stammzellen zu therapeutischen Zwecken zu
+> verwenden. Täte man dies, wäre der Embryo nämlich zu einer Art
+> lebendem Ersatzteillager degradiert, würde mithin lediglich als Mittel
+> zum Zweck der Heilung eines anderen Menschen genutzt.
+
+**Weiterführendes Wissen**
+
+An dieser Stelle gehen die Beurteilungen auch aufgrund unterschiedlicher
+geistesgeschichtlicher Begründungsansätze der Menschenwürde auseinander.
+Sieht man etwa die Menschenwürde vor dem Hintergrund der im
+Nationalsozialismus betriebenen Eugenik, also der Tötung von Menschen
+mit Erbkrankheiten, mutet es durchaus fragwürdig an, Embryonen, die auch
+zur späteren Geburt vorgesehen sind, auf ebensolche Krankheiten zu
+untersuchen. Dies ist allerdings eine hochethische Frage, für die in
+Prüfungsarbeiten eine Argumentation in beide Richtungen möglich ist.
+
+### II. Postmortaler Würdeschutz
+
+Die Menschenwürde erlischt nicht mit dem Tod. Aus dem absoluten
+Menschenwürdeschutz ergibt sich, dass auch eine **postmortale**
+Herabwürdigung die Garantie aus Art. 1 I GG verletzen kann. Insofern
+besteht für den Staat auch eine Schutzpflicht für die Personenwürde und
+-ehre nach dem Tod. Abgrenzungsschwierigkeiten zum [[allgemeinen
+Persönlichkeitsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG)
+ergeben sich dafür nach dem Tod nicht mehr. Dieses schützt nämlich die
+freie Entfaltung der Persönlichkeit, die nach dem Tod nicht mehr möglich
+ist. Das Grundrecht aus Art. 2 I GG setzt nämlich eine wenigstens
+potenziell zukünftig handlungsfähige Person voraus.[^45] Insofern ist
+der postmortale Persönlichkeitsschutz wenigstens auf
+verfassungsrechtlicher Ebene ausschließlich und unmittelbar über die
+Menschenwürde abgesichert.
+
+## C. Verletzung der Menschenwürde durch Eingriff
+
+Abweichend von der gängigen Grundrechtsdogmatik in Bezug auf
+Freiheitsrechte ist eine Rechtfertigung von Eingriffen in den
+Schutzbereich der Menschenwürde nicht möglich. Aus dem Wortlaut von Art.
+1 I GG („Die Würde des Menschen ist *unantastbar.*") ergibt sich ein
+absolutes Verbot, den Schutzbereich zu beeinträchtigen. Somit folgt aus
+diesem Wortlaut ein **Abwägungsverbot**, das zu einem Überwiegen der
+Würde unabhängig von der Gewichtung des widerstreitenden Rechtsguts
+führt.
+
+### I. Menschenwürdeverletzung als Kernbereichseingriff
+
+Um eine allzu ausufernde Beschränkung hoheitlichen Handelns zu
+verhindern, ist ein Eingriff in die Menschenwürde deswegen nur dann
+gegeben, wenn der bereits angesprochene Kernbereich selbstbestimmten
+Verhaltens beeinträchtigt wird. Nicht bereits jede staatliche Maßnahme,
+die die selbstbestimmte Persönlichkeitsentfaltung berührt, führt zu
+einer Menschenwürdeverletzung. Erst wenn elementare Aspekte der
+Persönlichkeitsentwicklung beeinträchtigt werden, kann von einer solchen
+gesprochen werden. Dieser Kernbereich ist aber nicht mit dem
+Wesensgehalt eines Grundrechts, den die **Wesensgehaltsgarantie** aus
+Art. 19 II GG schützt, gleichzusetzen.[^46] So ist es denkbar, dass der
+Wesensgehalt eines Grundrechts berührt wird, ohne gleichzeitig den
+Achtungsanspruch des Individuums zu negieren und ihm selbstbestimmtes
+Verhalten zu verwehren.
+
+### II. Eingriff durch Abwägung
+
+Neben der Verkürzung des angesprochenen Kernbereichs verletzt es
+ebenfalls die Menschenwürde, wenn sie einem Abwägungsprozess zugeführt
+wird. Sie gilt absolut und kann nicht unterschiedlich gewichtet werden,
+sodass sie in einer Abwägung stets überwiegen müsste.[^47] Eine
+Gewichtung findet im Menschenwürdekontext dennoch statt, nämlich
+abstrakt auf der Ebene der Schutzbereichsbestimmung.[^48] Im Kontext des
+allgemeinen Persönlichkeitsrechts findet die Zuordnung zu der
+Intimsphäre aufgrund von Wertungsgesichtspunkten statt, sodass der auch
+menschenwürderelevante Schutzbereich hier mittels eines
+Abwägungsprozesses bestimmt wird.[^49]
+
+**Klausurtaktik**
+
+Spricht man also von einer Unantastbarkeit im Sinne eines
+Abwägungsverbots, so meint dies in der Rechtspraxis lediglich, dass
+abweichend vom grundsätzlich bekannten Prüfungsschema eines
+Freiheitsgrundrechts die Stufe der Rechtfertigung einschließlich der
+Verhältnismäßigkeitsprüfung entfällt.
+
+## D. Europäische und internationale Bezüge
+
+Auch im europäischen Recht hat die Menschenwürde normativ Beachtung
+gefunden. Ebenso prominent wie in der grundgesetzlichen Ordnung findet
+sich in Art. 1 GRCh der Schutz der Menschenwürde verbürgt. Bezugnehmend
+auf die Präambel der Allgemeinen Erklärung der Menschenrechte[^50] wird
+sie als oberster Wert der unionalen Rechtsordnung gesehen.[^51] Die
+Menschenwürde der EU ergibt sich im Wesentlichen auch aus der
+Verfassungsüberlieferung der Mitgliedstaaten, sodass sie im Einklang mit
+den mitgliedstaatlichen Überlieferungen auszulegen ist.[^52] Die EMRK
+sieht den Schutz der Menschenwürde zwar nicht explizit vor, untersagt
+aber eine Vielzahl an Verhaltensweisen, die als
+Menschenwürdeverletzungen zu werten sind.[^53]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Noch immer ist die durch *Günter Dürig* geprägte Objektformel für die
+  fallbezogene Anwendung der Menschenwürde maßgebend. Danach liegt eine
+  Würdeverletzung vor, wenn das Individuum staatlichem Handeln ohne
+  Einflussmöglichkeiten ausgesetzt ist und zum bloßen Objekt desselben
+  wird.
+
+- Aufgrund der fehlenden Rechtfertigungsmöglichkeit erfolgt die
+  wesentliche Prüfung der Menschenwürde auf der Schutzbereichsebene.
+
+- Eine Verletzung der Menschenwürde liegt insbesondere bei einer
+  Beeinträchtigung des Kerns selbstbestimmten Handelns vor. Die
+  Menschenwürde ist nicht abwägungsfähig.
+
+## Weiterführende Studienliteratur
+
+- Tobias Linke, Die Menschenwürde im Überblick: Konstitutionsprinzip,
+  Grundrecht, Schutzpflicht, JuS 2016, S. 888--893
+
+- Friedhelm Hufen, Die Menschenwürde, Art. 1 I GG, JuS 2010, S. 1--10
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+[https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+[^1]: Linke, JuS 2016, 888 (888).
+
+[^2]: Hufen, JuS 2010, 1 (2); Dreier in: ders. (Hrsg.), GG, 3. Aufl.
+    2013, Art. 1 Abs. 1, Rn. 44.
+
+[^3]: Enders in: Masing/Wieland (Hrsg.), Menschenwürde -- Demokratie --
+    Christliche Gerechtigkeit, 2011, 9 (15).
+
+[^4]: Zur Ideengeschichte etwa Schaede in: Bahr/Heinig (Hrsg.),
+    Menschenwürde in der säkularen Verfassungsordnung, 2006, 7 ff.; von
+    der Pfordten, Menschenwürde, 2016, 11 ff.
+
+[^5]: Hufen, JuS 2010, 1 (2).
+
+[^6]: So etwa Epping, Grundrechte, 8. Aufl. 2019 Rn. 594; ausführlich
+    zur Einordnung der Menschenwürde in die Grundrechtsdogmatik Enders,
+    Die Menschenwürde in der Verfassungsordnung, 1997, S. 101 ff.
+
+[^7]: Dafür auch Herdegen in: Maunz/Dürig (Hrsg.), GG, Stand: 92. EL
+    August 2020, Art. 1 Abs. 1, Rn. 29.
+
+[^8]: Dürig, AöR 81 (1956), 117 (127).
+
+[^9]: [BVerfG, Beschl. v. 8.1.1959 -- 1 BvR 396/55 openJur 2011, 118080
+    Rn. 27](https://openjur.de/u/179956.html#rdnr27) = BVerfGE 9, 89
+    (95); [BVerfG, Beschl. v. 20.10.1992 -- 1 BvR 698/89 openJur 2011,
+    118427 Rn. 125](https://openjur.de/u/188418.html#rdnr125)= BVerfGE
+    87, 209 (228); [BVerfG, Urt. v. 15.2.2006 -- 1 BvR 357/05 openJur
+    2010, 3172 Rn. 122](https://openjur.de/u/59257.html#rdnr122) =
+    BVerfGE 115, 118 (153), in der aber wohlgemerkt die freie und
+    selbstbestimmte Entfaltung der Menschen als positives
+    Charakteristikum der Menschenwürde Erwähnung findet.
+
+[^10]: Nachgebildet [[BVerfG, Urt. v. 15.2.2006 -- 1 BvR 357/05 openJur
+    2010, 3172]{.underline}](https://openjur.de/u/59257.html) = BVerfGE
+    115, 118.
+
+[^11]: Dreier, in: ders. (Hrsg.), GG, 3. Aufl. 2013, Art. 1 Abs. 1, Rn.
+    55.
+
+[^12]: Zur Fortentwicklung der religiös bedingten Auffassungen von der
+    Menschenwürde durch Kant siehe von der Pfordten, Menschenwürde,
+    2016, 34 ff.
+
+[^13]: Überblicksartig Dreier, DÖV 1995, 1036 (1038 f.).
+
+[^14]: Hufen, JuS 2010, 1 (2); [[BVerfG, Beschl. v. 20.10.1992 -- 1 BvR
+    698/89 openJur 2011, 118427 Rn.
+    125](https://openjur.de/u/188418.html#rdnr125) =]{.underline}
+    BVerfGE 87, 209 (228).
+
+[^15]: Sacksofsky, in: Masing/Wieland (Hrsg.), Menschenwürde --
+    Demokratie -- Christliche Gerechtigkeit, 2011, 23 (25 f.)
+
+[^16]: Einen Überblick über die Fallgruppen findet sich etwa bei Epping,
+    Grundrechte, 8. Aufl. 2019, Rn. 606 ff.; Hufen, JuS 2010, 1 (2 ff.).
+
+[^17]: [[BVerfG, Beschl. v. 14.12.2004 -- 2 BvR 1249/04, Rn.
+    11.]{.underline}](https://openjur.de/u/304245.html#rdnr11)
+
+[^18]: Heun in: Bahr/Heinig (Hrsg.), Menschenwürde in der säkularen
+    Verfassungsordnung, 2006, S. 197 (199).
+
+[^19]: [[BVerfG, Urt. v. 26.2.2020 -- 2 BvR 2347/15 = BVerfGE 153,
+    182.]{.underline}](http://www.bverfg.de/e/rs20200226_2bvr234715.html)
+
+[^20]: [[BVerfG, Urt. v. 26.2.2020 -- 2 BvR 2347/15, Rn.
+    213]{.underline}](http://www.bverfg.de/e/rs20200226_2bvr234715.html#abs213)
+    = BVerfGE 153, 182 (264 f.).
+
+[^21]: Hartmann, JZ 2020, 642 (644).
+
+[^22]: [[BVerwG, Urt. v. 2.3.2017 -- 3 C 19.15 Rn. 22
+    ff.]{.underline}](https://www.bverwg.de/de/020317U3C19.15.0#rn22)
+
+[^23]: Dorneck et al., Sterbehilfegesetz, 2021.
+
+[^24]: Vgl. dazu [[BVerfG, Urt. v. 3.3.2004 -- 1 BvR 2378/98 Rn. 119
+    f]{.underline}](http://www.bverfg.de/e/rs20040303_1bvr237898.html#abs119)
+    = BVerfGE 109, 279 (313 f.) -- Großer Lauschangriff.
+
+[^25]: Nach BVerfGE 49, 286.
+
+[^26]: Aus BVerwG NVwZ-RR 1992, 33.
+
+[^27]: Dazu [[BVerfG, Urt. v. 9.2.2010 -- 1 BvL 1/09, openJur 2011,
+    119162]{.underline}](https://openjur.de/u/174738.html) = BVerfGE
+    125, 175.
+
+[^28]: [[BVerfG, Urt. v. 9.2.2010 -- BvL 1/09, openJur 2011, 119162 Rn.
+    218](https://openjur.de/u/174738.html#rdnr218)]{.underline} =
+    BVerfGE 125, 175 (222 f.).
+
+[^29]: [[BVerfG, Urt. v. 9.2.2010 -- 1 BvL 1/09, openJur 2011,119162 Rn.
+    219](https://openjur.de/u/174738.html#rdnr219)]{.underline} =
+    BVerfGE 125, 175 (223); [[BVerfG, Urt. v. 5.11.2019 -- 1 BvL 7/16,
+    Rn.
+    119]{.underline}](http://www.bverfg.de/e/ls20191105_1bvl000716.html#abs119).
+
+[^30]: Seiler, JZ 2010, 500 (505).
+
+[^31]: [[BVerfG, Urt. v. 5.11.2019 -- 1 BvL 7/16 Rn.
+    130.]{.underline}](http://www.bverfg.de/e/ls20191105_1bvl000716.html#abs130)
+
+[^32]: [[BVerfG, Urt. v. 5.11.2019 -- 1 BvL 7/16, Rn.
+    131.]{.underline}](http://www.bverfg.de/e/ls20191105_1bvl000716.html#abs131)
+
+[^33]: Schmidt, GRZ 2020, 107 (114).
+
+[^34]: Dies sieht gerade das BVerfG vor, vgl. [[BVerfG, Urt. v.
+    5.11.2019 -- 1 BvL 7/16 Rn.
+    133]{.underline}](https://www.bundesverfassungsgericht.de/e/ls20191105_1bvl000716.html#abs133).
+
+[^35]: Hofmann, AöR 118 (1993), 353 (363); Epping, Grundrechte, 8. Aufl.
+    2019, Rn. 612.
+
+[^36]: So etwa auch [[BVerfG, Urt. v. 17.1.2017 -- 2 BvB 1/13 Rn.
+    541](http://www.bverfg.de/e/bs20170117_2bvb000113.html#abs541)]{.underline}
+    = BVerfGE 144, 20 (207 f.).
+
+[^37]: BVerfGE 39, 1 (37); BVerfGE 88, 203 (251 f.).
+
+[^38]: BVerfGE 88, 203 (251 f.).
+
+[^39]: BVerfGE 88, 203 (254 ff.).
+
+[^40]: Im Folgenden wird der Begriff der schwangeren Person statt der
+    Mutter verwendet. Dies hat den Hintergrund, dass der Begriff
+    „Mutter" mitunter zu einer Emotionalisierung der Debatte um die
+    Zulässigkeit von Schwangerschaftsabbrüchen herangezogen wird.
+    Weiterführend dazu vgl. bereits Hauck, § 2 C [[Fn.
+    9](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:AnkerPränataler)
+    in diesem Lehrbuch.]{.underline}
+
+[^41]: Andere Ansicht zur Grundrechtsträgerschaft ungeborenen Lebens
+    [Hauck, § 2 C in diesem
+    Lehrbuch](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#C._Pränataler_und_postmortaler_Grundrechtsschutz).
+
+[^42]: Vgl. dazu BVerfGE 39, 1; 88, 203.
+
+[^43]: Umfassend zur Debatte um die PID Lungstras, NJ 2010, 485, zur
+    Technik der PID insbesondere S. 486 f.
+
+[^44]: Wohl aber in diese Richtung tendierend BVerfGE 88, 203 (251).
+
+[^45]: [[BVerfG, Beschl. v. 24.2.1971 -- 1 BvR 435/68, openjur 2009,
+    1164, Rn. 71](https://openjur.de/u/31670.html#rdnr71)]{.underline} =
+    BVerfGE 30,173 (194) -- Mephisto.
+
+[^46]: Ausführlich dazu Huber in: Mangoldt/Klein/Starck (Hrsg.),
+    Grundgesetz, Bd. 1, 7. Aufl. 2018, Art. 19 Rn. 121 ff.
+
+[^47]: Etwa BVerfGE 93, 266 (293); [[BVerfG, Beschl. v. 11.3.2003 -- 1
+    BvR 426/02, Rn.
+    26](http://www.bverfg.de/e/rs20030311_1bvr042602.html#abs26)]{.underline}
+    = BVerfGE 107, 275 (284).
+
+[^48]: Teifke, Das Prinzip der Menschenwürde, 2011, 154 f.; kritisch
+    hierzu Schmidt, GRZ 2020, 107 (113 f.).
+
+[^49]: Teifke, Das Prinzip der Menschenwürde, 2011, 16 ff.
+
+[^50]: Vgl. Erläuterungen zur Charta der Grundrechte, [[ABl. 2007 C
+    303/17]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:32007X1214(01)).
+
+[^51]: Jarass, Charta der Grundrechte der EU, 4. Aufl. 2021, Art. 1, Rn.
+    2.
+
+[^52]: Borowsky in: Meyer/Hölscheidt (Hrsg.), Charta der Grundrechte der
+    Europäischen Union, 5. Aufl., 2019, Art. 1 Rn. 27.
+
+[^53]: Man denke etwa an das Verbot der Folter (Art. 3), Zwangsarbeit
+    (Art. 4) oder das Verbot der Todesstrafe (13. Zusatzprotokoll zur
+    EMRK, Art. 1).

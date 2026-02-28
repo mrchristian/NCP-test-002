@@ -1,0 +1,617 @@
+# Abschnitt 6
+
+# § 17 Allgemeine Handlungsfreiheit -- Art. 2 I GG
+
+**Autor:** Felix Würkert
+
+> **Notwendiges Vorwissen:**
+> [[Verfassungsbeschwerde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde)[^1]
+> und [[Prüfung eines
+> Freiheitsgrundrechts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)[^2]
+>
+> **Lernziel:** Umfang von Schutzbereich, Eingriffsrechtfertigung und
+> die spezifische Funktion von Art. 2 I GG verstehen
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Die allgemeine Handlungsfreiheit stellt eine konzeptionelle Abkehr von
+der vor der Verfassung geltenden und weit verbreiteten Idee des
+Verhältnisses von Mensch und Staat dar. Der Mensch war zuvor vor allem
+im Rahmen des Staates und um seinetwillen gedacht worden: als Untertan,
+als pflichtige Staatsbürger:in und zuletzt als Teil einer
+„Volksgemeinschaft". Art. 2 I GG änderte dieses Verhältnis und erklärte
+die Freiheit des Menschen -- auch die Freiheit vom Staat -- zum
+Ausgangspunkt der grundrechtlichen Gewährleistungen. Der Staat dient
+damit der Verwirklichung der Freiheit der zu einer Bevölkerung
+zusammengefassten Individuen, statt dass die Individuen und ihre
+Freiheit dem Staat dienen.[^3] Die Frage, wie weitreichend dieser Wandel
+sein und in welche Worte er dementsprechend gekleidet werden sollte, war
+Gegenstand einer intensiven Auseinandersetzung im Rahmen des
+Verfassungsgebungsprozesses. In den unterschiedlichen Textfassungen des
+Grundrechts lässt sich manches von dem, wie die allgemeine
+Handlungsfreiheit heute verstanden und angewendet wird, deutlicher
+erkennen, als in der schlussendlich in Kraft getretenen Fassung des Art.
+2 I GG.[^4]
+
+## A. Schutzbereich
+
+Der erste Halbsatz des Art. 2 I GG „Jeder hat das Recht auf die freie
+Entfaltung seiner Persönlichkeit", der den Schutzbereich beschreibt,
+ließe eine Vielzahl an Interpretationen zu. „Entfaltung der
+Persönlichkeit" scheint im ersten Zugriff nur Dinge zu erfassen, die für
+die Entwicklung und Auslegung der Persönlichkeit relevant sind. Demnach
+wären nur Aspekte geschützt, die tatsächlich die Persönlichkeit -- also
+den Charakter oder das Wesen einer Person -- auszudrücken vermögen oder
+für die persönliche Entwicklung relevant sind.[^5]
+
+Historisch gesehen ist dieser **Wortlaut** ein Zugeständnis an den
+festlichen Charakter, den das Grundgesetz in seiner Sprache
+widerspiegeln sollte. Frühe Fassungen -- von denen allein sprachlich,
+nicht aber inhaltlich abgewichen werden sollte -- lauteten: „Der Mensch
+ist frei."; „Alle Menschen sind frei." und „Jeder ist frei zu tun und zu
+lassen, was die Rechte anderer nicht verletzt und nicht gegen die
+verfassungsmäßige Ordnung oder das Sittengesetz verstößt."[^6] Vor
+diesem historischen Hintergrund ist vor allem das Wort „frei", welches
+die „Entfaltung der Persönlichkeit" charakterisiert, das wichtige Wort.
+Damit einher geht ein Verständnis für den Schutzbereich, in dem nicht
+nur charakter- oder persönlichkeitsrelevante Dinge umfasst sind, sondern
+die gesamte Freiheitsbetätigung der Person.[^7]
+
+Gestützt wird diese **historische Auslegung** durch das **Telos** der
+allgemeinen Handlungsfreiheit. Eine weite Auslegung des Schutzbereichs
+führt auch zu einem weiten grundrechtlichen Schutz. Nur, wenn jedwede
+staatliche Freiheitsverkürzung gegenüber dem Individuum einen Eingriff
+darstellt, weil Freiheit in diesem Zusammenhang tatsächlich allumfassend
+gemeint ist, existiert im System des Grundgesetzes auch eine
+verfassungsrechtlich justiziable Rechtfertigungspflicht des Staates
+gegenüber dem Individuum.[^8] Ein allumfassender Begriff von Freiheit
+führt zudem dazu, dass sich der Staat nicht nur gegenüber dem Individuum
+für jedwede Freiheitsverkürzung rechtfertigen muss, sondern diese auch
+gerichtlich durch das BVerfG überprüfbar sind. Somit entspricht eine
+weite Auslegung dem Sinn und Zweck eines umfangreichen
+Grundrechtsschutzes und einer weiten Zuständigkeit des BVerfG.
+
+Die allgemeine Handlungsfreiheit schützt, anders als andere Grundrechte,
+nicht bestimmte Bereiche menschlicher Existenz. Sie statuiert vielmehr
+die grundsätzliche Freiheit des Menschen. Der Schutzbereich umfasst
+somit jedes menschliche Tun oder Unterlassen. Dabei ist es nicht
+relevant, welcher Rolle diesem Tun oder Unterlassen für die Entfaltung
+der Persönlichkeit zukommt.[^9]
+
+> **Beispiel:** Erhalten eines Reisepasses,[^10] Abwerfen von
+> Flugblättern von einem fahrenden Laster,[^11] Taubenfüttern im
+> Park,[^12] Reiten im Wald,[^13] Konsum von Cannabis[^14]
+
+**Weiterführendes Wissen**
+
+Die Frage, ob jedes menschliche Tun oder Unterlassen in den Rang einer
+grundrechtlich geschützten Tätigkeit erhoben werden soll, war von Anfang
+an umstritten. So kommentierte etwa der Allgemeine Redaktionsausschuss
+im Rahmen der zweiten Lesung des Grundgesetzes: „Die freie Entfaltung
+der Persönlichkeit ist ein Vorgang, der sich im wesentlichen außerhalb
+der staatlichen Ordnung vollzieht."[^15] Grundrechte sollten demnach
+nichts Banales sein. Die allgemeine Handlungsfreiheit sollte folglich im
+Gewicht den übrigen Grundrechten in nichts nachstehen. Was diesen
+Anforderungen nicht genüge, sei demnach auch nicht vom Schutzbereich
+umfasst. Das BVerfG ist dieser Auffassung seit seinem Elfes-Urteil 1957,
+in welchem es die Möglichkeit einen Pass zu erhalten und damit ausreisen
+zu können unter Art. 2 I GG subsumiert hatte, nicht gefolgt.
+
+Prominent für eine andere Auslegung von Art. 2 I GG eingetreten ist der
+ehemalige Richter des BVerfG, Dieter Grimm, in seinem Sondervotum zur
+Entscheidung „Reiten im Walde". Dieses sah er schon nicht vom
+Schutzbereich erfasst.[^16] Er plädierte dafür, dass „diese vom
+Grundgesetz nicht vorgesehene Banalisierung der Grundrechte und die
+damit verbundene Ausuferung der Verfassungsbeschwerde rückgängig gemacht
+werden"[^17] sollte.
+
+### I. Privatautonomie
+
+Dem Grundgesetz ist ein eindeutiger Entwurf eines Wirtschaftssystems
+nicht unmittelbar zu entnehmen, auch wenn mit dem [[Schutz des Eigentums
+(Art. 14 GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#A._Einführung)[^18],
+der [[Berufsfreiheit
+(Art. 12 GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Berufsfreiheit_-_Art._12_GG)[^19]
+und der [[Koalitionsfreiheit
+(Art. 9 III GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Koalitionsfreiheit_-_Art._9_III_GG)[^20]
+gewisse Grundpfeiler gesetzt sind. Ein weiterer solcher Grundpfeiler
+wird in Art. 2 I GG verortet. Da die allgemeine Handlungsfreiheit die
+Freiheit der Grundrechtsträger:innen vollumfänglich schützt, umfasst
+dieser Schutz auch „die Freiheit im wirtschaftlichen Verkehr und die
+Vertragsfreiheit".[^21]
+
+Dabei steht die Begründung von Rechtsverhältnissen in einem doppelten
+Bezug zum Freiheitsbegriff des Grundgesetzes: Einerseits wird die
+**Möglichkeit** der autonomen Begründung von Rechtsverhältnissen als
+Ausdruck der Freiheit verstanden -- und zum Teil überhöht.[^22]
+Anderseits setzt die autonome Begründung von Rechtsverhältnissen die
+Freiheit der Grundrechtsträger:innen grundsätzlich voraus. So stellt
+etwa die abstrakte Möglichkeit, einen Vertrag schließen zu können,
+Freiheit dar, während etwa ein unter vorgehaltener Waffe
+unterschriebener Vertrag wenig bis nichts mit Freiheit zu tun hat. Diese
+miteinander verwobenen Aspekte der Privatautonomie können
+grundrechtsdogmatisch in drei unterschiedliche Komponenten aufgeteilt
+werden: ein grundrechtliches Abwehrrecht gegen den Staat; eine
+grundrechtliche Schutzpflicht des Staates gegenüber der
+Grundrechtsträger:in und eine Institutsgarantie.
+
+Zentrale Zielrichtung des **Abwehrrechts** ist die Abwehr staatlicher
+Zugriffe auf den Inhalt und die Form von Rechtsverhältnissen.
+
+Durch die **Schutzpflichtkomponente** der Privatautonomie aus
+Art. 2 I GG sollen Grundrechtsträger:innen durch den Staat davor
+geschützt werden, Rechtsverhältnisse trotz mangelnder Autonomie
+einzugehen, also übervorteilt zu werden („\...darf nicht nur das Recht
+des Stärkeren gelten").[^23]
+
+**Examenswissen**
+
+Diese Grenze sah das BVerfG bei der Bürgschaftserklärung einer
+21-Jährigen ohne qualifizierte Berufsausbildung oder Vermögen für einen
+Kredit ihres Vaters in Höhe von 100.000 DM zu einem Zinssatz von 8,5
+Prozent als überschritten an.[^24]
+
+Verbunden werden die Abwehr- und die Schutzpflichtkomponente durch eine
+**Form der Institutsgarantie**, der zufolge der Gesetzgeber eine
+entsprechende Rechtsordnung bereitzuhalten hat. Zwar können wir uns --
+je nach rechtsphilosophischen Vorannahmen -- einen Vertragsschluss
+zwischen zwei Personen im rechtlichen Vakuum vorstellen, aber in der
+Realität, auf die sich das Grundgesetz bezieht, bedarf es für die
+Ausübung der Privatautonomie einer Rechtsordnung. Diese muss
+Durchsetzungsmechanismen enthalten, wie auch bestimmte vertypte
+Rechtsverhältnissen und Regeln, über deren Begründung, Ende und vieles
+mehr. Daher ist der Staat aus Art. 2 I GG verpflichtet, die Existenz
+einer solchen Rechtsordnung zu gewährleisten.[^25]
+
+**Weiterführendes Wissen**
+
+Welche **Form** die Ausgestaltung der Privatautonomie hat und wie dabei
+die Freiheitssphären der an einem Rechtsverhältnis Beteiligten
+zueinander ins Verhältnis gesetzt werden, ist eine Frage, die dem
+Gesetzgeber und damit der politischen Auseinandersetzung obliegt.
+Verfassungsdogmatisch gehört dieser Aspekt zur Schranke der
+„verfassungsmäßigen Ordnung", der weiter unten erörtert wird. Hier wird
+er erwähnt, um die Privatautonomie als Grundrechtskomponente en bloc
+darstellen und verstehen zu können. Die mögliche Spannbreite der
+Ausgestaltung reicht von einem konkurrenzbasierten, marktliberalen, rein
+formalen Freiheitsbegriff, der sich in der Einsichtsfähigkeit sowie der
+Freiheit von Irrtum und Zwang im Sinne der [[§§ 104 ff.
+BGB]{.underline}](https://www.gesetze-im-internet.de/bgb/BJNR001950896.html#BJNR001950896BJNG001102377)
+erschöpft, über reformistische Korrekturversuche der vorgefundenen und
+sich vertiefenden Ungleichgewichte durch Arbeitnehmer:innen-,
+Mieter:innen- oder Verbraucher:innenschutz[^26] bis hin zu den Entwürfen
+Wolfgang Abendroths, der Art. 2 I GG mit den Worten „Die
+Freiheitsgarantie des Art. 2 GG meint nicht den homo oeconomicus des
+wirtschaftsliberalen Denkens."[^27] charakterisierte und unter Verweis
+auf das Sozialstaatsprinzip aus Art. 20 I, Art. 28 I GG die
+„Gesellschaft- und Wirtschaftsordnung selbst \[der\] demokratische\[n\]
+Willensbildung des Volkes \[zur Disposition\]"[^28] stellte.
+
+### II. Auffanggrundrecht für sogenannte Deutschengrundrechte
+
+Soweit eine Person nicht Deutsch im Sinne von Art. 116 GG ist und daher
+nicht vom *personellen* Schutzbereich der [[sogenannten
+Deutschengrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#I._Katalog_der_Jedermannsgrundrechte_und_Deutschengrundrechte)[^29]
+erfasst ist, misst sich ihre Freiheitsbetätigung im Rahmen des
+*sachlichen* Schutzbereichs dieses Deutschengrundrechts an Art. 2 I GG.
+Dies wird bei der [[Versammlungsfreiheit (Art. 8 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Versammlungsfreiheit_-_Art._8_GG),
+[^30] der [[Vereinigungsfreiheit (Art. 9 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Vereinigungsfreiheit_-_Art._9_GG)
+[^31], dem Recht auf [[Freizügigkeit (Art. 11 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freizügigkeit_-_Art._11_GG)
+[^32] und der [[Berufsfreiheit (Art. 12
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Berufsfreiheit_-_Art._12_GG)
+[^33] relevant. Insoweit greift die ganz grundsätzliche Funktion von
+Art. 2 I GG als Auffanggrundrecht.
+
+### III. Schutz von [[EU-Bürger:innen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#III._Grundrechtsschutz_von_Ausländer:innen_über_Art._2_I_GG)
+
+Das Grundgesetz steht mit seiner Konzeption von Grundrechten, von denen
+manche nur für „Deutsche" im Sinne von Art. 116 GG gelten, im
+Widerspruch zu Art. 18 AEUV (siehe zu dieser Problematik das [[Kapitel
+zur
+Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#II._Deutschen-Grundrechte_und_EU-Ausländer:innen)).[^34]
+Dieser statuiert ein Verbot, Unionsbürger:innen aufgrund ihrer
+Staatsangehörigkeit zu diskriminieren. Dieses Problem kann auf zwei
+Weisen gelöst werden: Ein erster Weg ist eine europarechtskonforme
+Auslegung, die Unionsbürger:innen auch als „Deutsche" im Sinne der
+Grundrechte versteht. Manche sehen hier allerdings die Möglichkeiten
+einer europarechtskonformen Auslegung überschritten. Sie verweisen auf
+einen anderen Weg: Art. 2 I GG umfasse als Auffanggrundrecht auch den
+Schutzbereich der übrigen Grundrechte. So könne EU-Bürger:innen über
+Art. 2 I GG das gleiche Maß an Grundrechtsschutz gewährt werden. Dabei
+sollen die Spezifika dieser Grundrechte (Schutzbereich, Eingriff,
+Rechtfertigung) in Art. 2 I GG hineingelesen werden.[^35]
+
+**Klausurtaktik**
+
+Für EU-Bürger:innen im Falle von Deutschengrundrechten den Weg über Art.
+2 I GG zu gehen, ist nicht falsch, sondern völlig vertretbar. Im
+Ergebnis sind EU-Bürger:innen jedoch stets in gleichem Maß geschützt wie
+„Deutsche". Der Weg über Art. 2 I GG birgt dabei vor allem Fallstricke
+bei der Darstellung in der Klausur, etwa wie und warum der qualifizierte
+Gesetzesvorbehalt aus Art. 8 II  GG nun in Art. 2 I GG hineingelesen
+wird. Deshalb bietet sich aus pragmatischer Sicht die
+europarechtskonforme Auslegung an.
+
+## B. Eingriff
+
+Eingriffe sind im Sinne des modernen
+[[Eingriffsbegriffs]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#C._Grundrechtseingriff)[^36]
+alle staatlichen Verkürzungen des Schutzbereichs, also jede
+Freiheitsbeeinträchtigung. In der Rechtsprechung des BVerfG
+verdeutlichen dies bekannte Beispiele, wie die Nichtausstellung eines
+Reisepasses,[^37] das Verbot des Taubenfütterns im Park[^38] und des
+Reitens im Wald.[^39] Doch auch die Abberufung aus dem Personalrat[^40],
+der erzwungene Haarschnitt[^41], eine Verschlechterung im System der
+staatlichen Hinterbliebenenrente[^42] oder die Verringerung des Umfangs
+der durch die gesetzlichen Krankenkassen übernommenen
+Behandlungsmethoden[^43] stellen Eingriffe dar.
+
+**Weiterführendes Wissen**
+
+Immer wieder wird diskutiert, eine Einschränkung des Eingriffsbegriffs
+für Art. 2 I GG durchzuführen.[^44] Begründet wird dies mit der großen
+Belastung -- oder gar Überlastung -- des BVerfG. Eine Einschränkung des
+Eingriffsbegriffs würde indes die Auffangfunktion von Art. 2 I GG
+aushebeln und damit auch die bisherige verfassungsgerichtliche
+Rechtsprechung zu allen anderen Grundrechten untergraben, deren
+Schutzbereich unter der Annahme bestimmt wurden, dass Art. 2 I GG als
+eben solches Auffanggrundrecht fungiert. Die grundsätzliche
+Rechtfertigungsbedürftigkeit staatlicher Freiheitsverkürzung gegenüber
+dem betroffenen Individuum mag praktisch lästig erscheinen, aber sie ist
+schlussendlich ein prägendes Merkmal demokratischer Rechtsstaatlichkeit.
+Zwischen Eingriffen und „bloßen Belästigungen" oder „Bagatellen"
+differenzieren zu wollen,[^45] verkennt die Offenheit des
+grundrechtlichen Freiheitsbegriffs, der es gerade dem Individuum
+überlässt, den Inhalt seiner Freiheit selbst zu bestimmen.
+
+## C. Rechtfertigung 
+
+Die allgemeine Handlungsfreiheit ist ausweislich ihres Wortlauts durch
+die „Rechten anderer", die „verfassungsmäßigen Ordnung" und das
+„Sittengesetz" (sogenannte „**Schrankentrias"**) einschränkbar.
+
+###  I. Verfassungsmäßige Ordnung als einfacher Gesetzesvorbehalt
+
+Von der Schrankentrias des Art. 2 I GG findet tatsächlich jedoch allein
+die Schranke der **verfassungsmäßigen Ordnung** Anwendung. Denn dieser
+Begriff wird im Rahmen von Art. 2 I GG sehr weit ausgelegt. Dabei legt
+der Wortlaut zunächst nahe, dass mit der „verfassungsmäßigen Ordnung"
+die Verfassungsordnung gemeint sein soll und es sich somit lediglich um
+einen expliziten Hinweis auf verfassungsimmanente Schranken handelt.
+Demgegenüber legt das BVerfG den Begriff -- in Anlehnung an ein
+Wortspiel des OVG Münster --als die „der Verfassung gemäßen" Ordnung
+aus.[^46] Unter verfassungsmäßiger Ordnung ist im Rahmen von Art. 2 I GG
+folglich die gesamte Rechtsordnung zu verstehen, welche „die materiellen
+und formellen Normen der Verfassung zu beachten hat, also eine
+verfassungsmäßige Rechtsordnung sein muß".[^47] Mit umfasst sind daher
+auch die Rechte anderer und die Sittengesetze. Im Ergebnis steht die
+allgemeine Handlungsfreiheit unter einem **einfachen
+Gesetzesvorbehalt**: Um sie einzuschränken, genügt das Vorhandensein
+eines -- seinerseits verfassungskonformen -- Gesetzes.
+
+**Klausurtaktik**
+
+Für Art. 2 I GG gilt: verfassungsmäßige Ordnung = an die Verfassung
+gebundenen Ordnung = gesamte Rechtsordnung = einfacher
+Gesetzesvorbehalt.
+
+Diese weite Auslegung des Begriffs „verfassungsmäßige Ordnung" als
+einfacher Gesetzesvorbehalt in Art. 2 I GG unterscheidet sich deutlich
+von der Auslegung des Begriffs an anderen Stellen des Grundgesetzes,
+etwa in Art. 9 II, Art. 20 III und Art. 28 I 1 und 3 GG.
+
+**Weiterführendes Wissen**
+
+Dass der Begriff „verfassungsmäßige Ordnung" je nach Verfassungsnorm
+unterschiedlich ausgelegt wird, hängt mit seinen jeweils anderen
+Funktionen zusammen. In Art. 20 III GG („Die Gesetzgebung ist an die
+verfassungsmäßige Ordnung, \[...\] gebunden.") beschreibt der Begriff
+die Grenzen der Befugnisse der Gesetzgebung.; in [[Art. 9 II
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Vereinigungsfreiheit_-_Art._9_GG)
+(„Vereinigungen, \[...\] die sich gegen die verfassungsmäßige Ordnung
+\[...\] [richten]{.underline}, sind verboten.") nur „gewisse elementare
+Grundsätze der Verfassung"[^48], welche zum zu verteidigenden
+Kernbestand der wehrhaften Demokratie gehören.
+
+### II. Rechte anderer und Sittengesetz
+
+Den beiden anderen Elementen der Schrankentrias in Art. 2 I GG -- den
+„Rechten anderer" und dem „Sittengesetz" -- kommt daneben keine
+eigenständige Bedeutung zu. **Rechte anderer** meint die subjektiven
+Rechte Dritter, also sich -- aus der Rechtsordnung ergebende --
+Rechtspositionen und ist folglich bereits vom allgemeinen
+Gesetzesvorbehalt „verfassungsgemäßen Ordnung" erfasst.
+
+Das „**Sittengesetz**" stellt eine zutiefst problembehaftete -- und in
+der Gegenwart irrelevante -- Schranke dar. In der Rechtsprechung des
+BVerfG kommt diese Schranke bisher nur ein einziges Mal vor, 1957 in der
+sogenannten Homosexuellenentscheidung und zudem ohne eine klar
+subsumierbare Definition.[^49]
+
+**Weiterführendes Wissen**
+
+Die bisherige Einmaligkeit und die fehlende subsumierbare Definition mag
+auch darin begründet liegen, dass sich der Begriff nicht
+rechtsstaatskonform definieren lässt.[^50] Vielmehr konstatierte das
+BVerfG: „Gleichgeschlechtliche Betätigung verstößt eindeutig gegen das
+Sittengesetz."[^51] Dass dies „eindeutig" sein soll, verdeutlicht primär
+die Unsubsumierbarkeit des Begriffs der Sittengesetze, die letztlich
+Normen jenseits der gesetzlichen Ordnung darstellen und damit auch mit
+dem Vorbehalt des Gesetzes im Konflikt stehen.[^52] Die argumentative
+Leere, die sich hinter diesem „eindeutig" verbirgt, legt auch der
+Umstand nahe, dass es das BVerfG seinerzeit gleichwohl für nötig
+erachtete, über drei Seiten hinweg Ausführungen zum
+Sittlichkeitsempfinden der Mehrheitsgesellschaft vorzunehmen. Der
+Begriff des Sittengesetzes diente damit bisher lediglich als Einfallstor
+einer auch religiös motivierten und begründeten[^53] gruppenbezogenen
+Menschenfeindlichkeit, die durch den Untergang des Nationalsozialismus
+und das Inkrafttreten des Grundgesetzes keine Zäsur erfahren und der
+auch das BVerfG zunächst keinen Einhalt geboten hat.[^54] Mittlerweile
+hat auch das BVerfG durch eine Vielzahl von Entscheidungen dazu
+beigetragen, das ein Abbau der Diskriminierung homosexueller Menschen
+erkämpft werden konnte.[^55] 2017 hat der Bundestag durch das Gesetz zur
+strafrechtlichen Rehabilitierung der nach dem 8. Mai 1945 wegen
+einvernehmlicher homosexueller Handlungen verurteilter Personen[^56] die
+auf § 175 StGB beruhenden Urteile -- und damit auch die durch das BVerfG
+aufrechterhaltenen Urteile -- aufgehoben und einen
+Entschädigungsanspruch geschaffen.
+
+## D. Grundrechtskonkurrenzen/Auffanggrundrecht
+
+Die allgemeine Handlungsfreiheit erfasst aufgrund ihres weiten
+Zuschnitts auch die Schutzbereiche aller weiteren Grundrechte und
+grundrechtsgleichen Rechte. Sobald jedoch eines dieser Grundrechte
+einschlägig -- also der Schutzbereich eröffnet -- ist, tritt die
+allgemeine Handlungsfreiheit [[als subsidiäres Grundrecht
+zurück](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen)]{.underline}
+und ist nicht zu prüfen.[^57] Art. 2 I GG ist auch dann subsidiär, wenn
+zwar der Schutzbereich eines speziellen Grundrechts eröffnet ist, es
+aber an einem Eingriff fehlt. Auch dann ist Art. 2 I GG nicht zu prüfen.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Art. 2 I GG schützt jede Aktivität von Grundrechtsträger:innen.
+
+- Bei Art. 2 I GG ist die „verfassungsmäßige Ordnung" als einfacher
+  Gesetzesvorbehalt zu verstehen. Die anderen beiden Schranken kommen
+  nicht zur Anwendung.
+
+- Art. 2 I GG ist subsidiär zu allen anderen Grundrechten.
+
+## Weiterführende Studienliteratur
+
+- Gabriele Britz, Freie Entfaltung der Persönlichkeit (Art. 2 I GG) --
+  Verfassungsversprechen zwischen Naivität und Hybris?, NVwZ 2019, S.
+  672--677
+
+- Thomas Darnstädt, Verschlusssache Karlsruhe: Die internen Akten des
+  Bundesverfassungsgerichts, 2. Aufl. 2019, Kapitel 3 & 4
+
+- Wolfgang Kahl, Grundfälle zu Art. 2 I GG, JuS 2008, S. 595--600
+
+- [[LTO, LTO-Quiz zu Art. 2 Abs. 1 GG -- Die Freiheit des
+  Einzelnen]{.underline}](https://www.lto.de/recht/feuilleton/f/lto-quiz-art-2-gg-handlungsfreiheit/)
+
+- Jörg Menzel/ Ralf Müller-Terpitz (Hrsg.),
+  Verfassungsrechtsprechung, 2. Aufl. 2011 (darin Nr. 6, 9, 71, 73)
+
+[Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/]{.underline}
+
+[^1]: Siehe zur Verfassungsbeschwerde Linke, § 10, in diesem Lehrbuch.
+
+[^2]: Siehe zur Prüfung eines Freiheitsgrundrechts Milas/Ruschemeier,
+    Abschnitt 2, in diesem Lehrbuch.
+
+[^3]: Darnstädt, Verschlusssache Karlsruhe, 2. Aufl. 2019, 130 ff.
+
+[^4]: Hofmaier, Verfassung verstehen, 2013, 28 ff.
+
+[^5]: Vgl. BVerfG, Urt. v. 20.7.1954, Az.: 1 BvR 459, 484, 548, 555,
+    623, 651, 748, 783, 801/52, 5, 9/53, 96, 114/54, Rn. 27 f. =
+    [[BVerfGE 4, 7, (15) --
+    Investitionshilfe]{.underline}](https://www.servat.unibe.ch/dfr/bv004007.html#015).
+
+[^6]: Hofmaier, Verfassung verstehen, 2013, 28 ff.
+
+[^7]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 15 = BVerfGE
+    6, 32 (36 f.) --
+    Elfes.]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html)
+
+[^8]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 16 = BVerfGE
+    6, 32 (37) --
+    Elfes.]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html)
+
+[^9]: [[BVerfG, Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn.
+    78]{.underline}](https://openjur.de/u/174362.html) = BVerfGE 80, 137
+    (152 f.) -- Reiten im Walde.
+
+[^10]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/5, Rn.
+    12]{.underline}](https://www.bundesverfassungsgericht.de/e/rs19570116_1bvr025356.html)
+    = BVerfGE 6, 32 (36) -- Elfes.
+
+[^11]: [[BVerfG, Beschl. v. 3.1.1957, Az.: 1 BvR 194/52, Rn. 15,
+    24]{.underline}](https://www.servat.unibe.ch/dfr/bv007111.html) =
+    BVerfGE 7, 111 (115 f.) -- Bayerische Flugblätter.
+
+[^12]: [[BVerfG, Beschl. v, 23.5.1980, Az.: 2 BvR 854/79, Rn.
+    4]{.underline}](https://openjur.de/u/182896.html) = BVerfGE 54, 143
+    (146) -- Taubenfüttern im Park.
+
+[^13]: [[BVerfG, Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn.
+    78]{.underline}](https://openjur.de/u/174362.html) = BVerfGE 80, 137
+    (152 f.) -- Reiten im Walde.
+
+[^14]: [[BVerfG, Beschl. v. 9.3.1994, Az.: 2 BvL 43/92, Rn. 118
+    f.]{.underline}](http://www.bverfg.de/e/ls19940309_2bvl004392.html)
+    = BVerfGE 90, 145 (171 f.) -- Cannabis.
+
+[^15]: Hofmaier, Verfassung verstehen, 2013, 30.
+
+[^16]: [[BVerfG, Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn. 112 =
+    BVerfGE 80, 137 (170) -- Reiten im Walde-Sondervotum
+    Grimm.]{.underline}](https://www.servat.unibe.ch/dfr/bv080137.html)
+
+[^17]: [[BVerfG, Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn. 109 =
+    BVerfGE 80, 137 (168) -- Reiten im Walde-Sondervotum
+    Grimm.]{.underline}](https://www.servat.unibe.ch/dfr/bv080137.html)
+
+[^18]: Siehe zum Schutz des Eigentums Eisentraut, § 21.1, in diesem
+    Lehrbuch.
+
+[^19]: Siehe zur Berufsfreiheit Goldberg, § 21.2, in diesem Lehrbuch.
+
+[^20]: Siehe zur Koalitionsfreiheit Knuth, § 21.3, in diesem Lehrbuch.
+
+[^21]: [BVerfG, Beschl. v. 12.11.1958, Az.: 2 BvL 4, 26, 40/56, 1, 7/57,
+    Rn. 212 = BVerfGE 8, 274 (328) --
+    Preisgesetz](https://www.servat.unibe.ch/dfr/bv008274.html)[.]{.underline}
+
+[^22]: Vgl. dazu die kritischen, wenn auch zum Teil in nicht mehr
+    zeitgemäße Dogmatik eingekleideten Anmerkungen am Beispiel Flumes:
+    Mückenberger, KJ 1971, 248 (251 ff.).
+
+[^23]: [[BVerfG, Beschl. v. 19.10.1993, Az.: 1 BvR 567, 1044/89, Rn. 55
+    = BVerfGE 89, 214 (231 f.) --
+    Bürgschaftsverträge.]{.underline}](https://www.servat.unibe.ch/dfr/bv089214.html)
+
+[^24]: [[BVerfG, Beschl. v. 19.10.1993, Az.: 1 BvR 567, 1044/89, Rn. 10,
+    23, 60 ff. = BVerfGE 89, 214 (218 ff., 234 f.) --
+    Bürgschaftsverträge.]{.underline}](https://www.servat.unibe.ch/dfr/bv089214.html)
+
+[^25]: [[BVerfG, Beschl. v. 19.10.1993, Az.: 1 BvR 567, 1044/89, Rn. 54
+    = BVerfGE 89, 214 (231 f.) --
+    Bürgschaftsverträge.]{.underline}](https://www.servat.unibe.ch/dfr/bv089214.html)
+
+[^26]: Habermas, Faktizität und Geltung, 6. Aufl. 2017, 485 ff.
+
+[^27]: [[Abendroth, Zum Begriff des demokratischen und sozialen
+    Rechtsstaates im Grundgesetz der Bundesrepublik Deutschland, in:
+    Buckmiller/Perels/Schöler (Hrsg.), Wolfgang Abendroth -- Gesammelte
+    Schriften, Bd. 2, Hannover 2008,
+    343.]{.underline}](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/sonst_publikationen/Abendroth_Sozialer_Rechtsstaat.pdf)
+
+[^28]: [[Abendroth, Zum Begriff des demokratischen und sozialen
+    Rechtsstaates im Grundgesetz der Bundesrepublik Deutschland, in:
+    Buckmiller/Perels/Schöler (Hrsg.), Wolfgang Abendroth -- Gesammelte
+    Schriften, Bd. 2, Hannover 2008,
+    346.]{.underline}](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/sonst_publikationen/Abendroth_Sozialer_Rechtsstaat.pdf);
+    zur damit verbunden Forsthoff-Abendroth-Kontroverse siehe: Meinel,
+    Der Jurist in der industriellen Gesellschaft, 2011, 360 ff.
+
+[^29]: Siehe zu den Deutschengrundrechten González Hauck, § 2 A., in
+    diesem Lehrbuch.
+
+[^30]: Siehe zur Versammlungsfreiheit Goldberg/González Hauck, § 20.3,
+    in diesem Lehrbuch.
+
+[^31]: Siehe zur Vereinigungsfreiheit Knuth, § 20.4, in diesem Lehrbuch.
+
+[^32]: Siehe zur Freizügigkeit Jandl, § 25.2, in diesem Lehrbuch.
+
+[^33]: Siehe zur Berufsfreiheit Goldberg, § 21.2, in diesem Lehrbuch.
+
+[^34]: Siehe zu den Deutschengrundrechten und EU-Ausländer:innen,
+    González Hauck, § 2 A.II, in diesem Lehrbuch.
+
+[^35]: Bauer/Kahl, JZ 1995, 1077; Nettesheim, AöR 119 (1994), 261.
+
+[^36]: Siehe zu den Eingriffsbegriffen Ruschemeier, § 5 C., in diesem
+    Lehrbuch.
+
+[^37]: BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 16, 30 =
+    BVerfGE 6, 32 (37, 41) -- Elfes.
+
+[^38]: [[BVerfG, Beschl. v, 23.5.1980, Az.: 2 BvR 854/79, Rn.
+    4]{.underline}](https://openjur.de/u/182896.html) = BVerfGE 54, 143
+    (146) -- Taubenfüttern im Park.
+
+[^39]: [[BVerfG, Beschl. v. 6.6.1989, Az.: 1 BvR 921/85, Rn.
+    78]{.underline}](https://openjur.de/u/174362.html) = BVerfGE 80, 137
+    (152 f.) -- Reiten im Walde.
+
+[^40]: [[BVerfg, Beschl. v. 27.3.1979, Az.: 2 BvR 1011/78, Rn. 32 =
+    BVerfGE 51, 77 (89) --
+    Personalrat.]{.underline}](https://www.servat.unibe.ch/dfr/bv051077.html)
+
+[^41]: [[BVerfG, Beschl. v. 14.2.1978, Az.: 2 BvR 406/77, Rn. 42 =
+    BVerfGE 47, 239 (248) -- Zwangsweiser
+    Haarschnitt.]{.underline}](https://www.servat.unibe.ch/dfr/bv047239.html)
+
+[^42]: [BVerfG, Beschl. v. 18.02.1998, Az.: 1 BvR 1318, 1484/86, Rn. 60
+    = BVerfGE 97, 271 (286) -- Hinterbliebenenrente
+    II](https://www.servat.unibe.ch/dfr/bv097271.html)[.]{.underline}
+
+[^43]: [[BVerfG, Beschl. v. 6.12.2005, Az.: 1 BvR 347/98, Rn. 49 =
+    BVerfGE 115, 25 (42 f.) -- Gesetzliche
+    Krankenversicherung.]{.underline}](https://www.servat.unibe.ch/dfr/bv115025.html)
+
+[^44]: Kingreen/Poscher, Grundrechte, Staatsrecht II, 35. Aufl. 2019,
+    Rn. 454 ff.; Epping, Grundrechte, 8. Aufl. 2019, 291 Rn. 567 f.
+
+[^45]: Epping, Grundrechte, 35. Aufl. 2019, 291 Rn. 568.
+
+[^46]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 17 = BVerfGE
+    6, 32 (37 f.) --
+    Elfes]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html);
+    unter Verweis auf OVG Nordrhein-Westfalen, Urt. v. 18.12.1954, Az.:
+    VII A 38/54 = MDR 1955, 762.
+
+[^47]: [[BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 17 = BVerfGE
+    6, 32 (37 f.) --
+    Elfes.]{.underline}](http://www.bverfg.de/e/rs19570116_1bvr025356.html)
+
+[^48]: [BVerfG, Urt. v. 16.1.1957, Az.: 1 BvR 253/56, Rn. 18 = BVerfGE
+    6, 32 (38) --
+    Elfes.](http://www.bverfg.de/e/rs19570116_1bvr025356.html)
+
+[^49]: [[BVerfG, Urt. v. 10.5.1957, Az.: 1 BvR 550/52, Rn.
+    174]{.underline}](https://openjur.de/u/363843.html) = BVerfGE 6, 389
+    (434).
+
+[^50]: Epping, Grundrechte, 8. Aufl. 2019, 294, Rn. 575.
+
+[^51]: [[BVerfG, Urt. v. 10.5.1957, Az.: 1 BvR 550/52, Rn.
+    174]{.underline}](https://openjur.de/u/363843.html) = BVerfGE 6, 389
+    (434).
+
+[^52]: Epping, Grundrechte, 8. Aufl. 2019, 294, Rn. 575; andere Ansicht
+    Ipsen, Grundrechte, 23. Aufl. 2020, 244, Rn. 788, der unter Verweis
+    auf die Entscheidung des BVerfG von einer rechtlichen Schranke quasi
+    verfassungsrechtlicher Anerkennung beziehungsweise Transformation
+    spricht.
+
+[^53]: [[BVerfG, Urt. v. 10.5.1957, Az.: 1 BvR 550/52, Rn.
+    174]{.underline}](https://openjur.de/u/363843.html) = BVerfGE 6, 389
+    (434).
+
+[^54]: Zinn, „Gegen das Sittengesetz": Staatliche
+    Homosexuellenverfolgung in Deutschland 1933--1969, in: Zinn (Hrsg.),
+    Homosexuelle in Deutschland 1933--1969 -- Beiträge zu Alltag,
+    Stigmatisierung und Verfolgung, 2020, 15, 33--47.
+
+[^55]: Pschorr/Spanner, Verfassungswandel messbar machen -- eine
+    interdisziplinäre Betrachtung gesellschaftlicher und rechtlicher
+    Entwicklungen homosexueller Paarbeziehungen, in: Donath/Bretthauer
+    u.a. (Hrsg.), 59. ATÖR -- Verfassungen, 2019, 137, 148--155.
+
+[^56]: [[StRehaHomg v.
+    17.7.2017]{.underline}](https://www.gesetze-im-internet.de/strrehahomg/BJNR244310017.html),
+    BGBl. I, 2443.
+
+[^57]: Siehe zu den Grundrechtskonkurenzen Brade, § 12, in diesem
+    Lehrbuch.

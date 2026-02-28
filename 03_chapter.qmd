@@ -1,0 +1,2391 @@
+# Abschnitt 4 
+
+# § 10 Die Verfassungsbeschwerde
+
+**Autorin:** Louisa Linke
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung);
+> [[Grundrechtsberechtigung
+> Allgemein]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung);
+> [[Grundrechtsberechtigung Juristischer
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen);
+> [[Grundrechtsbindung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung);
+> [[Die Charta-Rechte in der Rechtsprechung des
+> BVerfG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht)
+>
+> **Lernziel:** Prüfungsvoraussetzungen einer Verfassungsbeschwerde
+> verstehen
+
+Die Verfassungsbeschwerde ist ein **außerordentlicher Rechtsbehelf**,
+mit dem sich die beschwerdeführende Person gegen eine Verletzung von
+Grundrechten oder grundrechtsgleichen Rechten wenden kann. Neben diesem
+Individualrechtsschutz kommt der Verfassungsbeschwerde auch die Funktion
+zu, das objektive Verfassungsrecht zu wahren sowie seiner Auslegung und
+Fortbildung zu dienen.[^1]
+
+**Weiterführendes Wissen**
+
+Von den beim BVerfG anhängigen Verfahren überwiegt die
+Verfassungsbeschwerde deutlich. Im Jahr 2019 sind beim BVerfG
+beispielsweise 5.158 Verfassungsbeschwerden von insgesamt
+5.446 Verfahren eingegangen.[^2] Um das BVerfG zu entlasten, wurde in
+der Vergangenheit ein Annahmeverfahren gemäß § 93a BVerfGG eingeführt.
+Eine Verfassungsbeschwerde ist gemäß § 93a II BVerfGG zur Entscheidung
+anzunehmen, soweit ihr grundsätzliche verfassungsrechtliche Bedeutung
+zukommt oder wenn es zur Durchsetzung der in § 90 I BVerfGG genannten
+Rechte angezeigt ist; dies kann auch der Fall sein, wenn der
+beschwerdeführenden Person durch die Versagung der Entscheidung zur
+Sache ein besonders schwerer Nachteil entsteht. Gemäß § 93b BVerfGG
+entscheiden die Kammern beziehungsweise der Senat (vergleiche
+§ 15a BVerfGG) über die Annahme der Verfassungsbeschwerde.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde der beschwerdeführenden Person hat Aussicht
+> auf Erfolg, wenn sie zulässig ist und soweit sie begründet ist."
+
+## A. Zulässigkeit
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde ist zulässig, wenn sie die Voraussetzungen
+> des Art. 93 I Nr. 4a GG und der §§ 90 ff. BVerfGG erfüllt."
+
+### I. Zuständigkeit des BVerfG
+
+Gemäß Art. 93 I Nr. 4a GG, §§ 13 Nr. 8a, 90 ff. BVerfGG entscheidet das
+BVerfG über Verfassungsbeschwerden, die von jedermann mit der Behauptung
+erhoben werden können, durch die öffentliche Gewalt in einem seiner
+Grundrechte oder in einem seiner in Art. 20 IV, 33, 38, 101, 103 und
+104 GG enthaltenen Rechte verletzt zu sein.
+
+**Klausurtaktik**
+
+Da dieser Punkt keinen Anlass zu weiteren Diskussionen geben wird, ist
+er entsprechend kurz zu fassen und vielmehr allein der Vollständigkeit
+halber anzusprechen.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Nach Art. 93 I Nr. 4a GG, §§ 13 Nr. 8a, 90 ff. BVerfGG ist das BVerfG
+> für die Entscheidung über Verfassungsbeschwerden zuständig." ODER „Das
+> BVerfG ist gemäß Art. 93 I Nr. 4a GG, §§ 13 Nr. 8a, 90 ff. BVerfGG für
+> die Entscheidung über Verfassungsbeschwerden zuständig."
+
+### II. Beschwerdefähigkeit
+
+**Klausurtaktik**
+
+Die Bezeichnung dieses Prüfungspunktes ist nicht einheitlich. Zum Teil
+wird er auch Beschwerde- beziehungsweise Beteiligtenfähigkeit, nur
+Beteiligtenfähigkeit, Antragsberechtigung oder Beschwerdeberechtigung
+genannt. Inhaltlich sind aber stets die gleiche Fragen Gegenstand der
+Prüfung. Andere sortieren die Beschwerdefähigkeit sowie mitunter die
+Prozessfähigkeit unter den Oberpunkt Beschwerdeführer:in. Für
+Erstsemester-Klausuren bietet es sich daher an, die in den
+Veranstaltungen verwendete Terminologie zu verwenden. In der
+Examensklausur, bei der die Korrigierenden unbekannt sind, obliegt es
+dem Studierenden sich auf eine Formulierung festzulegen. Ein Verweis auf
+die anderen Bezeichnungen unterbleibt dabei.
+
+Gemäß Art. 93 I Nr. 4a GG, § 90 I 1 BVerfGG ist „jedermann"
+beschwerdefähig, der behauptet, in einem seiner Grundrechte oder einem
+seiner grundrechtsgleichen Rechte verletzt zu sein. Bei diesem
+Prüfungspunkt ist allein entscheidend, ob die beschwerdeführende Person
+Trägerin von Grundrechten oder grundrechtsgleichen Rechten sein kann.
+
+**Klausurtaktik**
+
+Alternativ wird neben der Grundrechtsträgerschaft auch von einer
+[[Grundrechtsberechtigung oder einer
+Grundrechtsfähigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Grundrechtsfähigkeit)
+gesprochen.
+
+#### 1. Natürliche Person
+
+**Klausurtaktik**
+
+Ist die beschwerdeführende Person eine **natürliche Person**, bedarf es
+bei diesem Prüfungspunkt regelmäßig keiner vertieften Ausführungen, denn
+diese ist Trägerin von Grundrechten. In diesen Fällen kann auf die
+strikte Anwendung des Gutachtenstils verzichtet werden.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Gemäß Art. 93 I Nr. 4a GG, § 90 I BVerfGG ist „jedermann", also jede
+> Person, die Trägerin von Grundrechten oder grundrechtsgleichen Rechten
+> sein kann, beschwerdefähig. Indem XY als natürliche Person
+> Grundrechtsträger:in ist, ist er/sie „jedermann" und somit
+> beschwerdefähig." ODER „XY ist als natürliche Person
+> Grundrechtsträger:in und damit „jedermann" im Sinne des
+> Art. 93 I Nr. 4a GG, § 90 I BVerfGG, sodass er/sie beschwerdefähig
+> ist." ODER „Bei Problemen: XY müsste beschwerdefähig sein. Dies ist
+> gemäß Art 93 I Nr. 4a GG, § 90 I BVerfGG „jedermann", also jeder, der
+> Träger von Grundrechten oder grundrechtsgleichen Rechten sein kann."
+
+Wenn die natürliche Person im konkreten Fall (EU)-Ausländer:in ist (also
+nicht Deutsche:r im Sinne des Art. 116 I GG), wird die Problematik des
+Grundrechtsschutzes [[(Stichwort:
+Deutschengrundrechte)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:A._Jedermannsgrundrechte_und_Deutschengrundrechte)
+bereits an diesem Punkt angesprochen.[^3] Ob sich (EU)-Ausländer:innen
+aber tatsächlich auf das als verletzt vorgetragene Grundrecht berufen
+können, ist bei der Beschwerdebefugnis zu klären. Im Rahmen der
+Beschwerdefähigkeit steht die Frage im Vordergrund, ob die
+beschwerdeführende Person allgemein Trägerin von Grundrechten und
+grundrechtsgleichen Rechten sein kann (beziehungsweise grundrechtsfähig
+oder grundrechtberechtigt ist). Dies ist auch bei (EU)-Ausländer:innen
+der Fall.
+
+Vertiefende Ausführungen können notwendig werden, wenn die zeitliche
+Dimension der Grundrechtsfähigkeit im Sachverhalt thematisiert wird.
+Grundsätzlich ist eine natürliche Person von Geburt an bis zum Tod[^4]
+beschwerdefähig. Davon gibt es im Einzelfall Abweichungen: So kann etwa
+der **nasciturus** (das gezeugte, aber noch ungeborene Kind) einen
+grundrechtlichen Schutz über Art. 2 II 1 1. Alt. GG i.V.m.
+[[Art. 1 I GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG#Anker:Menschenwürde)
+erfahren.[^5] In der Literatur wird darüber hinaus ebenfalls vertreten,
+dass die Erbrechtsgarantie (Art. 14 I 1 GG)[^6] sowie der Schutz der
+(werdenden) Familie (Art. 6 I GG)[^7] anwendbar sind. Das BVerfG hat
+dabei offengelassen, ob der grundrechtliche Schutz bereits ab
+Verschmelzung von Ei und Samenzelle oder erst mit der Nidation (14. Tag
+nach Empfängnis) besteht.[^8]
+
+**Verstorbenen** wird jedenfalls ein [[postmortaler
+Persönlichkeitsschutz aus
+Art. 1 I GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG#Anker:Postmortaler_Würdeschutz)
+zugesprochen.[^9] Das BVerfG verneint hingegen einen weitergehenden
+Grundrechtsschutz aus Art. 2 I i.V.m. Art. 1 I GG, denn Träger:innen des
+allgemeinen Persönlichkeitsrechts sind allein die Lebenden.[^10]
+
+#### 2. Juristische Personen
+
+Neben natürlichen Personen können auch **juristische Personen**
+Gegenstand des Klausursachverhaltes sein. Anders als bei natürlichen
+Personen sind hier oftmals weitergehende Ausführungen notwendig. Gemäß
+Art. 19 III GG gelten die Grundrechte auch für inländische juristische
+Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die XY müsste beschwerdefähig sein. Gemäß Art. 93 I Nr. 4a GG,
+> § 90 I BVerfGG ist „jedermann", also jede Person, die Trägerin von
+> Grundrechten sein kann, beschwerdefähig. Dies sind zunächst alle
+> natürlichen Personen. Allerdings können sich nach Art. 19 III GG auch
+> inländische juristische Personen auf Grundrechte berufen, soweit die
+> Grundrechte ihrem Wesen nach auf sie anwendbar sind."
+
+**Klausurtaktik**
+
+Es wird uneinheitlich gehandhabt, ob bereits bei diesem Prüfungspunkt
+die wesensmäßige Anwendbarkeit der Grundrechte auf die juristischen
+Personen vollständig durchgeprüft[^11] wird oder diese Prüfung erst in
+der Beschwerdebefugnis[^12] erfolgt. Innerhalb der Beschwerdebefugnis
+wird gemäß Art. 93 I Nr. 4a GG, § 90 I BVerfGG relevant, ob die
+beschwerdeführende Person die Möglichkeit der Verletzung eines
+Grundrechts oder grundrechtsgleichen Rechtes behaupten kann. Da sich die
+Beurteilung der wesensmäßigen Anwendbarkeit der Grundrechte auf das
+konkret in Betracht kommende Grundrecht bezieht, erscheint es
+sinnvoller, diese Problematik erst im Rahmen der Beschwerdebefugnis zu
+thematisieren. Bei einer Erstsemester-Klausur sollten sich die
+Studierenden an dem in den Veranstaltungen kommunizierten Aufbau
+orientieren. In der Examensklausur, bei der die Korrigierenden unbekannt
+sind, obliegt es dem Studierenden, sich auf einen Aufbau festzulegen.
+Eine Begründung des Aufbaus erfolgt jedoch in keinem Fall.
+
+Auch juristische Personen aus dem **Nicht-EU-Ausland** können sich
+zumindest auf die grundrechtsgleichen Verfahrensrechte aus Art. 101 I 2
+und 103 I GG berufen.[^13]
+
+### III. Prozessfähigkeit
+
+**Klausurtaktik**
+
+Dieser Prüfungspunkt wird mitunter auch Verfahrensfähigkeit genannt.
+Oftmals wird die Prozessfähigkeit in den Lösungen gar nicht
+angesprochen. Studierende sollten sich in der Regel mit ein bis zwei
+Sätzen kurzfassen und auf diesen Prüfungspunkt nicht verzichten.
+
+Mit der Prozessfähigkeit ist gemeint, dass die beschwerdeführende Person
+fähig sein muss, Prozesshandlungen selbst vorzunehmen oder durch eine:n
+Bevollmächtigte:n vornehmen zu lassen. Sie ist innerhalb des BVerfGG
+nicht geregelt. Dennoch ist aufgrund der besonderen Eigenart der
+verfassungsrechtlichen Verfahren nicht kurzerhand auf die Regelungen der
+anderen Prozessordnungen zurückzugreifen, denn diese knüpfen an die
+Geschäftsfähigkeit an (vergleiche § 51 I ZPO).[^14] Prozessfähigkeit ist
+stattdessen vielmehr dann anzunehmen, wenn andernfalls ein effektiver
+Grundrechtsschutz nicht gewährleistet ist.[^15]
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die beschwerdeführende Person müsste auch prozessfähig sein, also die
+> Fähigkeit innehaben, Prozesshandlungen selbst oder durch eine:n selbst
+> bestellte:n Vertreter:in vornehmen zu können."
+
+In der Regel wird dieser Prüfungspunkt keine Schwierigkeiten bereiten.
+Darüber hinausgehende Ausführungen werden aber notwendig, wenn die
+beschwerdeführende Person noch minderjährig ist. **Minderjährige**
+können im eigenen Namen eine Verfassungsbeschwerde erheben, wenn sie als
+reif genug angesehen werden, innerhalb des vom Grundrecht geschützten
+Verantwortungsbereiches eigenverantwortlich zu agieren und sie die
+erforderliche Einsichtsfähigkeit aufweisen.[^16] Es kommt auf ihre
+**Grundrechtsmündigkeit** an, die in Bezug auf das einschlägige
+Grundrecht bestimmt wird. Dabei ist die Verfahrensfähigkeit insbesondere
+zu bejahen, wenn sich nur auf diesem Wege ein effektiver
+Grundrechtsschutz verwirklichen lässt.[^17]
+
+> **Beispiel:** Ein Klassiker bildet die Frage der
+> [[Religionsmündigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#Anker:1._Persönlicher_Schutzbereich).
+> Um die Einsichtsfähigkeit eines Kindes zu beurteilen, bieten
+> einfachgesetzliche Regelungen Anhaltspunkte. Für die Religionsfreiheit
+> kann § 5 des Gesetzes über die religiöse Kindererziehung einbezogen
+> werden[^18], wonach nach der Vollendung des vierzehnten Lebensjahrs
+> dem Kinde die Entscheidung darüber zusteht, zu welchem religiösen
+> Bekenntnis es sich halten will. Ist eine Grundrechtsmündigkeit zu
+> verneinen, dann können die gesetzlichen Vertreter:innen die
+> Prozesshandlungen vornehmen beziehungsweise eine bevollmächtigte
+> Person bestimmen. Die elterliche Sorge schließt auch die Vertretung
+> des Kindes ein (§ 1629 I 1 BGB). Dies umfasst das Recht der Eltern,
+> für ihre minderjährigen Kinder Verfassungsbeschwerde einzulegen und
+> sie im entsprechenden Verfahren zu vertreten.[^19]
+
+**Juristische Personen** müssen sich durch ihre:n Vertreter:in vertreten
+lassen (vergleiche § 35 I GmbHG oder § 78 I 1 AktG).
+
+### IV. Beschwerdegegenstand
+
+Beschwerdegegenstand ist gemäß Art. 93 I Nr. 4a GG, § 90 I BVerfGG ein
+„**Akt öffentlicher Gewalt"**. Dies kann ein **Handeln oder
+Unterlassen** sowohl der **Exekutive**, der **Judikative** als auch der
+**Legislative** sein. Dem Beschwerdegegenstand ist eine besondere
+Aufmerksamkeit zu widmen, denn dieser hat Einfluss auf die Prüfung im
+Rahmen der Begründetheit der Verfassungsbeschwerde. Der Aufbau der
+Prüfung unterscheidet danach üblicherweise zwischen einer
+[[Rechtssatz-]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:I._Verfassungsmäßigkeit_eines_Gesetzes/materielle_Grundrechtsprüfung)
+und einer
+[[Urteilsverfassungsbeschwerde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:II._Urteilsverfassungsbeschwerde).
+Insofern wird bei der Urteilsverfassungsbeschwerde zusätzlich auch noch
+die Verfassungsmäßigkeit der Gesetzesanwendung im Einzelfall geprüft.
+
+**Examenswissen**
+
+Ein **Unterlassen** der Rechtsprechung kommt etwa durch eine
+Nichtbeachtung einer Vorlagepflicht in Betracht (Art. 101 I 2 GG),
+wodurch der betroffenen Person der:die gesetzliche Richter:in entzogen
+wurde. Beschwerdegegenstand kann auch das Unterlassen des Gesetzgebers
+sein, wenn dieser aufgrund eines grundrechtlichen Schutzauftrages der
+Normerlasspflicht nicht nachkommt und dem Untermaßverbot nicht gerecht
+wird. Auch ein Unterlassen der Exekutive kann relevant werden, wenn etwa
+einer sich aus den Grundrechten ergebenden Handlungspflicht nicht
+nachgekommen wird.[^20] Zu differenzieren ist bei einem
+gesetzgeberischen Unterlassen zwischen einem **echten** und einem
+**unechten Unterlassen**. Ein echtes Unterlassen liegt vor, wenn der
+Gesetzgeber vollständig untätig geblieben ist, während ein unechtes
+Unterlassen anzunehmen ist, sobald der Gesetzgeber zwar tätig geworden
+ist, aber seinen Schutzauftrag nur unzureichend wahrnimmt oder er das
+Untermaßgebot nicht wahrt.[^21]
+
+**Klausurtaktik**
+
+[[Siehe hierzu den Fall 4 OpenRewi Grundrechte
+Fallbuch.]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_4_Lösung#Anker:Beschwerdegegenstand)
+
+Thematisiert der Sachverhalt **mehrere Akte** der öffentlichen Gewalt
+(zum Beispiel Verwaltungsakt -- Entscheidungen der Gerichte im
+Instanzenzug), ist zu prüfen, gegen welchen Akt sich die
+beschwerdeführende Person konkret wendet. Dies ist dem Antrag der
+beschwerdeführenden Person -- in der Klausur dem Klausursachverhalt
+-- zu entnehmen. Richtet sie sich sowohl gegen den Verwaltungsakt als
+auch gegen die Gerichtsentscheidungen, handelt es sich dabei immer nur
+um *eine* Verfassungsbeschwerde.[^22] Dabei sind aber mehrere
+Beschwerdegegenstände möglich. Ist die beschwerdeführende Person sowohl
+durch den Verwaltungsakt als auch durch die Gerichtsentscheidungen in
+einem ihrer Grundrechte verletzt und ist der Verfassungsbeschwerde
+(gegen den Verwaltungsakt sowie die Gerichtsentscheidungen) daher
+stattzugeben, so hebt das BVerfG die Entscheidungen (beginnend vom
+Verwaltungsakt bis zur letztinstanzlichen Entscheidung) gemäß
+§ 95 II BVerfGG auf.[^23] Bei der Frage des Beschwerdegegenstandes ist
+aber auch zu berücksichtigen, dass, sofern eine höhere Instanz über den
+Prozessgegenstand in vollem Umfang entschieden hat, das BVerfG von einer
+prozessualen Überholung der vorhergehenden Entscheidung ausgeht.[^24]
+Innerhalb der Klausur hat die Frage, ob sich die beschwerdeführende
+Person in zulässiger Weise gegen den Verwaltungsakt und die im
+Instanzenzug ergangenen Entscheidungen oder nur gegen die
+letztinstanzliche Entscheidung richtet, keinen Einfluss auf den weiteren
+Prüfungsaufbau. Im Rahmen der Begründetheit der Verfassungsbeschwerde
+wird regelmäßig nur zwischen einer
+[[Rechtssatz-]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:I._Verfassungsmäßigkeit_eines_Gesetzes/materielle_Grundrechtsprüfung)
+und einer
+[[Urteilsverfassungsbeschwerde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:II._Urteilsverfassungsbeschwerde)
+unterschieden.
+
+**Klausurtaktik**
+
+Siehe zum Beschwerdegegenstand auch die Lösungen zu den
+Fällen [[5]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_5_Lösung#Anker:III._Beschwerdegegenstand),
+[[9]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#Anker:III._Beschwerdegegenstand),
+[[10]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_10_Lösung#Anker:III._Beschwerdegegenstand)
+des [[OpenRewi Grundrechte
+Fallbuches]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch).
+
+> **Formulierungsbeispiel Obersatz**\
+> „Beschwerdegegenstand einer Verfassungsbeschwerde ist gemäß
+> Art. 93 I Nr. 4a GG, § 90 I BVerfGG jeder „Akt öffentlicher Gewalt".
+> Dies kann ein Handeln oder Unterlassen sowohl der Exekutive, der
+> Judikative als auch der Legislative sein."
+
+Beschwerdegegenstand einer Verfassungsbeschwerde können nur **Akte der
+deutschen öffentlichen Gewalt** sein.
+
+**Examenswissen**
+
+Das schließt folglich Maßnahmen von Organen, Einrichtungen und sonstigen
+Stellen der Europäischen Union als unmittelbaren Beschwerdegegenstand
+aus. Diese können lediglich als Vorfrage vom BVerfG im Rahmen der
+Verfassungsbeschwerde zu prüfen sein, sofern sie Grundrechtberechtigte
+in Deutschland in ihren Interessen berühren.[^25] Dafür müssen sie den
+Anlass des Handelns deutscher Staatsorgane bilden oder sich aus der
+Integrationsverantwortung ergebene Handlungs- und Unterlassungspflichten
+deutscher Verfassungsorgane verursachen.[^26]
+
+### V. Beschwerdebefugnis
+
+Die Verfassungsbeschwerde soll einen individuellen Rechtsschutz
+gewährleisten,[^27] deshalb muss die beschwerdeführende Person die
+Möglichkeit der Verletzung in eigenen Grundrechten oder
+grundrechtsgleichen Rechten plausibel behaupten. Die
+Verfassungsbeschwerde unterscheidet sich insofern von der Popularklage
+(vergleiche Art. 98 Satz 4 der Verfassung des Freistaates Bayern).[^28]
+Zugleich muss die beschwerdeführende Person durch den Akt der
+öffentlichen Gewalt in ihren Grundrechten oder grundrechtsgleichen
+Rechten selbst, unmittelbar und gegenwärtig betroffen sein.[^29] Zwar
+wurde dieses Prüfprogramm zunächst nur für
+[[Rechtssatzverfassungsbeschwerden]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:I._Verfassungsmäßigkeit_eines_Gesetzes/materielle_Grundrechtsprüfung)
+entwickelt, es wird aber inzwischen durchgehend geprüft, wenngleich die
+Ausführungen in den anderen Fallgestaltungen oftmals kürzer gehalten
+werden können.[^30]
+
+> **Formulierungsbeispiel Obersatz**\
+> „Gemäß Art. 93 I Nr. 4a GG, § 90 I BVerfGG ist die Behauptung einer
+> Grundrechtsverletzung erforderlich. Diesem Erfordernis wird genügt,
+> wenn die Möglichkeit einer Grundrechtsverletzung besteht und die
+> beschwerdeführende Person selbst, gegenwärtig und unmittelbar
+> betroffen ist."
+
+**Klausurtaktik**
+
+Die folgenden Ausführungen dienen dazu, auf mögliche Probleme innerhalb
+des Klausursachverhaltes hinzuweisen. Oftmals können die Prüfungspunkte
+„Möglichkeit der Rechtsverletzung" sowie „eigene, unmittelbare und
+gegenwärtige Betroffenheit" kurzgefasst werden.
+
+#### 1. Möglichkeit der Grundrechtsverletzung
+
+Der Vortrag der beschwerdeführenden Person muss die Möglichkeit einer
+Grundrechtsverletzung oder der Verletzung eines grundrechtsgleichen
+Rechtes ergeben.
+
+Den Prüfungsmaßstab des BVerfG bildet das Grundgesetz. Anders ist dies
+bei nationalen Umsetzungsakten des EU-Rechts, hierbei können das
+[[Grundgesetz als auch die GRCh den
+Prüfungsmaßstab]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:2._Kehrtwende_mit_)
+bilden.
+
+Die Möglichkeit einer Grundrechtsverletzung verlangt, dass eine solche
+nicht von vornherein ausgeschlossen ist.[^31] Insbesondere bei
+Gerichtsentscheidungen ist genau herauszuarbeiten, wogegen sich die
+beschwerdeführende Person wendet: gegen das Ergebnis oder gegen das
+Verfahren.
+
+**Klausurtaktik**
+
+Studierende sollten dabei der vertieften Prüfung der
+Grundrechtsverletzung im Rahmen der Begründetheit nicht vorgreifen. Die
+Möglichkeit einer Grundrechtsverletzung sollte nur verneint werden, wenn
+der Schutzbereich evident nicht eröffnet ist.
+
+> **Beispiel:** An der Möglichkeit einer Grundrechtsverletzung fehlte es
+> im folgenden Beispiel: Eine Schülerin richtet sich mit ihrer
+> Verfassungsbeschwerde gegen die Versagung der Befreiung vom
+> koedukativen Schwimmunterricht für Mädchen und Jungen. Hierbei macht
+> sie auch die Verletzung des elterlichen Erziehungsrechts geltend. Ein
+> solches Recht steht jedoch allein den Eltern zu, sie selbst ist daher
+> nicht Trägerin dieses Grundrechts.[^32]
+
+Näher zu problematisieren wäre es, wenn der Sachverhalt auf eine
+Konstellation der [[mittelbaren
+Drittwirkung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung)
+hindeutet. [[Die Zulässigkeit die mittelbare Drittwirkung und ihre
+dogmatische
+Herleitung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:I._Zulässigkeit)
+können bereits an dieser Stelle dargestellt werden. Alternativ bietet
+sich eine Vertiefung in der
+[[Begründetheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:II._Begründetheit:_Aufbaumöglichkeiten)
+an. Dann ist im Rahmen der Beschwerdebefugnis nur knapp zu erwähnen,
+dass Grundrechte auch im Rahmen eines Rechtsstreits zwischen zwei
+Privaten zu berücksichtigen sind.
+
+**Klausurtaktik**
+
+Siehe dazu auch die
+Fälle [[5]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_5_Lösung#Anker:1._Möglichkeit_der_Grundrechtsverletzung)
+und
+[[7]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_7_Lösung#Anker:1._Möglichkeit_der_Grundrechtsverletzung)
+des OpenRewi Grundrechte Fallbuches.
+
+##### a) EU-Ausländer:in
+
+Näherer Ausführungen bedarf es auch, wenn die beschwerdeführende Person
+ein:e
+[[EU-Ausländer:in]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:III._Grundrechtsschutz_von_Ausländer:innen_über_Art._2_I_GG)
+ist. Umstritten ist hierbei, ob sich diese auch auf Deutschengrundrechte
+berufen können oder Art. 2 I GG zu prüfen wäre (bei Übertragung der
+Schutzbereichs- und Schrankenregelungen des speziellen Grundrechts).
+
+##### b) Juristische Person
+
+Ausführlicher darzustellen ist ferner die Beschwerdebefugnis einer
+**juristischen Person**. Gemäß Art. 19 III GG gelten die Grundrechte
+auch für inländische juristische Personen, soweit sie ihrem Wesen nach
+auf diese anwendbar sind. Im Rahmen der Beschwerdebefugnis ist nunmehr
+konkret zu prüfen, ob das als verletzt behauptete Grundrecht
+[**[wesensmäßig]{.underline}** [auf juristische
+Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:3._Wesensgemäße_Anwendbarkeit)
+(inländische beziehungsweise solche aus dem EU-Ausland) anwendbar ist.
+Für die Frage, ob die Grundrechte ihrem Wesen nach auf juristische
+Personen anwendbar sind, haben sich die Theorien [[personales
+Substrat]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:a)_Personales_Substrat)
+und [[grundrechtstypische
+Gefährdungslage]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:b)_Grundrechtstypische_Gefährdungslage)
+herausgebildet.
+
+[[Juristische Personen aus dem]{.underline}
+**[Nicht-EU-Ausland]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:II._Grundrechtsberechtigung_juristischer_Personen_außerhalb_von_Art._19_III_GG)
+können sich zumindest auf die grundrechtsgleichen Verfahrensrechte aus
+Art. 101 I 2 und 103 I GG berufen.[^33]
+
+Besonderheiten gelten bei [**[juristischen Personen des öffentlichen
+Rechts]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:c)_Sonderfälle).
+Diese können sich auf Grundrechte berufen, soweit sie unmittelbar dem
+durch die Grundrechte geschützten Lebensbereich zugeordnet sind oder ihm
+kraft ihrer Eigenart von vornherein zugehören.[^34]
+
+Auch wenn die Grundrechtsfähigkeit in Hinblick auf materielle
+Grundrechte abgelehnt wird, können sich juristische Personen jedenfalls
+auf die
+[[Prozessgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#Anker:II._Grundrechtsberechtigung_juristischer_Personen_außerhalb_von_Art._19_III_GG)
+berufen.[^35]
+
+#### 2. Eigene, unmittelbare und gegenwärtige Betroffenheit
+
+**Klausurtaktik**
+
+Die folgenden Prüfungspunkte müssen nicht in einer bestimmten
+Reihenfolge abgearbeitet werden.
+
+##### a) Eigene Betroffenheit
+
+Für eine eigene Beschwer muss die beschwerdeführende Person geltend
+machen, in ihren eigenen Grundrechten verletzt zu sein. Entscheidend ist
+dabei, dass eine Rechtsposition der beschwerdeführenden Person berührt
+wurde. Nur diese kann ihr Recht geltend machen, eine Übertragung an
+Dritte (gewillkürte Prozessstandschaft) ist unzulässig.[^36] Der Akt der
+öffentlichen Gewalt muss rechtliche Auswirkungen haben, die nicht bloß
+als Reflex anzusehen sind.[^37] Dabei muss die beschwerdeführende Person
+nicht unbedingt Adressatin des Aktes sein.
+
+> **Beispiel:** Die beschwerdeführenden Personen, die zu einem späteren
+> Zeitpunkt eine professionelle Suizidhilfe in Anspruch nehmen möchten,
+> sind nicht Adressat:innen des § 217 StGB. Dennoch wirkt die Norm nicht
+> nur reflexartig. Die beschwerdeführenden Personen werden in rechtlich
+> erheblicher Weise berührt, denn die Norm zielt zumindest mittelbar
+> darauf ab, deren grundrechtliche Freiheiten zu limitieren.[^38] Anders
+> ist das beispielsweise bei Regelungen der Erbschaftssteuer:
+> Erblasser:innen können sich nicht gegen diese wenden, denn sie sind
+> nicht in ihrer Testierfreiheit (Art. 14 I 1 2. Alt. GG)
+> betroffen.[^39]
+
+##### b) Unmittelbare Betroffenheit
+
+Eine unmittelbare Betroffenheit liegt vor, wenn die angegriffene
+Vorschrift **ohne** einen weiteren vermittelnden **Vollziehungsakt** in
+den Rechtskreis der beschwerdeführenden Person eingreift.[^40] Der
+Prüfungspunkt der unmittelbaren Betroffenheit wird insbesondere bei
+Verfassungsbeschwerden gegen Gesetze zu diskutieren sein. Zu prüfen ist
+insofern, ob es noch eines Vollzugsaktes bedarf, den die
+beschwerdeführende Person grundsätzlich zunächst abwarten und
+entsprechend angreifen müsste.[^41]
+
+Eine unmittelbare Betroffenheit ist aber anzunehmen, wenn das Gesetz
+„**self-executing"** wirkt, also Personen unmittelbar durch das Gesetz
+und ohne weiteren Vollzugsakt in ihren Rechten betroffen sind. Dies ist
+etwa der Fall, wenn der beschwerdeführenden Person eine zeitlich und
+inhaltlich konkretisierte Verpflichtung auferlegt wird, die sogleich
+bemerkbare Rechtsfolgen mit sich bringt.[^42]
+
+> **Beispiel:** Das Berliner Ladenöffnungsgesetz in der Fassung vom
+> 17.11.2006 sah vor, dass Verkaufsstellen an allen vier
+> Adventssonntagen geöffnet sein dürfen (§ 3 I 2. Alt. BerlLadÖffG). Das
+> galt automatisch und bedurfte keines weiteren Vollzugsaktes, sodass
+> die Beschwerdeführenden unmittelbar betroffen waren.[^43] Bei den
+> Verfassungsbeschwerden gegen das Klimaschutzgesetz bejahte das BVerfG
+> ebenfalls eine unmittelbare Betroffenheit, da die künftige
+> Grundrechtsbeeinträchtigung bereits im derzeitigen Recht unumkehrbar
+> angelegt ist.[^44]
+
+Ermächtigt ein Gesetz eine Behörde zum Erlass eines Verwaltungsaktes,
+fehlt es regelmäßig an einer unmittelbaren Betroffenheit.
+
+> **Beispiel:** Das Infektionsschutzgesetz ermächtigt die zuständige
+> Behörde in § 28 IfSG zu Schutzmaßnahmen zur Verhinderung der
+> Covid-19-Pandemie. Wegen dieses Vollzugsaktes fehlt es an einer
+> unmittelbaren Betroffenheit; eine dagegen gerichtete
+> Verfassungsbeschwerde war unzulässig.[^45]
+
+Eine Ausnahme vom Grundsatz der unmittelbaren Betroffenheit gewährt das
+BVerfG, wenn es der beschwerdeführenden Person nicht möglich
+beziehungsweise **nicht in zumutbarer Weise** möglich ist, sich gegen
+den Vollzugsakt zu wenden. Letzteres ist etwa im Rahmen des Straf- und
+Ordnungswidrigkeitenrechts der Fall. Denn es wäre den
+beschwerdeführenden Personen nicht zumutbar, zunächst gegen die straf-
+beziehungsweise bußgeldbewehrte Rechtsnorm zu verstoßen, um sich in
+einem späteren Verfahren auf die Verfassungswidrigkeit der Norm berufen
+zu können.[^46]
+
+> **Beispiel:** Nach dem Luftsicherheitsgesetz vom 11.1.2005 durften
+> entführte Flugzeuge unter bestimmten Umständen abgeschossen werden. In
+> einer dagegen gerichteten Verfassungsbeschwerde nahm das BVerfG eine
+> unmittelbare Betroffenheit der beschwerdeführenden Personen an, weil
+> sie aus beruflichen und privaten Gründen häufig zivile Flugzeuge
+> nutzen und ihre Betroffenheit damit hinreichend wahrscheinlich war.
+> Ihnen war es nicht zumutbar, den Vollzugsakt -- den Flugzeugabschuss
+> -- abzuwarten.[^47]
+
+##### c) Gegenwärtige Betroffenheit
+
+Die beschwerdeführende Person muss **schon oder noch betroffen**
+sein.[^48]
+
+> **Beispiel:** Sobald ein Gesetz wie das Landschaftsschutzgesetz mit
+> Regelungen zum Reiten im Walde in Kraft getreten ist, sind
+> Reiter:innen gegenwärtig betroffen. Gegenwärtig betroffen von einer
+> berufsausübungsregelnden Norm können auch bereits Studierende
+> sein.[^49]
+
+Eine gegenwärtige Betroffenheit ist zu verneinen, wenn die Betroffenheit
+erst zu einem noch näher zu konkretisierenden Zeitpunkt in der *Zukunft*
+eintritt.[^50]
+
+> > **Beispiel:** Dieser Zeitpunkt kann auch etwas weiter entfernt sein.
+> > Bei den Verfassungsbeschwerden gegen das Klimaschutzgesetz bejahte
+> > das BVerfG die unmittelbare Betroffenheit, weil die Gefahr künftiger
+> > Freiheitsbeschränkungen durch den Klimawandel schon gegenwärtig eine
+> > Grundrechtsbetroffenheit darstellt.[^51] Denn die Ursache für die
+> > künftigen Gefahren liegen in der Gegenwart: Ohne konkrete Maßnahmen
+> > wird eine unumkehrbare Entwicklung in Gang gesetzt, die später nicht
+> > mehr mit einer Verfassungsbeschwerde angreifbar wäre.
+>
+> Eine Verfassungsbeschwerde kann in Ausnahmefällen auch schon *vor
+> Inkrafttreten eines Gesetzes* zulässig sein. Dies ist der Fall, wenn
+> die künftigen Rechtswirkungen bereits gegenwärtig klar abzusehen und
+> für die Beschwerdeführer:innen gewiss sind.[^52] Eine gegenwärtige
+> Betroffenheit wird in Ausnahmefällen auch bereits *vor einem
+> Vollziehungsakt* angenommen. Hierfür muss das Gesetz später nicht mehr
+> veränderbare Entscheidungen bedingen oder bereits jetzt Dispositionen
+> erzwingen, die bei einem späteren Gesetzesvollzug nicht nachholbar
+> wären.[^53]
+>
+> **Beispiel:** Zur Durchführung des Gesetzes über eine Volks-, Berufs-,
+> Wohnungs- und Arbeitsstättenzählung (Volkszählungsgesetz 1983) war
+> eine Aufforderung zur Auskunftserteilung (Vollzugsakt) erforderlich.
+> Laut BVerfG mussten die Beschwerdeführenden die Aufforderung aber
+> nicht abwarten; die Verfassungsbeschwerde war zulässig. Das Gericht
+> argumentierte mit dem kurzen Zeitraum zwischen Austeilung und
+> Einsammlung der Erhebungsbögen, innerhalb dessen nur schwer
+> ausreichender Rechtsschutz zu erlangen war.[^54]
+
+Eine Betroffenheit kann darüber hinaus auch dann anzunehmen sein, wenn
+sich die eigentliche Grundrechtsverletzung bereits **erledigt** hat. Das
+BVerfG hat hierzu folgende Fallgruppen entwickelt: Vorliegen eines
+*besonders schwerwiegenden Grundrechtseingriffes*, sodass eine
+verfassungsrechtliche Frage von grundsätzlicher Bedeutung andernfalls
+unbeantwortet bliebe, *anhaltende Beeinträchtigung* der
+beschwerdeführenden Person durch die staatlichen Maßnahmen oder Bestehen
+eines *Rehabilitationsinteresses*.[^55] Des Weiteren hat es auch
+akzeptiert, wenn eine Wiederholungsgefahr angenommen werden kann.[^56]
+
+> **Beispiel:** Ein verbeamteter Lehrer nahm ohne Genehmigung an einem
+> Streik teil. Daraufhin erging eine Disziplinarverfügung, die er im
+> Instanzenzug erfolglos angriff. Anschließend erhob er
+> Verfassungsbeschwerde. Noch vor der Entscheidung des BVerfG schied er
+> aus dem Beamtenverhältnis aus. Das BVerfG hat hier ein
+> Rehabilitationsinteresse angenommen.[^57] Einen besonders
+> schwerwiegenden Grundrechtseingriff sowie eine Wiederholungsgefahr
+> erkannte das BVerfG im Hinblick auf eine Verfassungsbeschwerde, die
+> die Zulassung von Fernsehaufnahmen in einem Gerichtsverfahren zum
+> Gegenstand hatte, während das Gerichtsverfahren bis zur Entscheidung
+> des BVerfG bereits beendet war.[^58]
+
+### VI. Rechtswegerschöpfung und Subsidiarität
+
+Die Verfassungsbeschwerde kann gemäß **§ 90 II 1 BVerfGG erst nach
+Erschöpfung des Rechtsweges** erhoben werden, soweit ein Rechtsweg
+zulässig ist. Darüber hinaus hat das BVerfG den Grundsatz der
+**Subsidiarität** entwickelt. Dieser ist gewahrt, wenn der
+beschwerdeführenden Person keine weiteren und zumutbaren Möglichkeiten
+zur Verfügung stehen, den Akt der öffentlichen Gewalt anzugreifen.[^59]
+
+Der Grundsatz der Rechtswegerschöpfung und der Grundsatz der
+Subsidiarität haben mehrere Funktionen. Sie formen das Verhältnis
+zwischen Fachgerichtsbarkeit und BVerfG, denn zunächst sind die
+Fachgerichte angehalten, die Grundrechte zu wahren.[^60] Dadurch kann
+dem BVerfG ein eingehend geprüftes Tatsachenmaterial vorgelegt werden.
+Zudem erhält es eine fachgerichtliche Begutachtung der Sach- und
+Rechtslage.[^61] Diese Zulässigkeitsvoraussetzungen sollen das BVerfG
+folglich auch entlasten.[^62] Schließlich sollen die Grundsätze einen
+missbräuchlichen oder übermäßigen Gebrauch von Verfassungsbeschwerden
+verhindern, um die Funktionsfähigkeit des Gerichts zu wahren.[^63]
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde kann gemäß § 90 II 1 BVerfGG erst nach
+> Erschöpfung des Rechtsweges erhoben werden, soweit ein Rechtsweg
+> zulässig ist. Außerdem darf der Grundsatz der Subsidiarität der
+> Zulässigkeit der Verfassungsbeschwerde nicht entgegenstehen. Dieser
+> ist gewahrt, wenn der beschwerdeführenden Person keine weiteren
+> Möglichkeiten zur Verfügung stehen, den Akt der öffentlichen Gewalt
+> zumutbar anderweitig anzugreifen."
+
+#### 1. Rechtswegerschöpfung
+
+Unter einem Rechtsweg versteht das BVerfG jede in einem Gesetz
+vorgesehene Möglichkeit, gerichtlichen Rechtsschutz zu erlangen.[^64]
+
+##### a) Gesetzlich geregelter Rechtsbehelf
+
+Inwiefern ein Rechtsweg zur Verfügung steht, hängt von der Art des
+angegriffenen Aktes ab. Ein Akt der **Exekutive**, beispielsweise einen
+Verwaltungsakt, ist zunächst unter Einhaltung des Instanzenzuges in der
+Fachgerichtsbarkeit anzugreifen. Demgegenüber ist gegen Akte der
+**Legislative,** also Gesetze, kein unmittelbarer Rechtsweg zulässig
+(anders kann die Subsidiarität zu bewerten sein).
+
+**Examenswissen**
+
+Begehrt die beschwerdeführende Person den Erlass eines (bestimmten)
+Gesetzes aufgrund einer Schutzpflichtenkonstellation (echtes/unechtes
+Unterlassen), fehlt ebenfalls ein gesetzlich geregelter Rechtsbehelf.
+
+**Klausurtaktik**
+
+[[Siehe dazu auch Fall 4 des OpenRewi Grundrechte
+Fallbuches]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_4_Lösung#Anker:Rechtswegerschöpfung).
+
+Wendet sich die beschwerdeführende Person gegen eine Entscheidung der
+**Judikative im einstweiligen Rechtsschutz** und hat diese hierfür den
+Instanzenzug erschöpft, ist auch der Rechtsweg als erschöpft
+anzusehen.[^65] Zu beachten ist allerdings, dass der
+Verfassungsbeschwerde weiterhin der Grundsatz der Subsidiarität
+entgegenstehen könnte.
+
+##### b) Ausnahmen
+
+Eine Ausnahme vom Grundsatz der Rechtswegerschöpfung regelt
+**§ 90 II 2 BVerfGG**. Demnach kann das BVerfG über eine vor Erschöpfung
+des Rechtswegs eingelegte Verfassungsbeschwerde sofort entscheiden, wenn
+sie von allgemeiner Bedeutung ist oder wenn der beschwerdeführenden
+Person ein schwerer und unabwendbarer Nachteil entstünde, falls sie
+zunächst auf den Rechtsweg verwiesen würde. Es handelt sich hierbei um
+eine Ermessensvorschrift. Das BVerfG berücksichtigt dabei den Zweck der
+Zulässigkeitsvoraussetzung[^66] sowie etwa die Eilbedürftigkeit der
+Verfassungsbeschwerde[^67] oder die Dringlichkeit anderer
+Verfahren.[^68] Dabei muss die Beschreitung des Rechtswegs zumindest
+noch möglich sein.[^69]
+
+Eine Verfassungsbeschwerde von **allgemeiner Bedeutung** liegt vor, wenn
+der Fall grundsätzliche Fragen aufwirft, die im Rahmen der
+Verfassungsbeschwerde geklärt werden sollen oder der Gegenstand eine
+erhebliche Anzahl gleich gelagerter Fälle berührt, die in diesem
+Zusammenhang mitentschieden werden müssen.[^70]
+
+Allerdings ist Voraussetzung einer solchen Ausnahme, dass keine
+fachgerichtliche Vorklärung der Sach- und Rechtslage erforderlich ist.
+
+> **Beispiel:** Im Zuge der Corona-Pandemie hatte das Land Berlin am
+> 22.03.2020 eine SARS-CoV-2-Eindämmungsmaßnahmenverordnung erlassen,
+> die unter anderem Versammlungen grundsätzlich verbot. Das BVerfG sah
+> nicht nur spezifisch verfassungsrechtliche Fragen berührt und
+> verneinte eine Ausnahme vom Grundsatz der Rechtswegerschöpfung. Denn
+> neben verfassungsrechtlichen Fragen würden auch die tatsächliche
+> Entwicklung der Corona-Pandemie und ihre Rahmenbedingungen --
+> einschließlich fachwissenschaftlicher Bewertungen und
+> Risikoeinschätzungen -- relevant. Diese aufzubereiten sei Aufgabe der
+> Fachgerichte.[^71]
+
+**Schwere und unabwendbare Nachteile** im Sinne des § 90 II 2 BVerfGG
+liegen vor, wenn ein besonders intensiver und nicht reparabler
+Grundrechtseingriff droht.[^72] Um dies zu ermitteln, können etwa das
+Alter einer Person -- inklusive der zu erwartende Zeitverzug innerhalb
+des Instanzenzuges[^73] -- oder finanzielle Aspekte[^74] eine Rolle
+spielen.
+
+> **Beispiel:** Der Angeklagte beantragte die Beiordnung eines zweiten
+> Anwaltes. Der stellvertretende Vorsitzende ordnete dabei aber einen
+> anderen als im Antrag genannten Anwalt bei. Nachdem auch der Antrag
+> auf Aufhebung der Beiordnung dieses Anwaltes sowie eine Beschwerde
+> erfolglos blieben, erhob der Angeklagte Verfassungsbeschwerde. Dabei
+> ist eine solche Zwischenentscheidung nicht unmittelbar mit der
+> Verfassungsbeschwerde angreifbar. Im vorliegenden Fall erkannte das
+> BVerfG hingegen einen schweren und unabwendbaren Nachteil. Denn der
+> Angeklagte war bereits seit über zwei Jahren in Untersuchungshaft. Die
+> Beweisaufnahme musste bereits zweimal durchgeführt werden. Dabei kam
+> es auch schon zu den Plädoyers, wobei die Staatsanwaltschaft auf
+> Freispruch plädierte. In einem Revisionsverfahren wäre die
+> Beweisaufnahme zum dritten Mal zu wiederholen. Außerdem verwies das
+> BVerfG auf den aufgrund des Art. 2 II GG besonders zu
+> berücksichtigenden Beschleunigungsgrundsatz.[^75]
+
+Eine weitere Ausnahme lässt das BVerfG zu, wenn die Erschöpfung des
+Rechtsweges **unzumutbar** erscheint. Dies ist etwa der Fall, wenn das
+Gesetz später nicht mehr korrigierbare Dispositionen verlangt oder der
+Rechtsschutz als offensichtlich sinn- und aussichtslos zu beurteilen
+ist.[^76]
+
+> **Beispiel:** Eine Prüfungskandidatin wandte sich gerichtlich gegen
+> einen Bescheid, mit dem ihr mitgeteilt wurde, dass sie eine Prüfung
+> nicht bestanden habe. Eine gegen das Urteil eingelegte Berufung wurde
+> zurückgewiesen, ohne die Revision zuzulassen. Ihre
+> Verfassungsbeschwerde war auch ohne vorherige
+> Nichtzulassungsbeschwerde zulässig. Wegen der gefestigten
+> Rechtsprechung des BVerwG wäre diese sinn- und aussichtslos gewesen
+> und eine Rechtswegerschöpfung daher unzumutbar.[^77]
+
+#### 2. Grundsatz der Subsidiarität
+
+> Der Grundsatz der Subsidiarität ist gewahrt, wenn keine zumutbaren
+> Möglichkeiten zur Verfügung stehen, den Akt der öffentlichen Gewalt
+> anderweitig anzugreifen.[^78]
+>
+> **Beispiel:** Nicht zumutbar ist es zu verlangen, dass die
+> beschwerdeführende Person erst einer bußgeldbewehrten Vorschrift
+> zuwiderhandeln muss.
+
+Welche anderen Möglichkeiten zur Verfügung stehen, hängt -- wie bei der
+Rechtswegerschöpfung -- von der Art des angegriffenen Aktes ab. Die im
+Rahmen der Rechtswegerschöpfung dargestellten Ausnahmen gemäß
+§ 90 II 2 BVerfGG gelten für die Subsidiarität analog.[^79]
+
+##### a) Gesetze: Fachgerichtliche Kontrolle 
+
+Im Rahmen der Subsidiarität kommt als eine anderweitige Möglichkeit, den
+Akt anzugreifen, eine inzidente Fachgerichtskontrolle in Betracht. Dies
+gilt unstreitig bei materiellen Gesetzen wie **Rechtsverordnungen** des
+Bundes. Ob diese verfassungswidrig sind, kann inzident mit der
+Feststellungsklage nach § 43 VwGO überprüft werden. Eine solche Klage
+vor den Verwaltungsgerichten hat dann zum Ziel festzustellen, dass die
+beschwerdeführende Person in ihren subjektiven Rechten verletzt
+wurde.[^80] Ob die inzidente Überprüfung im Wege der Feststellungsklage
+auch bei einem formellen Gesetz, also einem **Parlamentsgesetz**, eine
+zumutbare Rechtsschutzmöglichkeit darstellt, hängt vom Einzelfall ab.
+
+> **Beispiel:** Eine Verfassungsbeschwerde gegen Anzeigepflichten des
+> Hamburgischen Denkmalschutzgesetzes war unzulässig, weil sich die
+> beschwerdeführende Person nicht zunächst mit der Feststellungklage
+> gegen das Gesetz gerichtet hatte.[^81] Anders beim Klimaschutzgesetz,
+> hier sag das BVerfG in der Feststellungsklage keine zumutbare
+> Rechtsschutzmöglichkeit. Denn eine fachgerichtliche Aufarbeitung hätte
+> keine Entlastung für das BVerfG gebracht, da es nicht um tatsächliche
+> oder einfachrechtliche, sondern nur um verfassungsrechtliche Fragen
+> ging.[^82]
+
+Von einer inzidenten Fachgerichtskontrolle eines Parlamentsgesetzes kann
+folglich abgesehen werden, sofern allein spezifisch
+verfassungsrechtliche Fragen relevant werden, sodass das BVerfG keiner
+Aufbereitung der Tatsachen- und Rechtsgrundlage durch die
+Fachgerichtsbarkeit bedarf.[^83] Des Weiteren kann davon abgesehen
+werden, sofern infolge der gesetzlichen Regelung gewichtige
+Dispositionen von der antragstellenden Person abverlangt werden, die
+später nicht rückgängig gemacht werden können.[^84]
+
+##### b) Exekutivakte: Verwaltungsverfahren
+
+Der Grundsatz der Subsidiarität kann es erforderlich machen, zunächst
+bei der zuständigen Behörde einen Antrag zu stellen, dessen Ablehnung
+als Verwaltungsakt in der Fachgerichtsbarkeit anzugreifen wäre.
+
+> **Beispiel:** In Nordrhein-Westfahlen ist es bußgeldbewehrt verboten,
+> am Karfreitag einen Film vorzuführen, der nicht vom Kultusminister
+> oder der von ihm bestimmten Stelle als zur Aufführung am Karfreitag
+> geeignet anerkannt ist (vergleiche § 6 III Nr. 3 Feiertagsgesetz).
+> Hiergegen kann sich die beschwerdeführende Person aber nicht direkt im
+> Rahmen einer Verfassungsbeschwerde wenden. Denn der
+> beschwerdeführenden Person war es zumutbar eine Ausnahme von dem
+> Verbot gemäß § 10 I Feiertagsgesetz zu beantragen.[^85]
+
+##### c) Einstweiliger Rechtsschutz: Hauptsacheverfahren
+
+Richtet sich die beschwerdeführende Person gegen eine Entscheidung im
+**einstweiligen gerichtlichen Rechtsschutz**, so ist für die Frage der
+Subsidiarität die konkrete Beschwer näher zu betrachten. Der Grundsatz
+der Subsidiarität kann der Zulässigkeit entgegenstehen, wenn die
+Möglichkeit besteht, dass der Beschwer mit **Betreiben des
+Hauptsacheverfahrens** abgeholfen werden könnte. Anders sieht dies
+hingegen aus, wenn der Verweis auf das Hauptsacheverfahren für die
+beschwerdeführende Person **nicht zumutbar** ist. Dies kann in Betracht
+kommen, wenn das Hauptsacheverfahren angesichts der bestehenden
+Rechtsprechung als offensichtlich aussichtslos zu beurteilen ist, oder
+der Eilentscheidung selbst eine Grundrechtsverletzung immanent ist, etwa
+durch die Verletzung von Verfahrensgrundrechten.[^86]
+
+### VII. Form und Frist des Antrages
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die beschwerdeführende Person müsste mit ihrem Antrag die Form- und
+> Fristvorschriften wahren. Die Verfassungsbeschwerde ist gemäß
+> § 23 I 1 BVerfGG schriftlich beim BVerfG einzureichen und gemäß
+> §§ 23 I 2, 92 BVerfGG zu begründen. Außerdem ist die Frist des
+> § 93 I 1 BVerfGG (oder § 93 III BVerfGG) zu wahren." ODER „Die
+> beschwerdeführende Person wahrt mit ihrem Antrag die erforderliche
+> Form gemäß §§ 23 I, 92 BVerfGG und Frist gemäß § 93 I 1 (oder
+> § 93 III BVerfGG)."
+
+#### 1. Form
+
+Die Verfassungsbeschwerde muss gemäß § 23 I 1 BVerfGG **schriftlich**
+beim BVerfG eingereicht werden. Mit dem Schriftformerfordernis soll eine
+Rechtsklarheit bezogen auf die beschwerdeführende Person und ihr
+Begehren sichergestellt werden. Daher muss sich aus dem Schriftstück
+zwingend der Inhalt der Erklärung sowie die Identität der Person, die
+diese abgibt, ergeben.[^87] Durch das Schriftformerfordernis erhält das
+BVerfG eine zuverlässige Grundlage für den weiteren Verfahrensablauf.
+Daher ist eine handschriftliche Unterzeichnung nicht zwingend
+erforderlich.[^88] Ein Antrag, der per Telefax eingeht, wahrt das
+Schriftformerfordernis.[^89]
+
+**Klausurtaktik**
+
+Siehe zu der Thematik im Rahmen der Fallbearbeitung [[Fall 9 des
+OpenRewi Grundrechte
+Fallbuches]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#Anker:VI._Form).
+
+Anders sieht dies hingegen bei einem Antrag per E-Mail aus. Eine E-Mail
+ist nicht zum sofortigen Ausdruck bestimmt, darin liegt der Unterschied
+zum Fax. Auch ein Antrag, der per De-Mail eingeht, wahrt das
+Schriftformerfordernis nicht. Der Gesetzgeber müsste diesen
+Übermittlungsweg zunächst eröffnen.[^90]
+
+Der Antrag muss eine ausreichende **Begründung** gemäß §§ 23 I 2,
+92 BVerfGG aufweisen. Darin sind das Recht, das verletzt sein soll, und
+die Handlung oder Unterlassung des Organs oder der Behörde, durch die
+sich die beschwerdeführende Person verletzt fühlt, zu bezeichnen.
+
+#### 2. Frist
+
+Die Verfassungsbeschwerde muss des Weiteren fristgerecht erhoben werden.
+Gemäß § 93 I 1 BVerfGG ist die Verfassungsbeschwerde **binnen eines
+Monats** zu erheben und zu begründen. Richtet sich die
+Verfassungsbeschwerde jedoch gegen ein Gesetz oder gegen einen sonstigen
+Hoheitsakt, gegen den ein Rechtsweg nicht offensteht, greift die längere
+Frist des § 93 III BVerfGG. Die Verfassungsbeschwerde kann dann **binnen
+eines Jahres** seit dem Inkrafttreten des Gesetzes oder dem Erlass des
+Hoheitsaktes erhoben werden.
+
+Die Monatsfrist **beginnt** gemäß § 93 I 2 BVerfGG mit der Zustellung
+oder formlosen Mitteilung der in vollständiger Form abgefassten
+Entscheidung, wenn diese nach den maßgebenden verfahrensrechtlichen
+Vorschriften von Amts wegen vorzunehmen ist. In anderen Fällen beginnt
+die Frist gemäß § 93 I 3 BVerfGG mit der Verkündung der Entscheidung
+oder, wenn diese nicht zu verkünden ist, mit ihrer sonstigen Bekanntgabe
+an die beschwerdeführende Person.
+
+Die **Berechnung** der Frist erfolgt anhand der §§ 222 ZPO,
+187 ff. BGB.[^91] Gemäß § 187 I BGB wird bei der Berechnung der Frist
+der Tag nicht mitgerechnet, in welchen das Ereignis oder der Zeitpunkt
+fällt. Gemäß § 188 II BGB endet die Frist am selben Tag nach dem in der
+Frist bestimmten Zeitraum (Tage, Monate, Jahre). Des Weiteren ist
+§ 188 III BGB einzubeziehen. Fehlt bei einer nach Monaten bestimmten
+Frist in dem letzten Monat der für ihren Ablauf maßgebende Tag, so endet
+die Frist mit dem Ablauf des letzten Tages dieses Monats. Fällt das
+Fristende dann rechnerisch auf einen Sonntag oder einen Feiertag, so
+endet die Frist gemäß §§ 222 II ZPO, 193 BGB erst am folgenden Werktag.
+
+**Klausurtaktik**
+
+Die Problematik der fristgerechten Verfassungsbeschwerde wird in den
+Fällen [[1]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_1_Lösung#Anker:VI._Form_und_Frist)
+und
+[[5]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_5_Lösung#Anker:VI._Frist_und_Form)
+des OpenRewi Grundrechte Fallbuches behandelt.
+
+> **Beispiel:** 1. Für eine der beschwerdeführenden Person am 8.1.2021
+> zugestellten Entscheidung endete die Frist am 8.2.2021. 2. Für eine
+> der beschwerdeführenden Person am 21.1.2021 zugestellten Entscheidung
+> endete die Frist am 22.2.2021 (der 21.02.2021 war ein Sonntag --
+> §§ 222 II ZPO, 193 BGB). 3. Für eine der beschwerdeführenden Person am
+> 31.1.2021 zugestellten Entscheidung wäre die Frist unter
+> Berücksichtigung des § 188 III BGB am 28.2.2021 geendet. Da dies aber
+> ein Sonntag war, endete die Frist am 1.3.2021 (§§ 222 II ZPO,
+> 193 BGB).
+
+**Examenswissen**
+
+Richtet sich die Verfassungsbeschwerde gegen ein **echtes Unterlassen**,
+kann § 93 I und III BVerfGG aufgrund seines Wortlautes nicht unmittelbar
+angewendet werden. Anders als bei einem Akt der öffentlichen Gewalt, der
+eine Entscheidung, ein Gesetz oder einen sonstigen Hoheitsakt darstellt,
+lässt sich bei einem echten Unterlassen ein konkreter Zeitpunkt für den
+Beginn der Frist nicht festlegen. Daher ist eine Verfassungsbeschwerde
+solange zulässig, wie das echte Unterlassen noch andauert.[^92] Bei
+einem **unechten Unterlassen** sind hingegen die Fristen
+einzuhalten.[^93]
+
+War eine beschwerdeführende Person ohne Verschulden verhindert, diese
+Frist einzuhalten, ist ihr gemäß § 93 II 1 BVerfGG auf Antrag
+**Wiedereinsetzung in den vorigen Stand** zu gewähren. Der Antrag ist
+dabei gemäß § 93 II 2 BVerfGG binnen zwei Wochen nach Wegfall des
+Hindernisses zu stellen.
+
+**Klausurtaktik**
+
+[[Siehe dazu auch Fall 9 des OpenRewi Grundrechte
+Fallbuches]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#Anker:2._Wiedereinsetzung_in_den_vorigen_Stand).
+
+## B. Begründetheit
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde müsste auch begründet sein. Sie ist
+> begründet, wenn die beschwerdeführende Person durch den Akt der
+> öffentlichen Gewalt in einem Grundrecht oder grundrechtsgleichen
+> Rechts verletzt wird."
+
+Der Prüfungsmaßstab des BVerfG ist nicht auf die als verletzt gerügten
+Grundrechte beschränkt; alle in Betracht kommenden Verletzungen sind zu
+prüfen.[^94] Der Prüfungsaufbau variiert, je nachdem, ob Freiheits- oder
+Gleichheitsrechte zu prüfen sind. Der Aufbau hängt auch davon ab, welche
+Grundrechtsdimension im Vordergrund der Prüfung steht.
+
+### I. Freiheitsrechte
+
+Geht es um Freiheitsrechte als **Abwehrrechte**, ist zu prüfen, ob durch
+den [[Beschwerdegegenstand ein Eingriff in den Schutzbereich eines
+Grundrechts erfolgt, der nicht gerechtfertigt
+ist]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht).
+Hierbei wird zwischen einer
+[[Rechtssatz-]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:I._Verfassungsmäßigkeit_eines_Gesetzes/materielle_Grundrechtsprüfung)
+und einer
+[[Urteilsverfassungsbeschwerde](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:II._Urteilsverfassungsbeschwerde)
+unterschieden]{.underline}. Bei letzterer ist im Rahmen der
+Schranken-Schranken neben der Verfassungsmäßigkeit der gesetzlichen
+Grundlage auch noch die Verfassungsmäßigkeit der Anwendung der
+gesetzlichen Grundlage im Einzelfall zu prüfen.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde müsste auch begründet sein. Sie ist
+> begründet, wenn die beschwerdeführende Person durch den Akt der
+> öffentlichen Gewalt in einem Grundrecht oder grundrechtsgleichen Recht
+> verletzt wird. Dies ist der Fall, wenn durch den Beschwerdegegenstand
+> ein Eingriff in den Schutzbereich eines Grundrechts erfolgt, der nicht
+> gerechtfertigt ist."
+
+Wendet sich die beschwerdeführende Person hingegen gegen eine
+**Schutzpflichtverletzung**, ist zu prüfen, ob ein [[Anspruch auf
+staatlichen Schutz aus einem Grundrecht besteht und der Gesetzgeber
+diese Schutzpflicht verletzt
+hat.]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten)
+Das BVerfG prüft hierbei, ob der Gesetzgeber das Untermaßverbot
+eingehalten hat. Hierfür müssen die vom Gesetzgeber getroffenen
+Maßnahmen „für einen angemessenen und wirksamen Schutz ausreichend sein
+und zudem auf sorgfältigen Tatsachenermittlungen und vertretbaren
+Einschätzungen beruhen."[^95]
+
+**Klausurtaktik**
+
+[[Siehe dazu auch Fall 4 des OpenRewi Grundrechte
+Fallbuches]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_4_Lösung#Anker:1._Schutzrechtlicher_Gehalt_des_Grundrechts).
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde müsste auch begründet sein. Dies ist der
+> Fall, wenn ein Anspruch auf staatlichen Schutz aus einem Grundrecht
+> besteht und der Gesetzgeber diese Schutzpflicht verletzt hat."
+
+### II. Gleichheitsrechte
+
+Bei Gleichheitsrechten ist eine Grundrechtsverletzung dann anzunehmen,
+wenn durch den Akt der öffentlichen Gewalt [[eine Ungleichbehandlung
+erfolgt, die verfassungsrechtlich nicht gerechtfertigt werden
+kann.]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG)
+
+> **Formulierungsbeispiel Obersatz**\
+> „Die Verfassungsbeschwerde müsste auch begründet sein. Dies ist der
+> Fall, wenn eine Ungleichbehandlung durch den Akt der öffentlichen
+> Gewalt erfolgt, ohne dass diese verfassungsrechtlich gerechtfertigt
+> werden kann."
+
+### III. Besonderheit: Urteilsverfassungsbeschwerde
+
+Handelt es sich um eine
+[**[Urteilsverfassungsbeschwerde]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht#Anker:II._Urteilsverfassungsbeschwerde),
+ist zu berücksichtigen, dass das **BVerfG keine
+[[Superrevisionsinstanz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:III._Prüfungsmaßstab_des_BVerfG)**
+ist.[^96] Dem Sinn der Verfassungsbeschwerde als auch der spezifischen
+Funktion des BVerfG würde es widersprechen, wenn das BVerfG eine
+unbeschränkte rechtliche Nachprüfung von gerichtlichen Entscheidungen
+vornehmen würde.[^97]
+
+> **Formulierungsbeispiel Obersatz**\
+> „Das BVerfG ist keine Superrevisionsinstanz. Es prüft nicht die
+> Auslegung einfachen Rechts, sondern allein die Verletzung spezifischen
+> Verfassungsrechts. Relevant werden könnte hierbei eine Verletzung von
+> Verfahrensgrundrechten, die Anwendung eines verfassungswidrigen
+> Gesetzes, die fehlende Berücksichtigung einzelner Grundrechte oder
+> eine Missachtung der Reichweite oder der Bedeutung der Grundrechte bei
+> der Auslegung und Anwendung des einfachen Rechts durch eine:n
+> Richter:in."
+
+## C. Entscheidung des BVerfG
+
+Wird einer Verfassungsbeschwerde stattgegeben, so ist für den Tenor der
+Entscheidung § 95 BVerfGG zu berücksichtigen. Wird der
+Verfassungsbeschwerde gegen eine Entscheidung stattgegeben, so hebt das
+BVerfG die Entscheidung (vollständig oder teilweise) mit ex tunc Wirkung
+(von Anfang an) auf.[^98] Dies bedeutet eine Kassation der
+Entscheidungen, das heißt die Außerkraftsetzung der Bestandskraft von
+Verwaltungsakten sowie der Rechtskraft von Gerichtsentscheidungen. Ist
+gegen die Verletzung der Rechtsweg zulässig -- also in den Fällen des
+§ 90 II 1 BVerfGG -- verweist das BVerfG die Sache für eine erneute
+fachgerichtliche Entscheidung an das zuständige Gericht zurück.
+
+Bei einer Verfassungsbeschwerde gegen ein Gesetz (unmittelbar oder
+mittelbar, vergleiche § 95 III 2 BVerfGG), kann das BVerfG gemäß
+§ 95 III 1 BVerfGG das Gesetz für nichtig erklären. Ein für **nichtig**
+erklärtes Gesetz ist ex tunc (von Anfang an) unwirksam.
+
+Daneben hat das BVerfG im Wege der richterlichen Rechtsfortbildung
+bestimmt, dass es ein Gesetz gemäß § 95 III 1 BVerfGG nicht nur für
+nichtig, sondern auch für **unvereinbar** mit dem Grundgesetz erklären
+kann, wodurch der Gesetzgeber verpflichtet ist, diesen
+verfassungswidrigen Zustand der Rechtsordnung innerhalb des vom BVerfG
+gesetzten Zeitrahmens zu beheben.[^99] Das für unvereinbar erklärte
+Gesetz bleibt Teil der Rechtsordnung, sodass der Gesetzgeber mittels
+einer Gesetzesänderung einen verfassungsgemäßen Zustand herstellen muss.
+In der Regel geht mit der Unvereinbarkeitserklärung für die
+Übergangszeit eine Anwendungssperre für das als mit dem Grundgesetz für
+unvereinbar erklärtem Gesetz einher. Dementsprechend ist ebenfalls von
+einer ex tunc Wirkung auszugehen.
+
+Allerdings kann das BVerfG auch stattdessen die Fortgeltung des Gesetzes
+bestimmen. Außerdem kann das BVerfG diese **Fortgeltung** des Gesetzes
+inhaltlich modifizieren.[^100] Eine Fortgeltungsanordnung kommt etwa in
+Betracht, wenn andernfalls ein Zustand entstehen würde, der noch
+deutlicher der verfassungsmäßigen Ordnung widerspräche.[^101]
+
+Die Entscheidungen des BVerfG haben **Bindungswirkung**, vergleiche
+§ 31 I BVerfGG. Außerdem haben sie in den Fällen des § 1 Nr. 8a BVerfGG
+*Gesetzeskraft*, sofern das BVerfG ein Gesetz als mit dem Grundgesetz
+vereinbar oder unvereinbar oder für nichtig erklärt.
+
+## D. Aufbauschema
+
+**Zulässigkeit der Verfassungsbeschwerde**
+
+**A. Zulässigkeit**
+
+**I. Zuständigkeit des BVerfG, Art. 93 I Nr. 4a GG,
+§§ 13 Nr. 8a, 90 ff. BVerfGG**
+
+**II. Beschwerdefähigkeit, Art. 93 I Nr. 4a GG, § 90 I 1 BVerfGG**
+
+- „jedermann" ist beschwerdefähig, der:die behauptet, in einem
+  seiner:ihrer Grundrechte oder in einem grundrechtsgleichen Recht
+  verletzt zu sein
+
+- „**jedermann"** = jeder, der:die Träger:in von Grundrechten oder
+  grundrechtsgleichen Rechten sein kann
+
+  - bei **natürlichen Personen**: in der Regel unproblematisch
+
+  - unabhängig von der Staatsangehörigkeit (Thematik:
+    Deutschengrundrecht/Jedermann-Grundrecht → wird bei der
+    Beschwerdebefugnis geprüft)
+
+  - P: die zeitliche Dimension der Grundrechtsfähigkeit (zum Beispiel
+    Tote)
+
+- **P:** **bei juristischen Personen**: Art. 19 III GG
+
+  - *Juristische Person*?: wesensmäßige Anwendbarkeit (Art. 19 III GG) →
+    wird erst bei der Beschwerdebefugnis geprüft
+
+  - *inländische* juristische Person?: Art. 19 III GG (+)
+
+  - *juristische Personen aus dem EU-Ausland*: Grundrechtsträgerschaft
+    infolge der Nichtanwendung „inländisch" (Anwendungsvorrang der
+    Grundfreiheiten im Binnenmarkt (Art. 26 II AEUV) und des allgemeinen
+    Diskriminierungsverbotes wegen der Staatsangehörigkeit
+    (Art. 18 AEUV)
+
+  - *juristische Personen aus dem Nicht-EU-Ausland*: können sich
+    zumindest auf die grundrechtsgleichen Verfahrensrechte berufen
+    (Art. 101 I 2, 103 I GG)
+
+**III. Prozessfähigkeit**
+
+- ist innerhalb des BVerfGG nicht geregelt
+
+- die beschwerdeführende Person muss fähig sein, Prozesshandlungen
+  selbst vornehmen zu können oder durch Bevollmächtigte vornehmen zu
+  lassen
+
+  - *geschäftsfähige natürliche Personen*: unproblematisch (+)
+
+  - *Minderjährige/nicht voll geschäftsfähige Personen*: werden
+    vertreten durch gesetzliche:n Vertreter:in, aber zum Beispiel bei
+    Minderjährigen abhängig vom konkreten Fall (zum Beispiel Alter), in
+    Bezug auf einige Grundrechte können sie auch als grundrechtsmündig
+    angesehen werden (zum Beispiel Religionsfreiheit)
+
+  - *juristische Personen*: werden vertreten durch ihren Vorstand etc.
+
+**IV. Beschwerdegegenstand, Art. 93 I Nr. 4a GG, § 90 I BVerfGG**
+
+- jeder „Akt der öffentlichen Gewalt" → der Exekutive, der Judikative
+  oder der Legislative
+
+- dies kann sowohl ein Handeln oder Unterlassen sein
+
+**V. Beschwerdebefugnis**
+
+*1. Möglichkeit der Grundrechtsverletzung*
+
+- der Vortrag der beschwerdeführenden Person muss die Möglichkeit einer
+  Grundrechtsverletzung oder der Verletzung eines grundrechtsgleichen
+  Rechts ergeben, das heißt eine solche darf nicht von vornherein
+  ausgeschlossen sein
+
+- Prüfungsmaßstab: Recht auf Vergessen I und II
+
+- P: EU-Ausländer:in und Deutschengrundrecht:
+
+  - Deutsche, siehe Art. 116 GG
+
+  - Diskriminierungsverbot, siehe Art. 18 AEUV
+
+  - → eine Ansicht: Anwendung des Art. 2 I GG (aber Übertragung der
+    speziellen Schutzbereich- und Schrankenregelungen des
+    Deutschengrundrechts)
+
+  - → andere Ansicht: Anwendbarkeit des Deutschengrundrechts aufgrund
+    des allgemeinen Diskriminierungsverbotes wegen der
+    Staatsangehörigkeit (Art. 18 AEUV)
+
+- P: *juristische Personen*: Art. 19 III GG → wesensmäßige Anwendbarkeit
+  des Grundrechts auf juristische Personen (inländisch/EU-Ausland)
+  prüfen
+
+  - BVerfG: Personales Substrat
+
+  - Literatur: Grundrechtstypische Gefährdungslage
+
+- P: *juristische Personen aus dem Nicht-EU-Ausland*: können sich
+  zumindest auf die grundrechtsgleichen Verfahrensrechte aus
+  Art. 101 I 2, 103 I GG berufen, mögliche Verletzung dieser prüfen
+
+- P: *juristische Person des öffentlichen Rechts*
+
+  - Konfusionsargument
+
+  - Ausnahme: soweit die juristischen Personen unmittelbar dem durch die
+    Grundrechte geschützten Lebensbereich zugeordnet sind oder ihm kraft
+    ihrer Eigenart von vornherein zugehören (zum Beispiel Hochschulen)
+
+*2. Eigene, unmittelbare und gegenwärtige Beschwer*
+
+*a) Eigene Beschwer*
+
+- antragstellende Person ist in ihren eigenen Grundrechten betroffen
+
+- der Akt der öffentlichen Gewalt muss rechtliche Auswirkungen haben,
+  die nicht bloß als Reflex anzusehen sind
+
+*b) Unmittelbare Beschwer*
+
+- wenn die angegriffene Vorschrift ohne einen weiteren vermittelnden
+  Vollziehungsakt in den Rechtskreis der beschwerdeführenden Person
+  eingreift
+
+- Ausnahme: Gesetz wirkt „self-executing" (bedarf keines Vollzugsaktes)
+  → wenn eine zeitlich und inhaltlich konkretisierte Verpflichtung
+  auferlegt wird, die sogleich bemerkbare Rechtsfolgen in sich birgt
+
+- Ausnahme: Unzumutbarkeit des Abwartens (zum Beispiel Straf- und
+  Ordnungswidrigkeitenrecht)
+
+*c) Gegenwärtige Beschwer*
+
+- die beschwerdeführende Person muss schon oder noch betroffen sein
+
+- in Ausnahmefällen bereits vor Vollziehungsakt gegeben → Gesetz muss
+  später nicht mehr veränderbare Entscheidungen bedingen oder bereits
+  jetzt Dispositionen erzwingen, die bei einem späteren Gesetzesvollzug
+  nicht nachholbar wären
+
+- erledigte Grundrechtsverletzung: Betroffenheit (+), wenn Vorliegen
+  eines besonders schwerwiegenden Grundrechtseingriffes, anhaltende
+  Beeinträchtigung der beschwerdeführenden Person durch die staatlichen
+  Maßnahmen, Bestehen eines Rehabilitationsinteresses,
+  Wiederholungsgefahr
+
+**VI. Rechtswegerschöpfung und Subsidiarität**
+
+*1. Rechtswegerschöpfung*
+
+- Rechtsweg ist jede in einem Gesetz vorgesehene Möglichkeit
+  gerichtlichen Rechtsschutz zu erlangen
+
+  - gegen ein Gesetz ist kein unmittelbarer Rechtsweg zulässig
+
+- Ausnahme: § 90 II 2 BVerfGG; Unzumutbarkeit der Erschöpfung des
+  Rechtwegs (Gesetz verlangt später nicht mehr korrigierbare
+  Dispositionen oder der Rechtsschutz ist offensichtlich sinn- und
+  aussichtslos)
+
+*2. Subsidiarität*
+
+- vorherige Ausschöpfung aller Möglichkeiten, den Akt der öffentlichen
+  Gewalt zumutbar anderweitig anzugreifen (mittelbar/unmittelbar;
+  behördlich/gerichtlich)
+
+- Ausnahme: § 90 II 2 BVerfGG analog
+
+**VII. Form und Frist des Antrags, §§ 23 I, 92, 93 BVerfGG**
+
+*1. Form*
+
+- Formerfordernis, § 23 I BVerfGG: schriftlich
+
+- Begründungserfordernis, §§ 23 I 2, 92 BVerfGG
+
+*2. Frist*
+
+- grundsätzlich 1 Monat, § 93 I 1 BVerfGG, bei Gesetzen 1 Jahr,
+  § 93 III BVerfGG
+
+- Berechnung anhand der §§ 222 ZPO, 187 ff. BGB
+
+- Antrag auf Wiedereinsetzung in den vorigen Stand möglich,
+  § 93 II 1 BVerfGG
+
+**B) Begründetheit**
+
+- Verletzung des Grundrechts oder des grundrechtsgleichen Rechts
+
+- Bei Urteilsverfassungsbeschwerde: BVerfG keine Superrevisionsinstanz
+
+  - Überprüfung anhand spezifischen Verfassungsrechts: Verletzung von
+    Verfahrensgrundrechten, Anwendung eines verfassungswidrigen
+    Gesetzes, fehlende Berücksichtigung einzelner Grundrechte oder eine
+    Missachtung der Reichweite oder der Bedeutung der Grundrechte bei
+    der Auslegung und Anwendung des einfachen Rechts durch eine:n
+    Richter:in
+
+- Aufbau variiert je nach Prüfung Freiheitsrecht (Abwehrrecht,
+  Schutzpflichtverletzung), Prüfung Gleichheitsrecht
+
+## Weiterführende Studienliteratur
+
+- [[OpenRewi Grundrechte
+  Fallbuch]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch)
+
+- [Björn P. Ebert, Grundwissen: Verfassungsbeschwerde, ZJS 2015,
+  S. 485]{.underline}--491
+
+- Oliver Klein/Christoph Sennekamp, Aktuelle Zulässigkeitsprobleme der
+  Verfassungsbeschwerde, NJW 2007, S. 945--956
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Prüfungspunkte der **Zulässigkeit** der Verfassungsbeschwerde
+  sind: Zuständigkeit des BVerfG, Beschwerdefähigkeit, Prozessfähigkeit,
+  Beschwerdegegenstand, Beschwerdebefugnis, Rechtswegerschöpfung und
+  Subsidiarität sowie Form und Frist.
+
+<!-- -->
+
+- Bei der *Beschwerdefähigkeit* ist zu prüfen, ob die beschwerdeführende
+  Person Trägerin von Grundrechten und grundrechtsgleichen Rechten sein
+  kann.
+
+- Bei dem *Beschwerdegegenstand* ist zu begutachten, ob ein Akt der
+  öffentlichen Gewalt vorliegt. Dies kann ein Handeln oder Unterlassen
+  sowohl der Exekutive, der Judikative als auch der Legislative sein.
+
+- Im Rahmen der *Beschwerdebefugnis* ist zu prüfen, ob die
+  beschwerdeführende Person die Möglichkeit der Grundrechtsverletzung
+  behaupten kann (besondere Aufmerksamkeit ist Ausländer:innen sowie
+  juristischen Personen zu widmen) und sie selbst (eigene
+  Grundrechtsverletzung), unmittelbar (kein weiterer Vollziehungsakt
+  notwendig) oder gegenwärtig (schon oder noch) betroffen ist.
+
+- Die Verfassungsbeschwerde ist darüber hinaus nur zulässig, wenn der
+  *Rechtsweg* erschöpft wurde. Außerdem darf der Grundsatz der
+  *Subsidiarität* der Zulässigkeit der Verfassungsbeschwerde nicht
+  entgegenstehen. Dies ist der Fall, wenn der beschwerdeführenden Person
+  keine weiteren Möglichkeiten zur Verfügung stehen, den Akt der
+  öffentlichen Gewalt zumutbar anderweitig anzugreifen.
+
+- Im Rahmen der **Begründetheit** der Verfassungsbeschwerde ist zu
+  differenzieren, ob Freiheits- oder Gleichheitsrechte zu prüfen sind.
+  Die Freiheitsrechte können dabei als Abwehrrechte oder als
+  Schutzpflicht relevant werden. Darüber hinaus richtet sich der Aufbau
+  danach, ob sich die Verfassungsbeschwerde gegen eine gerichtliche
+  Entscheidung (Urteilsverfassungsbeschwerde) oder einen Rechtssatz
+  (Rechtssatzverfassungsbeschwerde) richtet.
+
+# § 11 Einstweiliger Rechtsschutz 
+
+**Autorin:** Louisa Linke
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung);
+> [[Grundrechtsberechtigung
+> Allgemein]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung);
+> [[Grundrechtsberechtigung Juristischer
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen);
+> [[Grundrechtsbindung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung);
+> [[Die Charta-Rechte in der Rechtsprechung des
+> BVerfG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht)
+>
+> **Lernziel:** Prüfungsvoraussetzungen des einstweiligen Rechtsschutzes
+> vor dem BVerfG verstehen
+
+Die durchschnittliche Verfahrensdauer von Verfassungsbeschwerden beläuft
+sich in 80 Prozent der Verfahren auf ein Jahr, in zehn Prozent der
+Verfahren auf zwei Jahre und zehn Prozent der Verfahren sind drei Jahre
+und länger anhängig.[^102] Aufgrund der Länge der Verfahren drohen
+**irreversible** Zustände im Einzelfall, also der Einritt nicht
+rückgängig zu machender Folgen vor dem Ergehen einer Entscheidung in der
+Hauptsache (Verfassungsbeschwerde). Dies soll durch den Erlass einer
+einstweiligen Anordnung verhindert werden. Der einstweilige Rechtsschutz
+vor dem BVerfG hat dabei zwei Funktionen: die Sicherungsfunktion und die
+Befriedungsfunktion. So soll die Schaffung vollendeter Tatsachen
+verhindert werden, wodurch die Wirksamkeit und Durchsetzbarkeit der
+später im Hauptsacheverfahren ergehenden Entscheidung gesichert werden
+soll.[^103] Die Befriedungsfunktion ist in der bis zum Ergehen der
+Hauptsachentscheidung verbindlichen und abschließenden Regelung zu
+sehen.[^104]
+
+**Klausurtaktik**
+
+Die meisten Klausursachverhalte werden allein die Prüfung einer
+Verfassungsbeschwerde zum Gegenstand haben. Dennoch ist es **nicht
+unwahrscheinlich**, dass die Prüfung der Erfolgsaussichten eines
+Antrages auf einstweiligen Rechtsschutz als Ergänzung einbezogen wird,
+um die Schwierigkeit des Falles zu erhöhen. Angesichts der zahlreichen
+Anträge im einstweiligen Rechtsschutz im Zuge der Corona-Pandemie ist es
+umso wahrscheinlicher, dass die Studierenden mit der Thematik des
+einstweiligen Rechtsschutzes in der Klausur konfrontiert werden.
+
+Siehe für die Fallbearbeitung beispielsweise [[Fall 9 aus dem OpenRewi
+Grundrechte
+Fallbuch]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_9_Lösung#Abwandlung).
+
+## A. Zulässigkeit
+
+**Klausurtaktik**
+
+Die im Rahmen der Zulässigkeit zu prüfenden Punkte weichen je nach
+Ersteller:in der Lösungsskizze deutlich voneinander ab. Ein
+einheitliches Prüfungsschema hat sich noch nicht entwickelt. Geprüft
+wird beispielsweise manchmal auch die Prozessfähigkeit oder, dass es an
+einer evidenten Unzulässigkeit des Hauptsacheverfahrens (mitunter im
+Rechtsschutzbedürfnis oder als gesonderter Prüfungspunkt angesprochen)
+fehlt. Hingegen wird zum Teil auf die Antragsbefugnis verzichtet. Die
+folgenden Ausführungen sind daher nur als ein **Vorschlag** zu
+verstehen.
+
+> **Formulierungsbeispiel Obersatz**\
+> „Der Antrag auf einstweiligen Rechtsschutz ist zulässig, wenn alle
+> Sachentscheidungsvoraussetzungen vorliegen."
+
+### I. Zuständigkeit
+
+Für den Erlass einer einstweiligen Anordnung ist das BVerfG gemäß
+§ 32 I BVerfGG zuständig.
+
+### II. Statthaftigkeit
+
+§ 32 I BVerfGG setzt einen „**Streitfall"** für den Erlass einer
+einstweiligen Anordnung voraus. Ein solcher Streitfall liegt vor, wenn
+ein Hauptsacheverfahren anhängig oder zumindest möglich ist.[^105] Der
+einstweilige Rechtsschutz ist demnach akzessorisch zum
+Hauptsacheverfahren, welches den Streitfall bildet. Dabei ist der
+einstweilige Rechtsschutz grundsätzlich innerhalb aller Verfahrensarten
+vor dem BVerfG denkbar.
+
+**Weiterführendes Wissen**
+
+Eine Ausnahme bildet Art. 93 I Nr. 4c GG, siehe dazu § 96a III BVerfGG.
+
+Ein **isolierter Antrag auf Erlass einer einstweiligen Anordnung** ist
+möglich. Dabei muss es der den Antrag stellenden Person aber noch
+möglich sein, einen zulässigen Antrag in der Hauptsache zu stellen.
+
+### III. Antragsberechtigung
+
+Die Antragsberechtigung richtet sich nach dem Hauptsacheverfahren.
+Entscheidend ist, ob die antragstellende Person des einstweiligen
+Rechtsschutzverfahrens im Hauptsacheverfahren als Beteiligte:r
+(antragstellende Person, Antragsgegner:in oder sonstige beteiligte
+Person, siehe dazu zum Beispiel §§ 36 oder 90 I BVerfGG) anzusehen
+ist.[^106] Ist im Hauptsacheverfahren eine Verfassungsbeschwerde
+anhängig oder diese möglich, ist für die Antragsberechtigung im
+einstweiligen Rechtsschutz zu prüfen, ob die antragstellende Person im
+Hauptsacheverfahren
+[[beschwerdefähig]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:II._Beschwerdefähigkeit)
+wäre.
+
+Sofern bereits ein Hauptsacheverfahren vor dem BVerfG anhängig ist, ist
+das BVerfG auch dazu ermächtigt, eine einstweilige Anordnung von Amts
+wegen, also ohne das Vorliegen eines Antrages, zu erlassen.[^107]
+
+### IV. Antragsbefugnis
+
+Das BVerfG kann gemäß § 32 I BVerfGG eine einstweilige Anordnung zur
+Abwehr schwerer Nachteile, zur Verhinderung drohender Gewalt oder aus
+einem anderen wichtigen Grund zum gemeinen Wohl erlassen, sofern dies
+dringend geboten ist. Klausurrelevant wird dabei am ehesten eine Abwehr
+schwerer Nachteile sein, wobei auch das gemeine Wohl (also das
+Allgemeinwohl) in Betracht kommt.[^108] Demnach ist eine Antragsbefugnis
+gegeben, wenn es möglich erscheint, dass der antragstellenden Person
+oder der Allgemeinheit ein schwerer Nachteil droht.[^109]
+
+**Klausurtaktik**
+
+Zum Teil wird hier bereits ein Anordnungsgrund geprüft. Dieser verlangt,
+dass die einstweilige Anordnung zur Abwehr eines schweren Nachteils
+dringend geboten ist, vergleiche § 32 I BVerfGG. Nach dem vorliegenden
+Aufbauvorschlag wird diese Thematik erst in der Begründetheit
+relevant.[^110]
+
+### V. Keine Vorwegnahme der Hauptsache
+
+Unzulässig sind Anträge, die auf eine endgültige Sachentscheidung
+abzielen. Denn mit der einstweiligen Anordnung soll ein Zustand allein
+vorläufig geregelt werden, nicht aber die Hauptsache
+vorentschieden.[^111] **Ausnahmen** von diesem Grundsatz sind aber im
+Interesse eines effektiven Rechtsschutzes möglich, wenn eine
+Entscheidung in der Hauptsache möglicherweise *zu spät* käme **und** der
+antragstellenden Person *kein ausreichender Rechtsschutz* auch auf
+andere Weise gewährt werden kann[^112] oder ihr ein schwerer, nicht
+wiedergutzumachender *Nachteil* entstünde.[^113]
+
+> **Beispiel:** Im Zuge der Corona-Pandemie wurden verschiedene
+> Versammlungen angemeldet, die jedoch mit einem Verweis auf den
+> Infektionsschutz verboten wurden. Ist nach erfolglosem Durchlaufen des
+> Instanzenzuges angesichts des bald anstehenden Termins der geplanten
+> Versammlung eine rechtzeitige Entscheidung des BVerfG im
+> Hauptsacheverfahren nicht zu erwarten, kann ausnahmsweise eine
+> einstweilige Anordnung erfolgen, die die Hauptsache vorwegnimmt.[^114]
+
+**Klausurtaktik**
+
+Die Vorwegnahme der Hauptsache wird mitunter im Rahmen des
+Rechtsschutzbedürfnisses oder der Subsidiarität geprüft.
+
+### VI. Subsidiarität des einstweiligen Rechtsschutzes
+
+Der Grundsatz der Subsidiarität findet auch im einstweiligen
+Rechtsschutz Anwendung. Voraussetzung einer Anordnung ist demnach unter
+anderem, dass die antragstellende Person ihre gefährdete Rechtsposition
+nicht auf einem anderen Weg sichern kann.[^115] Entscheidend kann dabei
+sein, ob sie bereits im fachgerichtlichen Verfahren erfolglos einen
+Antrag auf einstweiligen Rechtsschutz gestellt hat.[^116]
+
+Von dem Erfordernis der Subsidiarität kann unter den Voraussetzungen des
+§ 90 II 2 HS 2 BVerfGG abgewichen werden.[^117]
+
+### VII. Rechtsschutzbedürfnis
+
+Im Zeitpunkt der Entscheidung des BVerfG muss ein allgemeines
+Rechtsschutzbedürfnis bestehen. Liegen die übrigen
+Zulässigkeitsvoraussetzungen vor, so wird dies bereits indiziert.[^118]
+Das Rechtsschutzbedürfnis kann aber fehlen, wenn etwa zu erwarten ist,
+dass das BVerfG rechtzeitig in dem Hauptsacheverfahren
+entscheidet,[^119] die beantragte Maßnahme nicht vollzogen werden
+kann[^120] oder der antragstellenden Person eigene Maßnahmen möglich
+sind, durch die sie ihr beantragtes Ziel erreichen kann[^121] oder die
+beantragte Maßnahme nicht mehr geboten ist[^122].
+
+### VIII. Form und Frist
+
+Der Antrag muss schriftlich beim BVerfG eingehen (vergleiche
+§ 23 I 1 BVerfGG); er ist zu begründen (vergleiche § 23 I 2 HS 1
+BVerfGG). Eine Frist für den Antrag auf Erlass einer einstweiligen
+Anordnung sieht das BVerfGG nicht vor.
+
+## B. Begründetheit
+
+> **Formulierungsbeispiel Obersatz**\
+> „Der Antrag auf einstweiligen Rechtsschutz müsste auch begründet
+> sein."
+
+Der Antrag auf einstweiligen Rechtsschutz ist nach § 32 I BVerfGG
+begründet, wenn dies zur Abwehr schwerer Nachteile, zur Verhinderung
+drohender Gewalt oder aus einem anderen wichtigen Grund zum gemeinen
+Wohl dringend geboten ist. Abweichend von der Formulierung „kann" in
+§ 32 BVerfGG muss das BVerfG unter diesen Voraussetzungen eine
+einstweilige Anordnung erlassen.[^123]
+
+**Klausurtaktik**
+
+Vor der eigentlichen Prüfung der Begründetheit des Antrages kann ein
+Gliederungspunkt eingefügt werden , der sich mit dem Prüfungsmaßstab des
+BVerfG auseinandersetzt. Dieser kann entsprechend mit Prüfungsmaßstab
+oder Prüfungsumfang überschrieben werden. Außerdem können die
+Überschriften auch anders gewählt werden mit der Folge, dass ein anderer
+Aufbau der Begründetheitsprüfung vorzunehmen ist. So kann 1. auch
+allgemeiner als Erfolgsaussichten in der Hauptsache tituliert werden,
+sodass die summarische Prüfung der Erfolgsaussichten in besonderen
+Ausnahmefällen bereits dort zu prüfen wäre. Um der korrigierenden Person
+in der Klausur aber aufzuzeigen, dass die besondere Prüfung der
+Begründetheit (Folgenabwägung) grundsätzlich bekannt ist, ist der hier
+vorgeschlagene Aufbau empfehlenswert.
+
+Auch wenn der Wortlaut des § 32 I BVerfGG besagt, dass das BVerfG einen
+Zustand durch die einstweilige Anordnung vorläufig regeln kann, wenn
+dies zur Abwehr schwerer Nachteile, zur Verhinderung drohender Gewalt
+oder aus einem anderen wichtigen Grund zum gemeinen Wohl *dringend
+geboten* ist, wird die **Dringlichkeit** zumeist nicht gesondert
+geprüft, denn sie wird durch die Nachteile bereits indiziert.[^124]
+
+### I. Offensichtliche Unzulässigkeit oder Unbegründetheit der Hauptsache
+
+Zunächst ist zu prüfen, ob die Verfassungsbeschwerde in der Hauptsache
+**offensichtlich unzulässig**[^125] **oder unbegründet** ist. Ist dies
+der Fall, ist der Antrag im einstweiligen Rechtsschutz unbegründet. Denn
+ein solcher Antrag erfüllt keine Sicherungsfunktion. Der Begriff der
+**Offensichtlichkeit** verlangt in Bezug auf eine Unzulässigkeit
+beziehungsweise Unbegründetheit, dass kein Gesichtspunkt denkbar ist,
+bei der die Verfassungsbeschwerde erfolgversprechend wäre.[^126]
+
+Ist dagegen die Verfassungsbeschwerde **offensichtlich zulässig und
+begründet**, dann ist der Antrag im einstweiligen Rechtsschutz
+begründet. Fehlt es an dieser Offensichtlichkeit, nimmt das BVerfG in
+einem nächsten Schritt eine Folgenabwägung vor.
+
+> **Beispiel:** Im Zuge der Corona-Pandemie beschloss der Bundestag 2021
+> eine Änderung des Infektionsschutzgesetzes (IfSG), die unter dem
+> Begriff „Bundesnotbremse" besondere mediale Aufmerksamkeit erfuhr.
+> Darin fanden sich unter anderem Regelungen zu nächtlichen
+> Ausgangsbeschränkungen. Eilanträge gegen diese Regelungen lehnte das
+> BVerfG ab. Es hielt die Verfassungsbeschwerden im Hauptsacheverfahren
+> weder für offensichtlich unzulässig noch für offensichtlich
+> unbegründet. Insbesondere erachtete es das BVerfG als offen, ob das
+> Gesetzgebungsverfahren ordnungsgemäß durchgeführt und die
+> Verhältnismäßigkeit gewahrt wurde. Daher prüfte es im zweiten Schritt
+> die Folgenabwägung.[^127]
+
+### II. Folgenabwägung (Doppelhypothese)
+
+Ist der Ausgang des Verfahrens offen, so führt das BVerfG eine
+**Folgenabwägung** im Wege der **Doppelhypothese** durch. Die
+Erfolgsaussichten in der Hauptsache sind dabei nicht zu berücksichtigen,
+entscheidend sind die drohenden Nachteile. Verschiedene Nachteile sind
+miteinander abzuwägen: Auf der einen Seite stehen die Nachteile, die
+eintreten würden, würde die einstweilige Anordnung nicht erlassen, aber
+der Antrag in der Hauptsache hätte Erfolg. Auf der anderen Seite stehen
+die Nachteile, die entstehen würden, würde das BVerfG die begehrte
+Anordnung erlassen, aber das Hauptsacheverfahren würde letztlich
+erfolglos bleiben.[^128] Relevant werden dabei die Nachteile nicht nur
+der Verfahrensbeteiligten, sondern aller Betroffenen.[^129] Sind die
+Nachteile als gleich schwer zu qualifizieren, kann eine einstweilige
+Anordnung nicht ergehen.[^130] Wie der Wortlaut des § 23 BVerfGG nahe
+legt, müssen die Nachteile, die drohen, als „schwerer Nachteil",
+„drohende Gewalt" oder „ein anderer wichtiger Grund" qualifiziert werden
+können.[^131]
+
+> **Beispiel:** In den einstweiligen Rechtsschutzverfahren gegen das
+> Infektionsschutzgesetzes ergab die Folgenabwägung, dass die Nachteile,
+> die entstehen würden, wenn die einstweilige Anordnung versagt wird --
+> weiterhin bestehende Beschränkungen der privaten Lebensgestaltung, die
+> auch nicht im Nachhinein kompensiert werden können -- , die
+> Verfassungsbeschwerde aber Erfolg hätte, die Nachteile nicht
+> überwiegen, die entstehen würden, wenn die Anordnung erlassen wird,
+> die Verfassungsbeschwerde aber kein Erfolg hätte -- Einschränkung der
+> dem Gesetzgeber zur Verfügung stehenden Mittel zur
+> Infektionsbekämpfung .[^132]
+
+Allgemein wendet das BVerfG einen strengen Maßstab an.[^133] Wird die
+einstweilige Außer-Kraft-Setzung eines Gesetzes begehrt, ist der Maßstab
+sogar noch strenger: Die Nachteile müssen deutlich überwiegen,[^134]
+zudem müssen die Gründe ein besonderes Gewicht aufweisen.[^135] Denn der
+Erlass einer einstweiligen Anordnung greift bedeutend in die
+Gestaltungsfreiheit des Gesetzgebers ein.
+
+> **Beispiel:** Erfolglos blieb beispielsweise ein Antrag auf Erlass
+> einer einstweiligen Anordnung gegen das In-Kraft-Treten des Gesetzes
+> zur Beendigung der Diskriminierung gleichgeschlechtlicher
+> Gemeinschaften: Lebenspartnerschaften vom 16.2.2001.[^136] Das BVerfG
+> entschied, dass die Nachteile bei Erlass der einstweiligen Anordnung
+> deutlich überwiegen würden. Denn es käme zu einem unwiderruflichen
+> Rechtsverlust im Rahmen der privaten Lebensgestaltung bei den durch
+> das Gesetz begünstigten Personen. Dabei ist zu berücksichtigen, dass
+> der Gesetzgeber mit dem Gesetz Diskriminierungen abbauen und die
+> Begünstigten bei einer Entfaltung ihrer Persönlichkeit unterstützen
+> wollte, weshalb die Nachteile besonders schwer wiegen würden.[^137]
+
+### III. Ausnahme von der Folgenabwägung: Summarische Prüfung der Erfolgsaussichten der Hauptsache
+
+Von dieser Folgenabwägung sieht das BVerfG in Ausnahmefällen ab und
+prüft summarisch die Erfolgsaussichten in der Hauptsache. Dies ist dann
+der Fall, wenn mit dem Erlass der einstweiligen Anordnung eine
+Vorwegnahme der Hauptsache vorliegen würde oder nur in diesem Falle ein
+effektiver Rechtsschutz gewährt werden kann.[^138] Ist die Hauptsache,
+also im Klausursachverhalt zumeist die Verfassungsbeschwerde, im Rahmen
+der summarischen Prüfung als zulässig und begründet anzusehen, so ergibt
+dies einen schweren Nachteil beziehungsweise, kann dies ein wichtiger
+Grund zum gemeinen Wohl darstellen, der den Erlass einer einstweiligen
+Anordnung begründet.
+
+> **Beispiel:** Die antragstellende Person meldete eine Versammlung
+> (Protestcamp) beginnend am 1.9.2020 an. Gegen die daraufhin erlassenen
+> Auflagen wendete sie sich zum Teil erfolglos im einstweiligen
+> Rechtsschutz. Das BVerfG führte bei seiner Begründung im
+> September 2020 aus, dass es bei seiner Entscheidung die erkennbaren
+> Erfolgsaussichten der Verfassungsbeschwerde im Hauptsacheverfahren zu
+> beachten hat, sobald ein Abwarten den Grundrechtsschutz mit hoher
+> Wahrscheinlichkeit vereitelte. Vorliegend würde ein Abwarten bis zum
+> Abschluss des Verfassungsbeschwerdeverfahrens beziehungsweise des
+> verwaltungsgerichtlichen Hauptsacheverfahrens ein effektiven (also
+> insbesondere rechtzeitigen) fachgerichtlichen Rechtsschutz gegen die
+> Auflagen mit hoher Wahrscheinlichkeit infolge Zeitablaufs
+> vereiteln.[^139]
+
+## C. Entscheidung des BVerfG
+
+Die Entscheidung des BVerfG kann bei erfolgreichen Anträgen angesichts
+der denkbaren Regelungsgegenstände und der notwendigen Vorgaben durch
+das BVerfG vielfältig ausgestaltet sein.
+
+> **Beispiel:** So kann der Tenor bestimmen, dass ein Gesetz bis zur
+> Entscheidung des BVerfG, längstens für die Dauer von sechs Monaten,
+> einstweilen außer Kraft gesetzt wird.[^140] Ebenso kann der Tenor
+> Auflagen zur Durchführung einer Versammlung enthalten.[^141]
+
+Gemäß § 32 VI 1 BVerfGG tritt die einstweilige Anordnung nach sechs
+Monaten außer Kraft. Oftmals werden die einstweiligen Anordnungen auch
+befristet bis zum Zeitpunkt der Entscheidung in der Hauptsache. Gemäß
+§ 32 VI 2 BVerfGG kann eine einstweilige Anordnung auch wiederholt
+werden.
+
+## D. Aufbauschema
+
+**Einstweiliger Rechtsschutz**
+
+**A. Zulässigkeit**
+
+**I. Zuständigkeit BVerfG, § 32 I BVerfGG**
+
+**II. Statthaftigkeit**
+
+- „Streitfall" → Hauptsacheverfahren, welches anhängig oder zumindest
+  möglich ist
+
+**III. Antragsberechtigung**
+
+- richtet sich nach dem Hauptsacheverfahren: beteiligte Person im
+  Hauptsacheverfahren → antragstellende Person im Hauptsacheverfahren
+  beschwerdefähig?
+
+**IV. Antragsbefugnis, § 32 I BVerfGG**
+
+- wenn es möglich erscheint, dass der antragstellenden Person oder der
+  Allgemeinheit ein schwerer Nachteil droht
+
+**V. Keine Vorwegnahme der Hauptsache**
+
+- unzulässig sind Anträge, die auf eine endgültige Sachentscheidung
+  abzielen
+
+- Ausnahmen: Entscheidung in der Hauptsache käme möglicherweise zu spät
+  und der antragstellenden Person kann kein ausreichender Rechtsschutz
+  auf andere Weise gewährt werden oder ihr entstünde ein schwerer, nicht
+  wiedergutzumachender Nachteil
+
+**VI. Subsidiarität des einstweiligen Rechtsschutzes**
+
+- gefährdete Rechtsposition kann nicht auf einem anderen Weg gesichert
+  werden
+
+- Ausnahmen: § 90 II 2 HS 2 BVerfGG
+
+**VII. Rechtschutzbedürfnis**
+
+- indiziert, wenn die übrigen Zulässigkeitsvoraussetzungen vorliegen
+
+- fehlt insbesondere, wenn rechtzeitige Entscheidung des BVerfG im
+  Hauptsacheverfahren zu erwarten ist, die beantragte Maßnahme nicht
+  vollzogen werden kann oder der antragstellenden Person eigene
+  Maßnahmen möglich sind, durch die sie ihr beantragtes Ziel erreichen
+  kann beziehungsweise die beantragte Maßnahme nicht mehr geboten ist
+
+**VIII. Form und Frist**
+
+*1. Form*
+
+- Formerfordernis, § 23 I 1 BVerfGG: schriftlich
+
+- Begründungserfordernis, § 23 I 2 HS 2 BVerfGG
+
+*2. Frist*
+
+- keine Frist gesetzlich vorgesehen
+
+**B. Begründetheit**
+
+**I. Offensichtliche Unzulässigkeit oder Unbegründetheit der Hauptsache
+(bzw. offensichtliche Zulässigkeit und Begründetheit der Hauptsache)**
+
+- Offensichtlichkeit: verlangt in Bezug auf eine Unzulässigkeit bzw.
+  Unbegründetheit, dass kein Gesichtspunkt ersichtlich ist, der die
+  Verfassungsbeschwerde als Erfolg versprechend erscheinen lässt
+
+**II. Folgenabwägung (Doppelhypothese)**
+
+- Abwägen:
+
+  - 1. Nachteile, die eintreten würden, würde die einstweilige Anordnung
+    nicht erlassen, aber der Antrag in der Hauptsache Erfolg hätte
+
+  - 2. Nachteile, die entstehen würden, würde die begehrte Anordnung
+    erlassen, aber das Hauptsacheverfahren letztlich erfolglos wäre
+
+- relevant sind Nachteile aller Betroffenen (nicht nur der
+  Verfahrensbeteiligten)
+
+**III. Ausnahme von der Folgenabwägung: Summarische Prüfung der
+Erfolgsaussichten der Hauptsache**
+
+- Fallgruppen: Vorwegnahme der Hauptsache, effektiver Rechtsschutz kann
+  nicht auf anderem Wege gewährleistet werden
+
+- summarische Prüfung der Erfolgsaussichten in der Hauptsache nach
+  üblichem Schema
+
+## Weiterführende Studienliteratur
+
+- Carsten Bäcker, Die einstweilige Anordnung im Verfassungsprozessrecht,
+  JuS 2013, S. 119--124
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Prüfungspunkte im Rahmen der **Zulässigkeit** der einstweiligen
+  Anordnung sind Zuständigkeit, Statthaftigkeit, Antragsberechtigung,
+  Antragsbefugnis, Keine Vorwegnahme der Hauptsache, Subsidiarität des
+  einstweiligen Rechtsschutzes, Rechtsschutzbedürfnis und Form sowie
+  Frist.
+
+- Im Rahmen der **Begründetheit** ist zunächst prüfen, ob die
+  Verfassungsbeschwerde in der Hauptsache *offensichtlich unzulässig
+  oder unbegründet* ist. Ist dies nicht der Fall findet eine
+  *Folgenabwägung* (Doppelhypothese) statt. Dabei sind die Nachteile,
+  die eintreten würden, würde die einstweilige Anordnung nicht erlassen,
+  aber der Antrag in der Hauptsache Erfolg hätte, mit den Nachteilen
+  abzuwägen, die entstehen würden, würde das BVerfG die begehrte
+  Anordnung erlassen, aber das Hauptsacheverfahren letztlich erfolglos
+  bleiben würde. Abweichend davon findet eine *summarische Prüfung der
+  Erfolgsaussichten* der Hauptsache statt, wenn mit dem Erlass der
+  einstweiligen Anordnung eine Vorwegnahme der Hauptsache vorliegen
+  würde oder nur in diesem Falle ein effektiver Rechtsschutz gewährt
+  werden kann.
+
+[^1]: [[BVerfG, Urt. v. 14.7.1998, Az.: 1 BvR 1640/97, Rn. 112
+    m.w.N.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1998/07/rs19980714_1bvr164097.html#abs112) ]{.underline}= BeckRS 1998,
+    21931.
+
+[^2]: [[BVerfG, Jahresstatistik, Verfahrenserledigungen von
+    Verfassungsbeschwerden
+    2015-2019]{.underline}](https://www.bundesverfassungsgericht.de/DE/Verfahren/Jahresstatistiken/2019/gb2019/A-IV-1.pdf?__blob=publicationFile&v=2);
+    [[BVerfG, Verfahrenseingänge seit 7. September 1951,
+    S. 3.]{.underline}](https://www.bundesverfassungsgericht.de/DE/Verfahren/Jahresstatistiken/2019/gb2019/A-I-2.pdf?__blob=publicationFile&v=14)
+
+[^3]: Siehe beispielsweise Schlaich/Korioth, Das
+    Bundesverfassungsgericht, 11. Aufl. 2018, Rn. 206; Manssen,
+    Staatsrecht II, 17. Aufl. 2020, Rn. 912; Grünewald, in: BeckOK
+    BVerfGG, 11. Ed. 1.7.2021, § 90 BVerfGG Rn. 16 f.; Bethge,
+    in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 131.
+
+[^4]: Der Tod ist in Einklang mit § 3 II Nr. 2 Transplantationsgesetz
+    anzunehmen, mit dem endgültigen, nicht behebbaren Ausfall der
+    Gesamtfunktion des Großhirns, des Kleinhirns und des Hirnstamms, was
+    nach Verfahrensregeln festzustellen ist.
+
+[^5]: [[BVerfG, Urt. v. 25.2.1975, Az.: 1 BvF 6/74, Rn.
+    165]{.underline}](https://www.servat.unibe.ch/dfr/bv039001.html#Rn165) = NJW 1975,
+    573 (575).
+
+[^6]: Bethge, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 130 m.w.N.
+
+[^7]: Bethge, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 130 m.w.N.
+
+[^8]: [[BVerfG, Urt. v. 28.5.1993, Az.: 2 BvF 2/90,
+    Rn. 151]{.underline}](https://www.servat.unibe.ch/dfr/bv088203.html#Rn151) = NJW 1993,
+    1751 (1753).
+
+[^9]: [[BVerfG, Beschl. v. 19.12.2007, Az.: 1 BvR 1533/07, Rn. 7
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/12/rk20071219_1bvr153307.html#abs7) = NVwZ 2008,
+    549 (550).
+
+[^10]: [[BVerfG, BVerfG, Beschl. v. 19.12.2007, Az.: 1 BvR 1533/07,
+    Rn. 7
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/12/rk20071219_1bvr153307.html#abs7) = NVwZ 2008,
+    549 (550).
+
+[^11]: Siehe beispielsweise Schlaich/Korioth, Das
+    Bundesverfassungsgericht, 11. Aufl. 2018, Rn. 206; Grünewald,
+    in: BeckOK BVerfGG, 11. Ed. 1.7.2021, § 90 BVerfGG Rn. 23 ff.;
+    Bethge, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 132 ff.
+
+[^12]: Siehe beispielsweise Kingreen/Poscher, Grundrechte
+    Staatsrecht II, 36. Aufl. 2020, Rn. 1291; [[Ebert, ZJS 2015,
+    485 f.]{.underline}](http://www.zjs-online.com/dat/artikel/2015_5_940.pdf)
+
+[^13]: Ein Sterbehilfeverein mit Sitz in der Schweiz kann sich nicht auf
+    die materiellen Grundrechte berufen, siehe [[BVerfG, Urt.
+    v. 26.2.2020, Az.: 2 BvR 2347/15, Rn. 185
+    m.w.N.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/02/rs20200226_2bvr234715.html#abs185) ]{.underline}= BeckRS 2020,
+    2216; [[BVerfG, Beschl. v. 27.4.2010 Az.: 2 BvR 1848/07, Rn. 11
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/04/rk20100427_2bvr184807.html#abs11) = GRUR 2010,
+    1031 (1031).
+
+[^14]: [[BVerfG, Beschl. v. 16.6.2016, Az.: 1 BvR 2509/15, Rn. 10
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/06/rk20160616_1bvr250915.html#abs10) = NZA-RR 2016,
+    495 (495).
+
+[^15]: [[BVerfG, Beschl. v. 16.6.2016, Az.: 1 BvR 2509/15,
+    Rn. 10]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/06/rk20160616_1bvr250915.html#abs10) = NZA-RR 2016,
+    495 (495).
+
+[^16]: [[BVerfG, Beschl. v. 26.5.1970, Az.: 1 BvR 345/69,
+    Rn. 54]{.underline}](https://www.servat.unibe.ch/dfr/bv028243.html#Rn054) = BeckRS 9998,
+    109338.
+
+[^17]: [[BVerfG, Beschl. v. 16.6.2016, Az.: 1 BvR 2509/15,
+    Rn. 54]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/06/rk20160616_1bvr250915.html#abs10) =BeckRS 2016,
+    48238.
+
+[^18]: [Ebert, ZJS 2015, 485
+    (486 m.w.N.)](http://www.zjs-online.com/dat/artikel/2015_5_940.pdf).
+
+[^19]: Zu beachten ist insbesondere auch, ob ein gemeinschaftliches
+    Sorgerecht besteht. Ist dies der Fall, müssen beide Elternteile das
+    Kind vertreten, [[BVerfG, Beschl. v. 20.11.2019, Az.: 1 BvR 1734/19,
+    Rn. 2](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rk20191120_1bvr173419.html#abs2) ]{.underline}= BeckRS 2019,
+    30707.
+
+[^20]: Siehe zu diesen und weiteren Beispielen m.w.N. Bethge,
+    in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 184 ff.
+
+[^21]: Siehe zu diesen und weiteren Beispielen m.w.N. Bethge,
+    in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 220 f.; siehe insbesondere auch [[BVerfG, Beschl. v. 24.3.2021,
+    Az.: 1 BvR 2656/18,
+    Rn. 95]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html#abs95) = BeckRS 2021,
+    8946; siehe auch [[Gerhardt, Probleme des gesetzgeberischen
+    Unterlassens in der Rechtsprechung des Bundesverfassungsgerichts,
+    2007,
+    17.]{.underline}](https://www.confeuconstco.org/reports/rep-xiv/report_Germany_de.pdf)
+
+[^22]: [[BVerfG, Beschl. v. 15.4.1980, Az.: 2 BvR 842/77,
+    Rn. 34 f.]{.underline}](https://www.servat.unibe.ch/dfr/bv054053.html#Rn034) = BeckRS 9998,
+    104502.
+
+[^23]: Bethge, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 183.
+
+[^24]: Die Verfassungsbeschwerde gegen eine Entscheidung der unteren
+    Instanz ist dann unzulässig, siehe [[BVerfG, Beschl. v. 27.12.2006,
+    Az.: 2 BvR 1895/05,
+    Rn. 19]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2006/12/rk20061227_2bvr189505.html#abs19) = BeckRS 2006,
+    18575.
+
+[^25]: Siehe zu diesen Ausführungen [[BVerfG, Beschl. v. 26.5.2020,
+    Az.:]{.underline} [2 BvR 43/16,
+    Rn. 89]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200505_2bvr085915.html#abs89) = BeckRS 2020,
+    11538.
+
+[^26]: [[BVerfG, Beschl. v. 26.5.2020, Az.: 2 BvR 43/16,
+    Rn. 89]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200505_2bvr085915.html#abs89) = BeckRS 2020,
+    11538.
+
+[^27]: [[BVerfG, Beschl. v. 13.4.2010, Az.: 1 BvR 216/07,
+    Rn. 35]{.underline}](https://www.servat.unibe.ch/dfr/bv126001.html#Rn035) = BeckRS 2010,
+    51005.
+
+[^28]: Die Popularklage kann von jedermann erhoben werden, ohne dass er
+    oder sie unmittelbar betroffen ist.
+
+[^29]: [[BVerfG, Urt. v. 6.12.2016, Az.: 1 BvR 2821/11, Rn. 207
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/12/rs20161206_1bvr282111.html#abs207) = NJW 2017,
+    217 (220).
+
+[^30]: Siehe zur Urteilsverfassungsbeschwerde etwa [[BVerfG, Beschl.
+    v. 15.7.2015, Az.: 2 BvR 2292/13, Rn. 55
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/07/rs20150715_2bvr229213.html#abs55) = BeckRS 2015,
+    51305.
+
+[^31]: [[BVerfG, Urt. v. 23.6.2009, Az.: 1 BvR 2858/07, Rn. 119 f.
+    m.w.N.]{.underline}](https://www.servat.unibe.ch/dfr/bv125039.html#Rn119) = BeckRS 2009,
+    41838.
+
+[^32]: [[BVerfG, Beschl. v. 8.11.2016, Az.: 1 BvR 3237/13,
+    Rn. 24]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/11/rk20161108_1bvr323713.html#abs24) = BeckRS 2009,
+    41838.
+
+[^33]: [[BVerfG, Beschl. v. 27.4.2010, Az.: 2 BvR 1848/07, Rn. 11
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/04/rk20100427_2bvr184807.html#abs11) = GRUR 2010,
+    1031 (1031).
+
+[^34]: [[BVerfG, Beschl. v. 9.1 2007, Az.: 1 BvR 1949/05, Rn. 13
+    m.w.N.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/01/rk20070109_1bvr194905.html#abs13) ]{.underline}= NVwZ 2007,
+    1420 (1420).
+
+[^35]: [[BVerfG, Beschl. v. 16.12.2014, Az.: 1 BvR 2142/11, Rn. 55
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2014/12/rs20141216_1bvr214211.html#abs55) = NVwZ 2015,
+    510 (511).
+
+[^36]: [[BVerfG, Urt. v. 17.6.2004, Az.: 2 BvR 383/03, Rn. 223
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rs20040617_2bvr038303.html#abs223) = NJW 2005,
+    126 (131).
+
+[^37]: [[BVerfG, Beschl. v. 26.6.1979, Az.: 1 BvR 290/79, Rn. 18 f.
+    m.w.N.]{.underline}](https://www.servat.unibe.ch/dfr/bv051369.html#Rn018) = VerwRspr 1980,
+    298.
+
+[^38]: [[BVerfG, Urt. v. 26.2.2020, Az.: 2 BvR 234/15,
+    Rn. 195 f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/02/rs20200226_2bvr234715.html#abs195) = BeckRS 2020,
+    2216.
+
+[^39]: [[BVerfG, Beschl. v.]{.underline} [30.10.2010, Az.: 1 BvR
+    3196/09,
+    Rn. 15 ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/10/rk20101030_1bvr319609.html#abs15) =
+    NJW 2011, 366 (366 f.).
+
+[^40]: [[BVerfG, Beschl. v. 15.10.2008, Az.: 2 BvR 236/08, Rn. 174
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/10/rs20111012_2bvr023608.html#abs174) = NVwZ 2009,
+    103 (105).
+
+[^41]: [[BVerfG, Beschl. v. 15.10.2008, Az.: 2 BvR 236/08, Rn. 174
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/10/rs20111012_2bvr023608.html#abs174) = NVwZ 2009,
+    103 (105).
+
+[^42]: [[BVerfG, Beschl. v. 18.5.2004, Az.: 2 BvR 2374/99,
+    Rn. 66]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/05/rs20040518_2bvr237499.html#abs66) = NVwZ 2004,
+    1477 (1478).
+
+[^43]: [[BVerfG, Urt. v. 1.12.2009, Az.: 1 BvR 2857/07,
+    Rn. 125]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/12/rs20091201_1bvr285707.html#abs125) = BeckRS 2009,
+    41838.
+
+[^44]: [[BVerfG, Beschl. v. 24.3.2021, Az.: 1 BvR 2656/18,
+    Rn. 133]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html#abs133) = BeckRS 2021,
+    8946.
+
+[^45]: [[BVerfG, Beschl. v. 28.12.2020, Az.: 1 BvR 2692/20,
+    Rn. 6]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/10/rs20111012_2bvr023608.html#abs6) = BeckRS 2020,
+    38044.
+
+[^46]: [[BVerfG, Beschl. v. 14.11.1989, Az.: 1 BvL 14/85, Rn. 41
+    m.w.N.]{.underline}](https://www.servat.unibe.ch/dfr/bv081070.html#Rn041) = NJW 1990,
+    1349 (1349).
+
+[^47]: [[BVerfG, Urt. v. 15.2.2006, Az.: 1 BvR 357/05,
+    Rn. 78 ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2006/02/rs20060215_1bvr035705.html#abs78) = NJW 2006,
+    751 (753).
+
+[^48]: [[BVerfG, Beschl. v. 15.7.2015, Az.: 2 BvR 2292/13, Rn. 58
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/07/rs20150715_2bvr229213.html#abs58) = ΒeckRS 2015,
+    51305.
+
+[^49]: [[BVerfG, Beschl. v. 25.6.1969, Az.: 2 BvR 128/66,
+    Rn. 20 ff.]{.underline}](https://www.servat.unibe.ch/dfr/bv026246.html#Rn020) = BeckRS 1969,
+    104921.
+
+[^50]: Siehe [[BVerfG, Beschl. v. 18.5.1982, Az.: 1 BvR 602/78,
+    Rn. 41]{.underline}](https://www.servat.unibe.ch/dfr/bv060360.html#Rn041) = NJW 1982,
+    2551 (2552): „Für die Zulässigkeit einer unmittelbar gegen Gesetze
+    gerichteten Verfassungsbeschwerde genügt es nicht, daß die
+    Beschwerdeführer irgendwann einmal in der Zukunft („virtuell") von
+    der beanstandeten Gesetzesvorschrift betroffen sein könnten".
+
+[^51]: [[BVerfG, Beschl. v. 24.3.2021, Az.: 1 BvR 2656/18,
+    Rn. 130]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html#abs130) = BeckRS 2021,
+    8946.
+
+[^52]: [[BVerfG, Beschl. v. 7.10.2003, Az.: 1 BvR 1712/01,
+    Rn. 56]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/10/rs20031007_1bvr171201.html#abs65) = NVwZ 2004,
+    329 (330).
+
+[^53]: [BVerfG, Urt. v. 15.12.1983, Az.: 1 BvR 209/83, Rn. 132
+    m.w.N. ]{.underline}= BeckRS 1983, 107398.
+
+[^54]: [BVerfG, Urt. v. 15.12.1983, Az.: 1 BvR 209/83, Rn. 132 f.
+    m.w.N. ]{.underline}= BeckRS 1983, 107398.
+
+[^55]: [[BVerfG, Urt. v. 12.6.2018, Az.: 2 BvR 1738/12, Rn. 108
+    m.w.N.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/06/rs20180612_2bvr173812.htmll#abs108) ]{.underline}= NVwZ 2018,
+    1121 (1122).
+
+[^56]: Bethge, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 90 BVerfGG
+    Rn. 370 m.w.N.; siehe auch [[BVerfG, Beschl. v. 5.2.1991, Az.: 2 BvR
+    263/86,
+    Rn. 48]{.underline}](https://www.servat.unibe.ch/dfr/bv083341.html#Rn048) = NJW 1991,
+    2623 (2624).
+
+[^57]: [[BVerfG, Urt. v. 12.6.2018, Az.: 2 BvR 1738/12,
+    Rn. 108]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/06/rs20180612_2bvr173812.htmll#abs108) = NVwZ 2018,
+    1121 (1122).
+
+[^58]: [[BVerfG, Urt. v. 24.1.2001, Az.:]{.underline} [1 BvR 2623/95,
+    Rn. 55]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/01/rs20010124_1bvr262395.html#abs55) = NJW 2001,
+    1633 (1634).
+
+[^59]: [[BVerfG, Beschl. v. 16.7.2015, Az.: 1 BvR 1014/1, Rn. 4
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/07/rk20150716_1bvr101413.html#abs4) = NVwZ-RR 2016,
+    1 (1).
+
+[^60]: [[BVerfG, Beschl. v. 30.4.2003, Az.: 1 PBvU 1/02, Rn. 56
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2003/04/up20030430_1pbvu000102.html#abs4) = NJW 2003,
+    1924 (1928).
+
+[^61]: [[BVerfG, Beschl. v. 16.7.2015, Az.: 1 BvR 1014/1, Rn. 4
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/07/rk20150716_1bvr101413.html#abs4) = NVwZ-RR 2016,
+    1 (2).
+
+[^62]: BVerfG, Beschl. v. 7.7.1955, Az.: 1 BvR 108/52 = NJW 1955, 1270
+    (1271).
+
+[^63]: [[BVerfG, Beschl. v. 3.4.1979, Az.: 1 BvR 1460/78,
+    Rn. 18]{.underline}](https://www.servat.unibe.ch/dfr/bv051130.html#Rn018) = NJW 1979,
+    1541 (1541).
+
+[^64]: [BVerfG, Beschl. v. 25.11.2008, Az.: 1 BvR 848/07, Rn. 39
+    m.w.N](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2008/11/rs20081125_1bvr084807.html#abs39)[.]{.underline} = NJW 1979,
+    1541 (1541); siehe zu diesem Erfordernis mit weiteren Ausführungen
+    Niesler, in: BeckOK BVerfGG, 11. Ed. 1.7.2021, § 90 Abs. 2 BVerfGG
+    Rn. 27 ff.
+
+[^65]: [[BVerfG, Beschl. v. 17.4.2000, Az.: 1 BvR 721/99,
+    Rn. 7]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2000/04/rk20000417_1bvr072199.html#abs7) = NJW 2000,
+    3195 (3196).
+
+[^66]: [[BVerfG, Beschl. v. 22.11.1994, Az.: 1 BvR 351/91, Rn. 50
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1994/11/rs19941122_1bvr035191.html#abs50) = NJW 1995,
+    511 (511).
+
+[^67]: [[BVerfG, Beschl. v. 30.5.2018, Az.: 2 BvR 981/18,
+    Rn. 4]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/05/rk20180530_2bvr098118.html#abs4) = BeckRS 2018,
+    13055.
+
+[^68]: BVerfG, Beschl. v. 13.6.1958, Az.: 1 BvR 346/57 = BeckRS 1958,
+    103553.
+
+[^69]: [[BVerfG, Beschl. v. 14.1.1981, Az.: 1 BvR 612/72, Rn. 64
+    m.w.N.]{.underline}](https://https://www.servat.unibe.ch/dfr/bv056054.html#Rn064) = NJW 1981,
+    1655 (1655).
+
+[^70]: [[BVerfG, Beschl. v. 9.3.2018, Az.: 2 BvR 174/18, Rn. 15
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/03/rk20180309_2bvr017418.html#abs15) = NJW 2018,
+    1532 (1533).
+
+[^71]: [[BVerfG, Beschl. v. 31.3.2020, Az.: 1 BvR 712/20,
+    Rn. 17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/03/rk20200331_1bvr071220.html#abs17) = NVwZ 2020,
+    622 (624).
+
+[^72]: [[BVerfG, Beschl. v. 9.3.2018, Az.: 2 BvR 174/18, Rn. 16
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/03/rk20180309_2bvr017418.html#abs16) = NJW 2018,
+    1532 (1533).
+
+[^73]: [[BVerfG, Beschl. v. 28.6.2004, Az.: 2 BvR 1379/01,
+    Rn. 34]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rk20040628_2bvr137901.html#abs34) = NJW 2004,
+    3257 (3258).
+
+[^74]: [[BVerfG, Beschl. v. 19.5.1992, Az.: 1 BvR 986/91,
+    Rn. 22]{.underline}](https://www.servat.unibe.ch/dfr/bv086133.html#Rn022) = BeckRS 9998,
+    173304.
+
+[^75]: [[BVerfG, Beschl. v. 25.9.2001, Az.: 2 BvR 1152/01,
+    Rn. 27 ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/09/rk20010925_2bvr115201.html#abs27) = NJW 2001,
+    3695 (3696).
+
+[^76]: BVerfG, Beschl. v. 11.10.1988, Az.: 1 BvR 777/85 = NJW 1992, 1303
+    (1304 f.).
+
+[^77]: [[BVerfG, Beschl. v. 17.4.1991, Az.: 1 BvR 1529/84,
+    Rn. 47]{.underline}](https://www.servat.unibe.ch/dfr/bv084059.html#Rn022) = NJW 1991,
+    2008 (2009).
+
+[^78]: [[BVerfG, Beschl. v. 16.7.2015, Az.: 1 BvR 1014/1, Rn. 4
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/07/rk20150716_1bvr101413.html#abs4) = NVwZ-RR 2016,
+    1 (1).
+
+[^79]: [BVerfG, Beschl. v. 14.7.1999, Az.: 1 BvR 995/95, Rn.
+    110](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1999/07/rs19990714_1bvr099595.html#110)
+    = NJW 2000, 1471 (1471)
+
+[^80]: [[BVerfG, Beschl. v. 17.1.2006, Az.: 1 BvR 541/02,
+    Rn. 50]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2006/01/rs20060117_1bvr054102.html#abs50) = NVwZ 2006,
+    922 (924).
+
+[^81]: [[BVerfG, Beschl. v. 20.9.2007, Az.: 1 BvR 816/07,
+    Rn.]{.underline} [50 = juris]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2006/01/rs20060117_1bvr054102.html#abs50);
+    siehe auch [[BVerfG, Beschl. v. 25.2.2004 Az.: 1 BvR 2016/01,
+    Rn. 53 f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/02/rk20040225_1bvr201601.html#53) = NVwZ 2004,
+    977 (979); siehe zu dieser Problematik auch [[Stohlmann, JuWissBlog
+    Nr. 69/2021,
+     23.6.2021]{.underline}](https://www.juwiss.de/69-2021/).
+
+[^82]: [[BVerfG, Beschl. v. 24.3.2021, Az.: 1 BvR 2656/18,
+    Rn. 140]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html#abs140) = BeckRS 2021,
+    8946.
+
+[^83]: [[BVerfG, Beschl. v. 24.3.2021, Az.: 1 BvR 2656/18, Rn. 140
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html#abs140) = BeckRS 2021,
+    8946.
+
+[^84]: [[BVerfG, Beschl. v. 18.12.2018, Az.: 1 BvR 2795/09, Rn. 44
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/12/rs20181218_1bvr279509.html#abs44) = NJW 2019,
+    842 (843).
+
+[^85]: [[BVerfG, Beschl. v. 9.11.2017, Az.: 1 BvR 1489/16,
+    Rn. 16]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/11/rk20171109_1bvr148916.html#abs16) = NVwZ-RR 2018,
+    249 (250).
+
+[^86]: [[BVerfG, Beschl. v. 21.6.2019, Az.: 2 BvR 2189/18,
+    Rn. 18]{.underline}](https://www.rechtsprechung-im-internet.de/jportal/portal/t/19ke/page/bsjrsprod.psml?pid=Dokumentanzeige&showdoccase=1&js_peid=Trefferliste&documentnumber=1νmberofresults=10908&fromdoctodoc=yes&doc.id=KVRE431661901&doc.part=L&doc.price=0.0&doc.hl=1#Rn_18) = BeckRS 2019,
+    15723.
+
+[^87]: BVerfG, Beschl. v. 19.2.1963, Az.: 1 BvR 610/62 = NJW 1963, 755
+    (755).
+
+[^88]: BVerfG, Beschl. v. 19.2.1963, Az.: 1 BvR 610/62 = NJW 1963, 755
+    (755).
+
+[^89]: [[BVerfG, Beschl. v. 16.4.2007, Az.: 2 BvR 359/07,
+    Rn. 110]{.underline}](https://www.judicialis.de/Bundesverfassungsgericht_2-BvR-359-07_Beschluss_16.04.2007.html) = NJW 2007,
+    2838 (2838).
+
+[^90]: Siehe zur E-Mail und zur De-Mail [[BVerfG, Beschl. v. 19.11.2018,
+    Az.: 1 BvR 2391/18, Rn. 3 f.
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/11/rk20181119_1bvr239118.html#abs3) = BeckRS 2018,
+    31134; siehe ausführlich auch v. Coelln,
+    in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 23 BVerfGG
+    Rn. 46 ff. m.w.N.
+
+[^91]: [[BVerfG, Beschl. v. 21.2.2001, Az.: 2 BvR 1469/00,
+    Rn. 3]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/02/rk20010221_2bvr146900.html#abs3) = NJW 2001,
+    1567 (1568).
+
+[^92]: [[BVerfG Beschl. v. 29.5.2013, Az.: 2 BvR 1804/12,
+    Rn. 26]{.underline}](https://www.rechtsprechung-im-internet.de/jportal/portal/t/19ke/page/bsjrsprod.psml?pid=Dokumentanzeige&showdoccase=1&js_peid=Trefferliste&documentnumber=1νmberofresults=10908&fromdoctodoc=yes&doc.id=KVRE407281401&doc.part=L&doc.price=0.0&doc.hl=1#Rn_26) = BeckRS 2013,
+    54079.
+
+[^93]: [[BVerfG, Beschl. v. 2.5.2018, Az.: 1 BvR 3250/14,
+    Rn. 8]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/05/rk20180502_1bvr325014.html#abs8) = NVwZ 2018,
+    1635 (1635); siehe dazu auch m.w.N. Walter, in: Walter/Grünewald,
+    BeckOK BVerfGG, 11. Ed. 1.7.2021, § 93 BVerfGG Rn. 91.
+
+[^94]: [[BVerfG, Beschl. v. 4.6.1985, Az.: 2 BvR 1703/83,
+    Rn. 54]{.underline}](https://www.servat.unibe.ch/dfr/bv070138.html#Rn054) = BeckRS 1985,
+    108897.
+
+[^95]: [[BVerfG, Urt. v. 28.5.1993, Az.: 2 BvF 2/90,
+    Rn. 159]{.underline}](https://www.servat.unibe.ch/dfr/bv088203.html#Rn159) = NJW 1993,
+    1751 (1754).
+
+[^96]: [[BVerfG Beschl. v. 24.10.1999, Az.: 2 BvR 1821/99,
+    Rn. 5]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1999/10/rk19991024_2bvr182199.html#abs5) = BeckRS 1999,
+    23087; Klein/Sennekamp, NJW 2007, 945 (947).
+
+[^97]: [[BVerfG, Beschl. v. 10.6.1964, Az.: 1 BvR 37/63,
+    Rn. 20 ff.](https://www.servat.unibe.ch/dfr/bv018085.html#Rn020) ]{.underline}= GRUR 1964,
+    554 (556).
+
+[^98]: [[BVerfG, Beschl. v. 8.2.1994, Az.: 1 BvR 765/89,
+    Rn. 38]{.underline}](https://www.servat.unibe.ch/Dfr/bv089381.html#Rn38) = NJW 1994,
+    1053 (1054).
+
+[^99]: [[BVerfG, Beschl. v. 4.12.2002, Az.: 2 BvR 400/98,
+    Rn. 73 f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2002/12/rs20021204_2bvr040098.html#abs73) = NJW 2003,
+    2079 (2083).
+
+[^100]: Siehe zu diesem Absatz von Ungern-Sternberg,
+    in: Walter/Grünewald, BeckOK BVerfGG, 10. Ed. 1.1.2021, § 95 BVerfGG
+    Rn. 42 ff.
+
+[^101]: [[BVerfG, Urt. v. 4.5.2011, Az.: 2 BvR 2365/09, Rn. 168
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/05/rs20110504_2bvr236509.html#abs168) = NJW 2011,
+    1931 (1945).
+
+[^102]: Siehe [[BVerfG, Durchschnittliche Verfahrensdauer der
+    Verfassungsbeschwerden der Jahre 2011--2020,
+    Jahresstatistik 2020]{.underline}](https://www.bundesverfassungsgericht.de/DE/Verfahren/Jahresstatistiken/2020/gb2020/A-IV-3.pdf?__blob=publicationFile&v=2).
+    Dabei kann das BVerfG bei der Reihenfolge der Bearbeitung der
+    Verfassungsbeschwerden aufgrund seiner besonderen Rolle als Hüter
+    der Verfassung verstärkt andere Kriterien als die chronologische
+    Reihenfolge des Eingangs der Verfahren beachten. So kann es auch
+    Verfassungsbeschwerden vorziehen, die für die Allgemeinheit eine
+    besondere Bedeutung aufweisen, dazu [[BVerfG, Beschl. v. 20.8.2015,
+    Az.: 1 BvR 2781/13, Rn. 31
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/08/vb20150820_vz001114.html#abs31) = NJW 2015,
+    3361, 3363.
+
+[^103]: [[BVerfG, Beschl. v. 24.7.2020, Az.: 2 BvR 1285/20, Rn. 3
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/07/rk20200724_2bvr128520.html#abs3) = BeckRS 2020,
+    17534.
+
+[^104]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 3 m.w.N.
+
+[^105]: Bäcker, JuS 2013, 119 (120 m.w.N.).
+
+[^106]: BVerfG, Urt. v. 4.5.1971, Az.: 1 BvR 96/71 = juris Rn. 9.
+
+[^107]: [[BVerfG, Beschl. v. 22.3.2005, Az.: 1 BvR 2357/04, Rn. 43
+    m.w.N.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/03/rs20050322_1bvr235704.html#abs43) ]{.underline}= NJW 2005,
+    1179 (1180). Dies wird in der Literatur strittig gesehen, siehe dazu
+    näher Graßhof, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 32 BVerfGG
+    Rn. 28 ff.
+
+[^108]: Siehe dazu m.w.N. Bäcker, JuS 2013, 119 (121).
+
+[^109]: Bäcker, JuS 2013, 119 (121).
+
+[^110]: Siehe auch Bäcker, JuS 2013, 119 (121).
+
+[^111]: [[BVerfG, Beschl. v. 10.10.2017, Az.: 2 BvR 859/15, Rn. 11
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/10/rs20171010_2bvr085915.html#abs11) = NJW 2017,
+    3584 (3585).
+
+[^112]: [[BVerfG, Beschl. v. 10.10.2017, Az.: 2 BvR 859/15, Rn. 11
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/10/rs20171010_2bvr085915.html#abs11) = NJW 2017,
+    3584 (3585).
+
+[^113]: [[BVerfG, Beschl. v. 21.4.2020, Az.: 2 BvQ 21/20, Rn. 2
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/04/qk20200421_2bvq002120.html#abs2) = BeckRS 2020,
+    6722.
+
+[^114]: [[BVerfG, Beschl. v. 15.4.2020, Az.: 1 BvR 828/20, Rn. 8 f.
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/04/rk20200415_1bvr082820.htmll#abs8) = NJW 2020,
+    1426 (1426).
+
+[^115]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 39 m.w.N.
+
+[^116]: [[BVerfG, Beschl. v. 30.8.2020, Az.: 1 BvQ 94/2,
+    Rn. 7]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/08/qk20200830_1bvq009420.html#abs7) = NVwZ 2020,
+    1508 (1509).
+
+[^117]: [BVerfG, Beschl. v. 5.9.2019, Az: 1 BvR 1755/19,
+    Rn. 5](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/09/rk20190905_1bvr175519.html#abs5) = BeckRS 2019,
+    23191.
+
+[^118]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 40 m.w.N.
+
+[^119]: [[BVerfG, Beschl. v. 22.4.2013, Az.: 1 BvR 640/13, Rn. 2
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2013/04/rk20130422_1bvr064013.html#abs2) = BeckRS 2013,
+    50773; siehe zu diesem und den folgenden Beispielen auch Walter,
+    in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021, § 32 BVerfGG
+    Rn. 40 m.w.N.
+
+[^120]: BVerfG, Beschl. v. 19.12.1967, Az.: 2 BvQ 2/67, Rn. 8 f.
+    m.w.N. = BeckRS 1967, 104171.
+
+[^121]: [[BVerfG, Urt. v. 10.12.1953, Az.: 2 BvQ 1/53,
+    Rn. 20]{.underline}](https://www.servat.unibe.ch/dfr/bv003052.html#Rn020) = BeckRS 1953,
+    00240.
+
+[^122]: [  BVerfG, Beschl. v. 30.10.2019, Az.: 2 BvR 980/16,
+    Rn. 11]{.underline} = EuZW 2019, 946 (947).
+
+[^123]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 82.
+
+[^124]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 58.
+
+[^125]: Die Literatur ist sich nicht einig, ob sich die
+    Offensichtlichkeit auch auf die Zulässigkeit bezieht, zustimmend
+    Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021, § 32
+    BVerfGG Rn. 46; ablehnend Bäcker, JuS 2013, 119 (122).
+
+[^126]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 46.
+
+[^127]: [[BVerfG, Beschl. v. 5.5.2021, Az.: 1 BvR 781/21, Rn. 19, 22,
+    27,
+    42]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/05/rs20210505_1bvr078121.html#abs19) = NVwZ 2021,
+    789 (790 f.).
+
+[^128]: [[BVerfG, Urt. v. 13.10.2016, Az.: 2 BvR 1444/16, Rn. 35
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/10/rs20161013_2bvr136816.html#abs35) = BeckRS 2016,
+    52943.
+
+[^129]: [[BVerfG, Beschl. v. 7.4.2020, Az.: 1 BvR 755/20, Rn. 8
+    m.w.N.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/04/rk20200407_1bvr075520.html#abs8) = BeckRS 2020,
+    5317.
+
+[^130]: Aubel, in: Pieroth/Silberkuhl, Die Verfassungsbeschwerde, 2008,
+    § 32 BVerfGG Rn. 41.
+
+[^131]: Graßhof, in: Maunz/Schmidt-Bleibtreu/Klein/Bethge,
+    Bundesverfassungsgerichtsgesetz, 60. EL Juli 2020, § 32 BVerfGG
+    Rn. 57 ff.
+
+[^132]: [[BVerfG, Beschl. v. 5.5.2021, Az.: 1 BvR 781/21, Rn. 43 ff.,
+    52 ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/05/rs20210505_1bvr078121.html#abs43) = NVwZ 2021,
+    789 (791 ff.).
+
+[^133]: [[BVerfG, Beschl. v. 4.5.2012, Az.: 1 BvR 367/12,
+    Rn. 27]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2012/05/rs20120504a_1bvr036712.html#abs27) = NJW 2012,
+    1941 (1942).
+
+[^134]: [[BVerfG, Beschl. v. 18.5.2016, Az.: 1 BvR 895/16,
+    Rn. 47]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/05/rk20160518_1bvr089516.html#abs47) = BeckRS 2016,
+    46065.
+
+[^135]: [[BVerfG, Beschl. v. 22.5.2001, Az.: 2 BvQ 48/00,
+    Rn. 16]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/05/qs20010522_2bvq004800.html#abs16) = NJW 2001,
+    3253 (3253).
+
+[^136]: [[BVerfG, Urt. v. 18.7.2001, Az.: 1 BvQ 23/01 u.a.,
+    Rn. 29 f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/07/qs20010718_1bvq002301.html#abs29) = NJW 2001,
+    2457, 2459.
+
+[^137]: [[BVerfG, Urt. v. 18.7.2001, Az.: 1 BvQ 23/01,
+    Rn. 29 ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/07/qs20010718_1bvq002301.html#29) = NJW 2001,
+    2457 (2459).
+
+[^138]: Walter, in: Walter/Grünewald, BeckOK BVerfGG, 11. Ed. 1.7.2021,
+    § 32 BVerfGG Rn. 66 m.w.N.
+
+[^139]: [[BVerfG, Beschl. v. 21.9.2020, Az.: 1 BvR 2146/20, Rn. 2,
+    4]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/09/rk20200921_1bvr214620.html#abs2) = BeckRS 2020,
+    23470.
+
+[^140]: [BVerfG, Beschl. v. 22.5.2001, Az.: 2 BvQ
+    48/00](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/05/qs20010522_2bvq004800.html) = BeckRS 2001,
+    30182154.
+
+[^141]: [BVerfG, Beschl. v. 18.8.2000, Az.: 1 BvQ
+    23/00 ](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2000/08/qk20000818_1bvq002300.html)= BeckRS 2000,
+    22348.

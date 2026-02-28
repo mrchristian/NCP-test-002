@@ -1,0 +1,1164 @@
+# § 19.2 Gleichberechtigungsauftrag -- Art. 3 II GG
+
+**Autorin:** Sué González Hauck
+
+> **Notwendiges Vorwissen:** [a[llgemeiner
+> Gleichheitssatz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG)
+>
+> **Lernziel:** Struktur des Art. 3 II GG verstehen, Art. 3 II GG in der
+> Prüfung anwenden können
+
+Eine hervorgehobene Stellung innerhalb der besonderen Gleichheitssätze
+nimmt Art. 3 II GG ein. Der darin enthaltene Gleichberechtigungsauftrag
+enthält zum einen ein besonderes Diskriminierungsverbot, das sowohl vor
+unmittelbarer als auch vor mittelbarer Benachteiligung aufgrund des
+Geschlechts schützt (Art. 3 II 1 GG). Zum anderen enthält Art. 3 II 2 GG
+den Auftrag an die Gesetzgebung, aktiv auf die tatsächliche
+Verwirklichung der Gleichberechtigung der Geschlechter hinzuwirken (Art.
+3 II 2 GG). Schließlich enthält Art. 3 II GG auch Schutzpflichten, die
+darauf gerichtet sind, die Gleichberechtigung der Geschlechter auch
+gegenüber Privaten durchzusetzen.
+
+## A. Diskriminierungsverbot, Art. 3 II 1 GG
+
+### I. Formelle Gleichheit: Art. 3 II 1 GG als Differenzierungsverbot
+
+Art. 3 II 1 GG ist zunächst darauf gerichtet, formelle Gleichheit
+zwischen Männern und Frauen zu gewährleisten. Er enthält also ein
+formelles Verbot der rechtlichen Differenzierung nach dem Geschlecht.
+Dieses Verbot gilt, wie die meisten grundrechtlichen Gewährleistungen,
+nicht absolut. Ein Verstoß gegen das formelle Differenzierungsverbot ist
+also nur dann im Ergebnis verfassungswidrig, wenn er nicht
+gerechtfertigt ist.
+
+#### 1. Verbot der Differenzierung nach dem Geschlecht
+
+Das Verbot der **unmittelbaren Ungleichbehandlung** schützt vor einer
+direkten Anknüpfung an das Geschlecht.
+
+Art. 3 II 1 GG enthält zunächst ein **Differenzierungsverbot**.[^1] Die
+Norm „verbietet grundsätzlich und ein für alle Mal die rechtliche
+Differenzierung nach dem Geschlecht", also eine „Differenzierung nach
+dem Vergleichspaar Mann-Frau".[^2]
+
+> **Beispiel:** Die deutlichsten Beispiele für Verstöße gegen dieses in
+> Art. 3 II 1 GG enthaltene Differenzierungsverbot sind die
+> diskriminierenden familienrechtlichen Regelungen, die mittlerweile aus
+> dem BGB verschwunden sind. Zu solchen Normen des BGB, die bis zum
+> Inkrafttreten des Gleichberechtigungsgesetzes[^3] im Jahr 1958 galten,
+> zählte beispielsweise der [[§ 1354 I BGB
+> a.F.]{.underline}](https://lexetius.com/BGB/1354,2), der besagte, dass
+> „dem Manne die Entscheidung in allen das gemeinschaftliche Leben
+> betreffenden Angelegenheiten" zustehe. Des Weiteren bestimmte der §
+> 1356 BGB in seiner [[bis 1958 geltenden
+> Fassung]{.underline}](https://lexetius.com/BGB/1356,4), dass die Frau
+> berechtigt und verpflichtet sei, „das gemeinschaftliche Hauswesen zu
+> leiten" (Abs. 1) und „\[z\]u Arbeiten im Hauswesen und im Geschäfte
+> des Mannes" verpflichtet sei, „soweit eine solche Thätigkeit nach den
+> Verhältnissen, in denen die Ehegatten leben, üblich ist". Die
+> Geschichte des § 1356 BGB zeigt zugleich, dass mit dem
+> Gleichberechtigungsgesetz nicht auf einen Schlag formelle
+> Gleichberechtigung im Familienrecht erreicht wurde. Bis 1977 galt §
+> 1356 I BGB in der folgenden
+> [[Fassung]{.underline}](https://lexetius.com/BGB/1356,3): „Die Frau
+> führt den Haushalt in eigener Verantwortung. Sie ist berechtigt,
+> erwerbstätig zu sein, soweit dies mit ihren Pflichten in Ehe und
+> Familie vereinbar ist".
+
+Ute Sacksofsky identifiziert anhand der frühen Rechtsprechung des BVerfG
+**vier wesentliche Merkmale** des in Art. 3 II 1 GG enthaltenen
+Differenzierungsverbots: Erstens verbiete es die Anknüpfung
+unterschiedlicher Rechtsfolgen an Geschlechtsunterschiede. Zweitens
+komme es nicht darauf an, an welches Geschlecht angeknüpft werde und ob
+damit eine Benachteiligung verbunden sei. Drittens folge aus dem
+formalen Charakter des Differenzierungsverbots, dass geschlechtsneutral
+formulierte Rechtsnormen nicht von dem Differenzierungsverbot erfasst
+seien. Viertens lasse sich das Differenzierungsverbot verstehen als ein
+Gebot formaler Gleichstellung, das letztlich zum Ziel habe, eine
+Rechtsordnung zu schaffen, in der das Merkmal Geschlecht nicht
+vorkommt.[^4]
+
+Insgesamt dient das in Art. 3 II 1 GG enthaltene Differenzierungsverbot
+also dazu, **formelle Gleichheit** herzustellen.
+
+Teilweise wird vorgeschlagen, auch Regelungen, die an „typische
+Begleitmerkmale" eines Geschlechts anknüpfen, also an Umstände, die
+(vermeintlich) nur bei einem Geschlecht vorkommen, als Verstöße gegen
+das der formellen Gleichheit verpflichtete Differenzierungsverbot zu
+verstehen.[^5]
+
+> **Beispiel:** Regelungen, die an Schwangerschaft oder Mutterschaft
+> anknüpfen
+
+Aus systematischen Gründen ist es jedoch vorzugswürdig, klar zwischen
+einer formellen Anknüpfung an das Geschlecht einerseits und
+**faktischer** oder **mittelbarer** Benachteiligung eines Geschlechts
+andererseits zu unterscheiden. Bei Regelungen, die geschlechtsneutral
+formuliert sind, aber gleichwohl überwiegend Frauen treffen,
+unterscheidet das BVerfG nicht danach, ob diese überwiegende
+Betroffenheit aufgrund „natürlicher" oder gesellschaftlicher
+Unterschiede gegeben ist. Anders als bei einer formellen Anknüpfung an
+das Geschlecht prüft das BVerfG in diesen Fällen aber zusätzlich, ob
+eine faktische Benachteiligung gegeben ist.[^6]
+
+#### 2. Rechtfertigung einer Differenzierung nach dem Geschlecht
+
+Nicht jede Differenzierung nach dem Geschlecht ist im Ergebnis
+verfassungswidrig. Ein Verstoß gegen das in Art. 3 II 1 GG enthaltene
+Differenzierungsverbot kann im Einzelfall gerechtfertigt sein. Die
+Rechtfertigungsprüfung folgt strukturell der Prüfung anhand der [[„Neuen
+Formel"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Anker:neue_Formel)
+bei Art. 3 I GG.[^7] Es ist also eine Verhältnismäßigkeitsprüfung
+durchzuführen. An den legitimen Zweck für eine Differenzierung sind
+dabei jedoch **erhöhte Anforderungen** zu stellen. Die
+Ungleichbehandlung muss entweder zwingend geboten sein -- wobei dieser
+Rechtfertigungstatbestand zunehmend restriktiv ausgelegt wird -- oder
+der Verwirklichung kollidierenden Verfassungsrechts dienen.
+
+##### a) Zwingende Gründe für eine Ungleichbehandlung
+
+Die Entwicklung der Rechtsprechung des BVerfG spiegelt den
+gesellschaftlichen Wandel wider, der sich im Hinblick auf das
+Verständnis der Verhältnisse der Geschlechter zueinander seit den
+Anfangsjahren der Bundesrepublik vollzogen hat. In einer Entscheidung
+aus den 1950er Jahren hielt es das BVerfG beispielsweise noch für
+selbstverständlich, dass „im Bereich des Familienrechts im Hinblick auf
+die objektiven biologischen oder funktionalen (arbeitsteiligen)
+Unterschiede nach der Natur des jeweiligen Lebensverhältnisses auch eine
+besondere rechtliche Regelung erlaubt oder sogar notwendig ist".[^8]
+
+In der jüngeren Rechtsprechung hat das BVerfG zwar nicht vollständig
+Abstand genommen von der Idee der „natürlichen" Unterschiede, die eine
+Differenzierung nach dem Geschlecht rechtfertigen können; es legt diese
+Ausnahme jedoch zunehmend restriktiv aus und achtet darauf, solche
+zwingenden Gründe von lediglich sozial verankerten Rollenbildern zu
+unterscheiden.[^9] Eine entsprechende Formulierung aus der jüngeren
+Rechtsprechung lautet etwa: „An das Geschlecht anknüpfende
+differenzierende Regelungen sind mit Art. 3 Abs. 3 S. 1 GG nur
+vereinbar, soweit sie zur Lösung von Problemen, die ihrer Natur nach
+entweder nur bei Männern oder nur bei Frauen auftreten können, zwingend
+erforderlich sind".[^10]
+
+**Klausurtaktik**
+
+Gerade in der frühen Rechtsprechung des BVerfG hat es
+Ungleichbehandlungen, die auf vermeintlich objektiven und „natürlichen"
+Unterschieden beruhen, aus dem Anwendungsbereich des Art. 3 II GG
+komplett ausgenommen, wie etwa in der sehr problematischen
+Homosexuellen-Entscheidung.[^11] Die neueren Formulierungen, in denen
+etwa von „zwingender Erforderlichkeit" die Rede ist, deuten eher auf
+eine Verortung auf Rechtfertigungsebene hin.
+
+##### b) Rechtfertigung durch kollidierendes Verfassungsrecht
+
+Eine Norm kollidierenden Verfassungsrechts, die eine formelle
+Ungleichbehandlung der Geschlechter rechtfertigen kann, ist insbesondere
+der in Art. 3 II 2 GG enthaltene **Gleichstellungsauftrag**. Dieser
+erlaubt es, „faktische Nachteile, die typischerweise Frauen treffen,
+durch begünstigende Regelungen auszugleichen".[^12]
+
+**Examenswissen**
+
+Die Frage, ob **Frauenquoten** verfassungsrechtlich zulässig sind, kann
+in der Klausur wie folgt diskutiert werden: Zunächst stellt eine
+Regelung, die Frauen bevorzugt, einen Verstoß gegen das in Art. 3 II 1
+GG enthaltene Differenzierungsverbot dar. Dieser könnte jedoch aufgrund
+kollidierenden Verfassungsrechts gerechtfertigt sein. Enthielte Art. 3
+II 2 GG keinen konkreten Auftrag an die Gesetzgebung, faktische
+Nachteile auszugleichen und somit auf die Herstellung tatsächlicher und
+nicht nur formeller Gleichheit hinzuwirken, so entfaltete diese Norm
+neben Art. 3 II 1 GG keinerlei Wirkung. Art. 3 II 2 GG kann daher
+grundsätzlich herangezogen werden, um eine formelle Ungleichbehandlung
+der Geschlechter zu rechtfertigen. Ob die formelle Ungleichbehandlung im
+Einzelfall gerechtfertigt ist, muss anhand einer Abwägung der
+betroffenen Verfassungsgüter ermittelt werden. Welche Verfassungsgüter
+wie intensiv betroffen sind, hängt von dem Anwendungsbereich und der
+konkreten Ausgestaltung der Quote ab.
+
+Hinsichtlich des Anwendungsbereichs ist insbesondere zu unterscheiden,
+ob die Quotenregelung für den öffentlichen Dienst, für die
+Privatwirtschaft, oder für politische Parteien gilt. Bei Quoten für den
+öffentlichen Dienst ist insbesondere Art. 33 II GG in die Abwägung
+einzustellen, bei Quoten für die Privatwirtschaft die
+[[Berufsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Berufsfreiheit_-_Art._12_GG)
+aus Art. 12 GG und die durch Art. 2 I GG geschützte
+[Privatautonomie](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG#I._Privatautonomie).[^13]
+Quoten, die sich politische Parteien nicht selbst geben, sondern zu
+deren Einhaltung sie gesetzlich verpflichtet werden, sind an [[Art. 21
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Demokratieprinzip/_Die_politischen_Parteien)
+und [[Art. 38
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Demokratieprinzip/_Wahlrecht)
+zu messen.
+
+Bei der konkreten Ausgestaltung der Quote ist danach zu unterscheiden,
+ob es sich, wie in den meisten Fällen, um eine Verfahrensregelung
+handelt, die auf **Chancengleichheit** gerichtet ist, oder um eine
+Regelung, die einen bestimmten Frauenanteil fest vorschreibt und damit
+**Ergebnisgleichheit** anstrebt. Eine auf Chancengleichheit gerichtete
+Verfahrensregelung ist gegenüber einer auf Ergebnisgleichheit
+gerichteten festen Quote ein milderes Mittel, wobei im Einzelfall genau
+zu prüfen ist, ob die Regelung auch gleich wirksam ist.
+
+### II. Mittelbare Benachteiligung aufgrund des Geschlechts
+
+Art. 3 II 1 GG schützt nicht nur vor einer unmittelbaren Anknüpfung an
+das Geschlecht, sondern auch vor mittelbarer oder faktischer
+Diskriminierung. Eine solche kommt in Betracht, wenn geschlechtsneutral
+formulierte Regelungen typischerweise ein Geschlecht betreffen.
+
+> **Beispiel:** Faktisch oder mittelbar diskriminierend können
+> beispielsweise Regelungen sein, die auf Teilzeitbeschäftigte Anwendung
+> finden, da Frauen sehr viel häufiger in Teilzeit beschäftigt sind als
+> Männer.
+
+**Klausurtaktik**
+
+Das BVerfG zieht in Fällen, die eine mittelbare oder faktische
+Benachteiligung betreffen, Art. 3 II 2 GG ergänzend heran, um zu
+bekräftigen, dass sich Art. 3 II GG allgemein auch auf die
+Lebenswirklichkeit erstreckt und auf tatsächliche und nicht nur formelle
+Gleichberechtigung gerichtet ist. Aus zwei Gründen empfiehlt es sich, in
+der Klausur die Prüfung der mittelbaren Diskriminierung auf Art. 3 II 1
+GG zu stützen und Art. 3 II 2 GG ebenfalls nur ergänzend heranzuziehen:
+Erstens hat das BVerfG die Figur der mittelbaren Diskriminierung bereits
+vor der Einführung des Art. 3 II 2 GG aus der bis dahin allein in Art. 3
+II GG enthaltenen Formulierung „Männer und Frauen sind gleichberechtigt"
+abgeleitet. Zweitens enthält Art. 3 II 2 GG für sich genommen nach der
+herrschenden Meinung keine subjektiven Rechte, sondern einen allgemeinen
+Auftrag an die Gesetzgebung.
+
+#### 1. Vorliegen einer mittelbaren Benachteiligung
+
+Eine mittelbare Diskriminierung kommt immer dann in Betracht, wenn eine
+Rechtsnorm nicht direkt an das Geschlecht anknüpft, sondern formell auf
+Menschen aller Geschlechter anwendbar ist. Auch eine Norm, die
+**geschlechtsneutral formuliert** ist, kann also gegen Art. 3 II 1 GG
+verstoßen.
+
+Dass auch solche geschlechtsneutral formulierten Normen grundsätzlich
+gegen Art. 3 II 1 GG verstoßen können, ergibt sich daraus, dass das
+Gebot der Gleichberechtigung von Männern und Frauen nicht nur auf
+formelle Gleichheit, sondern auch auf die **Angleichung der
+Lebensverhältnisse** zielt.[^14]
+
+Eine mittelbare Diskriminierung und damit ein Verstoß gegen das
+Gleichberechtigungsgebot aus Art. 3 II 1 GG liegt vor, wenn eine
+geschlechtsneutral formulierte Norm **überwiegend Personen eines
+Geschlechts betrifft** und dadurch eine **geschlechtstypische faktische
+Benachteiligung** entsteht.[^15]
+
+#### 2. Rechtfertigung einer mittelbaren Benachteiligung
+
+Die Anforderungen an die [[Rechtfertigung einer mittelbaren
+Diskriminierung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Anker:Rechtfertigung_mittelbare_Diskriminierung)
+sind niedriger als bei einer unmittelbaren Diskriminierung. Es genügt
+nach der Rechtsprechung des BVerfG, „wenn die diskriminierende Regelung
+auf hinreichenden sachlichen Gründen beruht"[^16].
+
+## B. Gleichberechtigungsauftrag, Art. 3 II 2 GG
+
+Schon vor der Einführung des Art. 3 II 2 GG hatte das BVerfG in seiner
+Rechtsprechung den Art. 3 II GG so entwickelt, dass sein Regelungsgehalt
+über die rein formelle Gleichberechtigung hinausging. In der berühmten
+Entscheidung zum Nachtarbeitsverbot heißt es dazu: „Der Satz „Männer und
+Frauen sind gleichberechtigt" will nicht nur Rechtsnormen beseitigen,
+die Vor- oder Nachteile an Geschlechtsmerkmale anknüpfen, sondern für
+die Zukunft die Gleichberechtigung der Geschlechter durchsetzen. Er
+zielt auf die **Angleichung der Lebensverhältnisse**. So müssen Frauen
+die gleichen Erwerbschancen haben wie Männer. **Überkommene
+Rollenverteilungen**, die zu einer höheren Belastung oder sonstigen
+Nachteilen für Frauen führen, dürfen durch staatliche Maßnahmen **nicht
+verfestigt** werden. **Faktische Nachteile**, die typischerweise Frauen
+treffen, dürfen wegen des Gleichberechtigungsgebots des Art. 3 Abs. 2 GG
+durch begünstigende Regelungen **ausgeglichen** werden".[^17]
+
+Diese Haltung des BVerfG hatte sich jedoch erst nach und nach aus einem
+zunächst rein formellen Gleichheitsverständnis heraus entwickelt. Gerade
+der letzte Teil der oben zitierten Passage aus dem Urteil zum
+Nachtarbeitsverbot, der einen Auftrag zum Ausgleich faktischer Nachteile
+durch formell begünstigende Regelungen beschreibt, blieb in Literatur
+und Praxis umstritten und wurde von den Instanzgerichten nicht
+einheitlich umgesetzt. Daher schlug die Gemeinsame Verfassungskommission
+die Ergänzung des Art. 3 II GG durch die nunmehr in Art. 3 II 2 GG
+enthaltene Formulierung vor.[^18]
+
+Art. 3 II 2 GG begründet anders als Art. 3 II 1 GG nach herrschender
+Meinung kein subjektives Recht, sondern einen primär an die Gesetzgebung
+gerichteten **Förderauftrag** mit dem Charakter einer
+**Staatszielbestimmung**.[^19]
+
+## C. Grundrechtliche Schutzpflichten aus Art. 3 II GG
+
+Aus Art. 3 II GG ergeben sich nicht nur Abwehrrechte gegen eine
+unmittelbare oder mittelbare Diskriminierung und ein allgemeiner Auftrag
+an die Gesetzgebung, sondern auch Schutzpflichten. Die Gesetzgebung ist
+also verpflichtet, für die Durchsetzung der Gleichberechtigung auch
+gegenüber Privaten zu sorgen.
+
+Wie für Schutzpflichten typisch, hat die Gesetzgebung einen breiten
+Gestaltungsspielraum. Es obliegt der Ausgestaltungsbefugnis der
+Gesetzgebung, über die „Art und Weise, wie der Staat seine Verpflichtung
+erfüllt, die tatsächliche Durchsetzung der Gleichberechtigung von Frauen
+und Männern zu fördern und auf die Beseitigung bestehender Nachteile
+hinzuwirken"[^20].
+
+> **Beispiel:** Zur Umsetzung der Schutzpflichten dienen etwa
+> einfachgesetzliche Diskriminierungsverbote, wie sie in § 611 BGB a.F.
+> enthalten waren und heute im Allgemeinen Gleichbehandlungsgesetz (AGG)
+> enthalten sind.[^21] Regelmäßig sind sie jedoch nicht ausreichend,
+> sodass auch in materieller Hinsicht darauf hinzuwirken ist, dass keine
+> faktische Diskriminierung entsteht.
+
+## D. Konkurrenzen
+
+Bei den in Art. 3 II 1 und Art. 3 III GG enthaltenen
+Diskriminierungsverboten handelt es sich um Konkretisierungen des
+allgemeinen Gleichheitssatzes.[^22] Als besondere Gleichheitssätze haben
+Art. 3 II und III GG Vorrang gegenüber dem allgemeinen Gleichheitssatz
+in Art. 3 I GG. Fällt ein Lebenssachverhalt in den Anwendungsbereich von
+Art. 3 II oder III GG, so ist nach der Prüfung der jeweiligen besonderen
+Ausprägung des Gleichheitssatzes kein Raum mehr für eine Prüfung des
+allgemeinen Gleichheitssatzes.[^23] Mehrere spezielle Gleichheitssätze
+sind grundsätzlich nebeneinander anwendbar.[^24]
+
+**Weiterführendes Wissen**
+
+Art. 3 II und III GG sind nicht die einzigen Normen des Grundgesetzes,
+die sich als besondere Gleichheitssätze verstehen lassen und die daher
+gegenüber Art. 3 I GG als speziellere Normen Vorrang haben. Ein weiteres
+Beispiel für eine solche besondere Ausprägung des allgemeinen
+Gleichheitssatzes ist Art. 6 V GG, der nichteheliche Kinder vor
+Diskriminierung schützt.[^25]
+
+## E. Parallele Regelungen im Völker- und Europarecht
+
+Wie im Antidiskriminierungsrecht allgemein stammen viele Impulse für die
+rechtliche Gleichstellung der Geschlechter aus dem Völker- und
+Europarecht. Das BVerfG hat sich in der Vergangenheit bei der Auslegung
+des Art. 3 II GG wiederholt auf völker- und europarechtliche Normen und
+auf die Rechtsprechung des EuGH bezogen, insbesondere in Fällen, die
+eine mittelbare oder faktische Diskriminierung zum Gegenstand hatten.
+[^26]
+
+#### I. Europarecht
+
+Aus dem unionsrechtlichen Primärrecht sind insbesondere [Art.
+21](https://dejure.org/gesetze/GRCh/21.html), [23
+GRCh](https://dejure.org/gesetze/GRCh/23.html) und [Art. 157
+AEUV](https://dejure.org/gesetze/AEUV/157.html) relevant. Neben dem Art.
+21 GRCh, der in einer Reihe besonderer Diskriminierungsverbote auch die
+Diskriminierung wegen des Geschlechts verbietet, enthält Art. 23 GRCh
+einen Gleichstellungsauftrag, der Art. 3 II GG ähnelt: „Die Gleichheit
+von Frauen und Männern ist in allen Bereichen, einschließlich der
+Beschäftigung, der Arbeit und des Arbeitsentgelts, sicherzustellen. Der
+Grundsatz der Gleichheit steht der Beibehaltung oder der Einführung
+spezifischer Vergünstigungen für das unterrepräsentierte Geschlecht
+nicht entgegen". Art. 157 AEUV verpflichtet die Mitgliedstaaten dazu,
+die Anwendung des Grundsatzes des gleichen Entgelts für Männer und
+Frauen bei gleicher oder gleichwertiger Arbeit sicherzustellen.
+
+**Weiterführendes Wissen**
+
+Auf sekundärrechtlicher Ebene sind insbesondere die Richtlinie
+2006/54/EG des Europäischen Parlaments und des Rates vom 5. Juli 2006
+zur Verwirklichung des Grundsatzes der [Chancengleichheit und
+Gleichbehandlung](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000L0078:DE:HTML)
+von Männern und Frauen in Arbeits- und Beschäftigungsfragen und die
+Richtlinie 2004/113/EG zur Gleichstellung der Geschlechter auch
+[[außerhalb der
+Arbeitswelt]{.underline}](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0113:DE:HTML)
+hervorzuheben. Gemeinsam mit der
+[[Antirassismusrichtlinie]{.underline}](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000L0043:DE:HTML)
+(2000/43/EG) und der [[Rahmenrichtlinie
+Beschäftigung]{.underline}](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0073:DE:HTML)
+(2000/78/EG) bilden sie den unionsrechtlichen Rahmen für das Allgemeine
+Gleichbehandlungsgesetz (AGG).
+
+#### II. Völkerrecht
+
+Besonders wichtig im System des völkerrechtlichen Schutzes vor
+sexistischer Diskriminierung ist das UN-Übereinkommen zur Beseitigung
+jeder Form der Diskriminierung der Frau,[^27] das auch unter der
+englischen Abkürzung **CEDAW** für „Convention on the Elimination of All
+Forms of Discrimination against Women" bekannt ist. Eine Besonderheit
+der CEDAW besteht darin, dass diese Konvention nicht nur Verbote der
+unmittelbaren und mittelbaren Diskriminierung enthält, sondern auch eine
+Verpflichtung, bestehenden Vorurteilen und stereotypen
+Rollenverteilungspraktiken entgegenzuwirken (Art. 5 lit. a, Art. 10 lit.
+c CEDAW).
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Art. 3 II 1 GG schützt vor unmittelbarer Ungleichbehandlung von
+  Männern und Frauen.
+
+- Art. 3 II 1 GG schützt auch vor mittelbarer Benachteiligung aufgrund
+  des Geschlechts.
+
+- Art. 3 II 2 GG enthält darüber hinaus einen Auftrag zur Herstellung
+  tatsächlicher Gleichheit.
+
+- Eine Ungleichbehandlung aufgrund des Geschlechts ist in der Regel nur
+  gerechtfertigt, wenn sie auf kollidierendes Verfassungsrecht gestützt
+  werden kann.
+
+- Zur Rechtfertigung einer formellen Ungleichbehandlung kann
+  insbesondere der Auftrag aus Art. 3 II 2 GG herangezogen werden.
+
+## Weiterführende Studienliteratur
+
+- Lena Foljanty / Ulrike Lembke, Feministische Rechtswissenschaft, Ein
+  Studienbuch, 2. Aufl. 2012
+
+- Kerstin Geppert, Parität geht nicht... oder doch?, JuWissBlog, Nr.
+  16/2021 v. 11.2.2021, <https://www.juwiss.de/16-2021/>
+
+- Dana-Sophia Valentiner, How to... Paritätsgesetz: Mit dem
+  Bundesverfassungsgericht zur verfassungskonformen Regelung,
+  Verfassungsblog, 4.2.2021,
+  https://verfassungsblog.de/how-to-paritatsgesetz/,
+  DOI: [10.17176/20210204-120114-0](https://dx.doi.org/10.17176/20210204-120114-0)
+
+# § 19.3 Diskriminierungsverbote -- Art. 3 III GG
+
+**Autorin:** Sué González Hauck
+
+> **Notwendiges Vorwissen:** [[allgemeiner Gleichheitssatz, Art. 3 I
+> GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG)
+>
+> **Lernziel:** Struktur der besonderen Diskriminierungsverbote
+> verstehen
+
+Art. 3 III GG enthält eine Reihe spezieller Gleichheitssätze. Wie bei
+dem allgemeinen Gleichheitssatz aus Art. 3 I GG verläuft die Prüfung in
+zwei Schritten. Zunächst ist zu prüfen, ob eine Ungleichbehandlung wegen
+eines der genannten Merkmale vorliegt. In einem zweiten Schritt ist
+danach zu fragen, ob die Ungleichbehandlung gerechtfertigt ist.
+
+## A. Ungleichbehandlung wegen eines in Art. 3 III GG genannten Merkmals
+
+Art. 3 III GG nennt „verpönte Merkmale", wegen der eine
+Ungleichbehandlung grundsätzlich unzulässig ist. Bei der Prüfung, ob der
+Tatbestand eines speziellen Diskriminierungsverbots aus Art. 3 III GG
+erfüllt ist, ist also herauszuarbeiten, welches Merkmal in Betracht
+kommt und ob eine Ungleichbehandlung **wegen** dieses Merkmals vorliegt.
+
+### I. Die Merkmale des Art. 3 III GG
+
+Die Merkmale des Art. 3 III GG zielen auf den Schutz bestimmter
+Personengruppen, die strukturell diskriminierungsgefährdet sind.[^28]
+
+Gemäß Art. 3 III 1 GG darf niemand wegen der darin genannten Merkmale
+„benachteiligt **oder** bevorzugt" werden. Art. 3 III 2 GG schreibt vor,
+dass niemand wegen seiner Behinderung **benachteiligt** werden darf.
+
+#### 1. Geschlecht
+
+Mit der Entscheidung des BVerfG zur sogenannten dritten Option hat Art.
+3 III 1 GG im Hinblick auf das Merkmal „Geschlecht" eine eigenständige
+Bedeutung gegenüber Art. 3 II GG gewonnen. Art. 3 III 1 GG schützt
+demnach „nicht nur Männer und Frauen, sondern auch Menschen, die sich
+diesen beiden Kategorien in ihrer geschlechtlichen Identität nicht
+zuordnen, vor Diskriminierung wegen ihres Geschlechts".[^29]
+
+Der Schutz vor Diskriminierung wegen des Geschlechts aus Art. 3 III 1 GG
+flankiert somit das als Teil des allgemeinen Persönlichkeitsrechts (Art.
+2 I in Verbindung mit 1 I GG) geschützte [Recht auf Anerkenntnis der
+geschlechtlichen
+Identität](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_K%C3%B6rper_%26_Pers%C3%B6nlichkeit/_Freie_Entfaltung_der_Pers%C3%B6nlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:geschlechtliche_Identit%C3%A4t).[^30]
+
+#### 2. „Rasse"
+
+Menschliche „Rassen" im biologischen Sinn existieren nicht. Der
+biologistische Rassenbegriff ist schon lange wissenschaftlich
+diskreditiert und beruht selbst auf Rassismus.[^31] Insbesondere vor dem
+Hintergrund der perfiden nationalsozialistischen Rassenlehre und in dem
+Wissen, dass das Grundgesetz explizit in Abkehr von
+nationalsozialistischem Gedankengut konzipiert wurde, ist bei der
+Auslegung und Anwendung des Rechtsbegriffs „Rasse" darauf zu achten,
+dass biologistische und rassistische Konzeptionen des Begriffs nicht
+verfestigt und weitergetragen werden.
+
+Das gelingt nicht, indem einfach auf die „vermeintlich biologische
+Bestimmbarkeit" oder mittelbar auf biologistische Kriterien wie
+Hautfarbe abgestellt wird.[^32] Um den Fokus auf die
+Diskriminierungserfahrung zu lenken, wird aktuell diskutiert, ob die
+Formulierung „Diskriminierung wegen der Rasse" durch eine Formulierung
+ersetzt werden soll, die die Diskriminierungserfahrung und nicht das
+Merkmal in den Vordergrund rückt (beispielsweise „rassistische
+Diskriminierung").[^33] Für ein Festhalten an dem Begriff „Rasse" wird
+jedoch vorgetragen, dass dadurch der Anschluss an
+sozialwissenschaftliche Erkenntnisse und an den internationalen
+sozialwissenschaftlichen und juristischen Diskurs ermöglicht wird.[^34]
+
+**Klausurtaktik**
+
+Ein Vorschlag für den Umgang mit dem Merkmal „Rasse" in der Falllösung
+findet sich in [Fall
+10](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_10)
+des OpenRewi Fallbuchs zum **Racial Profiling**.
+
+Das Tabu rund um den Begriff „Rasse" hat dazu geführt, dass sich die
+Rechtsprechung in Deutschland fast gar nicht mit dem Begriff
+auseinandergesetzt hat. Bis vor kurzem hatte das BVerfG noch nie eine
+Diskriminierung wegen der Rasse festgestellt.[^35] In einem Fall, der
+eine in besonders auffälliger Weise eindeutig rassistische Beleidigung
+betraf, hat das BVerfG im November 2020 das Verbot der Diskriminierung
+wegen der Rasse aus Art. 3 III GG herangezogen, um Grenzen der
+Meinungsfreiheit aus Art. 5 I GG aufzuzeigen.[^36]
+
+**Klausurtaktik**
+
+Siehe dazu auch Valentiner, [Fall
+5](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_5),
+im OpenRewi Fallbuch.
+
+#### 3. Sprache
+
+„Sprache" im Sinne des Art. 3 III 1 GG ist die **Muttersprache** einer
+Person, wozu auch Dialekte zählen.[^37]
+
+#### 4. Abstammung, Heimat und Herkunft
+
+Nach der Definition des BVerfG bezieht sich der Begriff „**Heimat**" auf
+die örtliche Herkunft nach Geburt oder Ansässigkeit. Der Begriff
+„**Herkunft**" beschreibt über den örtlichen Aspekt hinaus „die
+ständisch-soziale Abstammung".[^38] Unter dem Begriff „Herkunft" in Art.
+3 III GG ist also die „soziale Herkunft" im Sinne der Zugehörigkeit zu
+einer sozialen Klasse zu verstehen.[^39] Nicht umfasst sind jedoch die
+persönlichen finanziellen und sozialen Verhältnisse: „Dem Wort
+‚Herkunft' ist, ähnlich wie dem verwandten, gelegentlich sogar synonym
+gebrauchten Wort ‚**Abstammung**', das Element des Überkommenen
+eigentümlich, das zwar in die Gegenwart hineinwirkt aber von der
+gegenwärtigen Lage des Menschen unabhängig ist, ja häufig gerade als
+Ausdruck eines gewissen Spannungsverhältnisses zwischen der
+gegenwärtigen sozialen Lage und derjenigen gebraucht wird, in die der
+Mensch hineingeboren ist. ‚Herkunft' meint also die von den Vorfahren
+hergeleitete soziale Verwurzelung, nicht die in den eigenen
+Lebensumständen begründete Zugehörigkeit zu einer bestimmten sozialen
+Schicht".[^40]
+
+Das Merkmal Abstammung hat eine eigenständige Bedeutung soweit es über
+den wirtschaftlich-sozialen Aspekt der Herkunft hinausgeht. Während
+Herkunft die soziale Klasse meint, in die ein Mensch hineingeboren wird,
+bezieht sich Abstammung auf alle anderen Aspekte, die sich ebenfalls aus
+der Beziehung eines Menschen zu dessen Vorfahren ergeben können.[^41]
+
+> **Beispiel:** Das Verbot der Diskriminierung wegen der Abstammung
+> verbietet etwa eine Sippenhaft, also Strafen, die nicht an eigenes
+> Verhalten, sondern an das Verhalten von Familienmitgliedern anknüpfen.
+
+#### 5. Glauben und religiöse Anschauung
+
+Die Definition des Merkmals „Glauben und religiöse Anschauung" in Art. 3
+III GG deckt sich mit dem Schutzbereich des [[Art. 4
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#Anker:ZielSSB).
+Das Verbot der Diskriminierung wegen des Glaubens oder der religiösen
+Anschauung verstärkt die in Art. 4 GG geschützte Religionsfreiheit.[^42]
+
+#### 6. Politische Anschauungen
+
+So wie das Diskriminierungsverbot hinsichtlich des Merkmals „Glauben und
+religiöse Anschauung" Art. 4 GG flankiert und verstärkt, steht auch das
+Verbot der Ungleichbehandlung wegen der politischen Anschauung in einem
+engen Zusammenhang mit anderen Grundrechten. Konkret ist es im
+Zusammenhang mit der [[Meinungsfreiheit (Art. 5 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG),
+der [[Versammlungsfreiheit (Art. 8 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Versammlungsfreiheit_-_Art._8_GG),
+der [[Koalitionsfreiheit (Art. 9 III 1
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Koalitionsfreiheit_-_Art._9_III_GG)
+und der sich aus Art. 21 GG ergebenden Sonderstellung [[politischer
+Parteien]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Demokratieprinzip/_Die_politischen_Parteien)
+zu sehen. Art. 3 III 1 GG stellt also diesen Freiheitsrechten explizit
+eine gleichheitsrechtliche Dimension zur Seite.
+
+Entgegen einer vereinzelten in diese Richtung gehenden und nie wieder
+aufgegriffenen Aussage in der frühen Rechtsprechung des BVerfG[^43] ist
+nicht nur das bloße Haben einer politischen Anschauung als Teil des in
+Art. 3 III 1 GG genannten Merkmals geschützt, sondern auch das Äußern
+und **Verbreiten** dieser Anschauungen.
+
+Anschauungen und Verhalten, die nicht unter den Schutzbereich der Art. 5
+I GG, Art. 8 I GG, oder Art. 9 I GG fallen können, können nach dem
+Grundsatz der Einheit der Verfassung auch nicht im Rahmen des Art. 3 III
+GG derart geschützt sein, dass an die Verbreitung dieser Anschauungen
+keine Rechtsfolgen geknüpft werden dürften. Das ist insbesondere der
+Fall bei falschen Tatsachenbehauptungen.
+
+> **Beispiel:** Die Behauptung, Covid-19 existiere nicht und sei im
+> Rahmen einer Verschwörung erfunden worden, ist eine falsche
+> Tatsachenbehauptung und damit keine politische Anschauung im Sinne des
+> Art. 3 III 1 GG.
+
+Überwiegend wird auch angenommen, dass Anschauungen, die sich gegen die
+freiheitlich-demokratische Grundordnung richten, nicht durch Art. 3 III
+GG geschützt sind.[^44]
+
+#### 7. Behinderung
+
+Der im Jahr 1994 eingefügte[^45] Art. 3 III 2 GG enthält das Verbot der
+Benachteiligung wegen einer Behinderung. Nach der in der Rechtsprechung
+gängigen Definition ist unter Behinderung „die Auswirkung einer nicht
+nur vorübergehenden Funktionsbeeinträchtigung, die auf einem
+regelwidrigen körperlichen, geistigen oder seelischen Zustand beruht,"
+zu verstehen.[^46]
+
+Anders als bei den in Art. 3 III 1 GG genannten Merkmalen ist es nicht
+verboten, eine Person aufgrund der Behinderung zu bevorzugen. Im
+Gegenteil verpflichtet Art. 3 III 2 GG den Staat dazu, durch formell
+bevorzugende Regelungen den tatsächlichen Nachteilen entgegenzuwirken,
+die für Menschen mit alltagsrelevanten Einschränkungen entstehen. Art. 3
+III 2 GG enthält neben dem subjektiven Abwehrrecht, das vor einer
+Diskriminierung wegen der Behinderung schützt, auch ein Teilhaberecht
+auf angemessene Förder- und Integrationsmaßnahmen.[^47]
+
+> **Beispiel:** In seiner teilhaberechtlichen Dimension verpflichtet
+> Art. 3 III 2 GG dazu, einen barrierefreien Zugang zu öffentlichen
+> Einrichtungen zu ermöglichen.
+
+Neben der abwehrrechtlichen und der teilhaberechtlichen Dimension
+enthält Art. 3 III 2 auch einen allgemeinen gesetzgeberischen Auftrag in
+Form einer Staatszielbestimmung.[^48]
+
+#### 8. Nicht in Art. 3 III GG genannte Merkmale
+
+In der jüngeren Rechtsprechung des BVerfG zeichnet sich die Tendenz ab,
+Gruppen, die nicht mit einem Merkmal in Art. 3 III GG explizit benannt,
+aber auf eine vergleichbare Weise strukturell diskriminierungsgefährdet
+sind, einen Schutz zukommen zu lassen, der sich dem Schutz des Art. 3
+III GG zumindest stark annähert.
+
+Relevant ist das insbesondere für das Merkmal der **sexuellen
+Orientierung**. Formell verankert ist das „Quasi-Diskriminierungsverbot"
+wegen der sexuellen Orientierung in Art. 3 I GG, jedoch prüft das BVerfG
+entsprechend der Struktur in Art. 3 III GG, ob eine Rechtsfolge an das
+Merkmal der sexuellen Orientierung geknüpft wird und stellt im Fall des
+Vorliegens einer solchen Anknüpfung sehr hohe Anforderungen an deren
+Rechtfertigung auf.
+
+Wiederholt hat der verfassungsändernde Gesetzgeber eine Änderung des
+Art. 3 III GG dahingehend, den Text um das Merkmal der sexuellen
+Orientierung zu ergänzen, abgelehnt, wobei zuletzt einer der tragenden
+Gründe darin bestand, dass nach der Rechtsprechung des
+Bundesverfassungsgerichts ohnehin aus Art. 3 I GG ein mit dem Art. 3 III
+GG vergleichbares Schutzniveau gewährleistet sei.
+
+### II. Ungleichbehandlung *wegen* eines der genannten Merkmale
+
+Es ist davon auszugehen, dass jede Differenzierung anhand eines der
+genannten Merkmale entweder benachteiligend oder bevorzugend wirkt.
+Daher ist bei der Prüfung des Art. 3 III 1 GG allgemeiner nach einer
+Ungleichbehandlung wegen eines der genannten Merkmale zu fragen. Art. 3
+III GG enthält somit primär ein **Differenzierungsverbot** oder
+**tatbestandliches Anknüpfungsverbot**. Das bedeutet, dass Rechtsfolgen
+grundsätzlich nicht an eines der in Art. 3 III GG genannten Merkmale
+geknüpft werden dürfen.
+
+**Weiterführendes Wissen**
+
+In seiner früheren Rechtsprechung ging das BVerfG teilweise davon aus,
+dass eine Ungleichbehandlung nur dann „wegen" eines der genannten
+Merkmale erfolgt, wenn nach der gesetzgeberischen Intention das primäre
+Ziel gerade in der Differenzierung nach einem der genannten Merkmale
+vorliegt. Davon ist das BVerfG jedoch explizit abgerückt.[^49] Auch bei
+Verwaltungshandeln ist es ausreichend, dass die Behörde eine Rechtsfolge
+an eines der Merkmale des Art. 3 III GG anknüpft, ohne dass dies das
+primäre Ziel des Handelns der Behörde sein muss.
+
+Eine Ungleichbehandlung erfolgt nur dann „wegen" des jeweiligen
+Merkmals, wenn sich die Rechtsfolge nicht bereits aus einem anderen
+Grund ergibt. So hat das BVerfG beispielsweise im Hinblick auf
+Vorschriften, die Deutsch als Gerichtssprache vorschreiben, bereits auf
+Tatbestandsebene einen Verstoß gegen das Verbot der Diskriminierung
+wegen der Sprache verneint. Insbesondere dadurch, dass Urteile der
+Strafgerichte in deutscher Sprache abzufassen seien, werde ein
+Angeklagter, dessen Muttersprache nicht Deutsch ist, nicht rechtlich
+benachteiligt, denn seine Sprache werde nicht als Anknüpfungspunkt für
+Rechtsnachteile verwendet.[^50]
+
+**Examenswissen**
+
+Die Frage, auf welche Weise das Kriterium der Kausalität zu
+berücksichtigen ist, wenn ein in Art. 3 III GG genanntes Merkmal Teil
+eines vielfältigen Motivbündels für die rechtliche Differenzierung ist,
+wird uneinheitlich beurteilt. Richtigerweise ist die alleinige
+Kausalität eines der Merkmale des Art. 3 III GG für staatliches Handeln
+eine hinreichende, aber keine notwendige Bedingung für eine
+Ungleichbehandlung im Sinne des Art. 3 III GG. Von einem Verstoß gegen
+Art. 3 III GG auf Tatbestandsebene ist auch dann auszugehen, wenn die
+Diskriminierung nur eine von mehreren Ursachen für die Rechtsfolge ist.
+Dabei kommt es nicht darauf an, dass das in Art. 3 III GG genannte
+Merkmal ein „tragender Grund" für die Rechtsfolge ist oder auf andere
+Weise besonders gesteigertes Gewicht bei der hoheitlichen
+Entscheidungsfindung entfaltet.[^51] Entscheidungsprozesse lassen sich
+selbst im Idealfall nicht vollständig transparent gestalten, sodass sich
+oft nicht feststellen lassen wird, welcher von vielen Gründen für die
+Entscheidung ausschlaggebend war. Zudem spielen unbewusste Vorurteile
+eine große Rolle, deren ausschlaggebende Kausalität sich ebenfalls oft
+nicht nachweisen lässt. Schließlich ließe sich selbst in den Fällen
+gezielter Diskriminierung meistens ein unverfänglicher Grund finden, der
+ausschlaggebend gewesen sein soll und als solcher vorgeschoben werden
+kann, woraus sich ein hohes Missbrauchspotenzial ergibt.
+
+### III. Mittelbare Diskriminierung?
+
+Eine mittelbare Diskriminierung liegt wie bei Art. 3 II GG also vor,
+wenn eine **scheinbar neutral formulierte Norm** im Ergebnis faktisch
+**überwiegend eine bestimmte Personengruppe** trifft und sich
+**benachteiligend auswirkt**.
+
+Umstritten ist, ob Art. 3 III GG über das auch als Verbot der
+unmittelbaren Diskriminierung zu verstehende Differenzierungsverbot
+hinaus ein Verbot der mittelbaren Diskriminierung enthält.
+
+Aus der Rechtsprechung des BVerfG lassen sich unterschiedliche Schlüsse
+ziehen. Einerseits hat das BVerfG vereinzelt festgestellt, dass die
+besonderen Diskriminierungsverbote des Art. 3 III GG nicht zu einem
+Ausgleich von Nachteilen verpflichten, die sich aus tatsächlichen und
+nicht aus rechtlichen Gründen ergeben.[^52] Auch solle der über Art. 3
+III GG hinausgehende Gehalt des Art. 3 II GG (auch vor der Ergänzung
+durch Art. 3 II 2 GG) darin bestehen, dass sich Art. 3 II GG auch auf
+die Lebenswirklichkeit beziehe, mithin auf die Herstellung tatsächlicher
+Gleichstellung gerichtet sei. Daraus lässt sich schließen, dass Art. 3
+III GG auf formelle Gleichheit und damit auf das schlichte
+Anknüpfungsverbot beschränkt sein soll. Andererseits hat das
+Bundesverfassungsgericht in seiner Rechtsprechung zu der Diskriminierung
+aufgrund des Geschlechts wiederholt das **Verbot einer mittelbaren
+Diskriminierung** auch aus Art. 3 III GG abgeleitet.
+
+Gegen die Annahme, Art. 3 III GG enthalte auch ein Verbot der
+mittelbaren Diskriminierung, wird in der Literatur insbesondere
+angeführt, dies führe zu einer zu weitreichenden Einschränkung der
+Gesetzgebung. Dafür, dass auch mittelbare Diskriminierungen von Art. 3
+III GG zu erfassen sind, lässt sich jedoch anführen, dass das Verbot der
+mittelbaren Diskriminierung nicht nur aufgrund des Geschlechts, sondern
+auch aufgrund der „Rasse", der Religion und anderer Merkmale, im
+Europarecht fest verankert ist. Das BVerfG bezieht sich in diesem Punkt
+auch regelmäßig auf die Rechtsprechung des EuGH. Die befürchtete
+Einschränkung der Politik durch ein Verbot der mittelbaren
+Diskriminierung besteht also ohnehin. Die Frage ist, ob aus dem
+Grundgesetz ein eigener Maßstab für die Überprüfung mittelbar
+diskriminierenden hoheitlichen Handelns zu entwickeln ist oder ob die
+Überprüfung allein der europäischen Ebene überlassen wird.
+
+## B. Rechtfertigung der Ungleichbehandlung
+
+Die eigenständige Bedeutung der besonderen Diskriminierungsverbote des
+Art. 3 III GG gegenüber dem in Art. 3 I GG enthaltenen Allgemeinen
+Gleichheitssatz besteht in den **gesteigerten** Anforderungen an die
+Rechtfertigung. Art. 3 III GG ist insofern als Fortsetzung der
+[[Intensitätsskala]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG#Anker:Prüfungsmaßstab)
+zu sehen, die einem besonders schwerwiegenden Verstoß gegen den
+allgemeinen Gleichheitssatz gesteigerte Anforderungen auf
+Rechtfertigungsebene gegenüberstellt.[^53] Am oberen Ende dieser Skala
+knüpft Art. 3 III GG an und erfordert demgegenüber nochmals gesteigerte
+Anforderungen an die Rechtfertigungsprüfung. In diesem Sinne zieht Art.
+3 III GG der Gestaltungsfreiheit der Gesetzgebung engere Grenzen.[^54]
+
+Wie bei Art. 3 II GG kann auch eine Ungleichbehandlung wegen eines in
+Art. 3 III GG enthaltenen Merkmals im Wege einer Abwägung mit
+kollidierendem Verfassungsrecht gerechtfertigt sein.[^55]
+
+In Betracht kommen etwa die
+[[Staatsstrukturprinzipien]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Staatszielbestimmungen/_Staatszielbestimmungen/Staatsstrukturprinzipien)
+aus Art. 20 I GG,
+[[Staatszielbestimmungen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Staatsorganisationsrecht-Lehrbuch/_Staatszielbestimmungen/_Einzelne_Staatszielbestimmungen)
+in Art. 20a, aber auch beispielsweise [[Art. 3 II 2
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichberechtigungsauftrag_-_Art._3_II_GG).
+
+Eine Ungleichbehandlung wegen der Abstammung und Herkunft kann unter
+Rückgriff auf die verfassungsrechtlich verankerten Institutsgarantien
+des Familienrechts und des Erbrechts gerechtfertigt sein,[^56] eine
+Ungleichbehandlung aufgrund des Glaubens oder der religiösen Anschauung
+durch das Staatskirchenrecht.[^57]
+
+**Examenswissen**
+
+In der Literatur wird von Vertreter:innen, die der Anerkennung einer
+mittelbaren Diskriminierung im Rahmen des Art. 3 III GG bereits auf
+Tatbestandsebene skeptisch gegenüberstehen, verlangt, dass auf
+Rechtfertigungsebene bei einer mittelbaren Diskriminierung nicht mehr
+die oben aufgeführten strengen Anforderungen an die
+Rechtfertigungsprüfung gälten. Stattdessen bestünden dieselben gestuften
+Rechtfertigungsanforderungen wie bei Art. 3 I GG.[^58] Die praktischen
+Auswirkungen auf die Prüfung dürften sich dabei in Grenzen halten.
+Jedenfalls wäre bei einer Prüfung anhand des Art. 3 I GG allein wegen
+der Nähe zu Art. 3 III GG eine besonders sorgfältige
+Verhältnismäßigkeitsprüfung anzustellen.
+
+## C. Schutzpflichten
+
+Umstritten ist, ob die speziellen Gleichheitssätze in Art. 3 II und III
+GG im Vergleich zu dem allgemeinen Gleichheitssatz aus Art. 3 I GG
+erhöhte Schutzpflichten des Staates begründen.
+
+Nach einer Ansicht treffen den Staat keine Pflichten, den Schutz vor
+Diskriminierung wegen eines in Art. 3 II, III GG auch im
+Privatrechtsverkehr durchzusetzen, die über die Schutzpflichten aus Art.
+3 I GG hinausgingen. Es gehöre zu der grundrechtlich geschützten
+[[Privatautonomie]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG#Anker:Privatautonomie),
+Differenzierungen nach beliebigen Merkmalen vornehmen zu dürfen, und
+zwar auch auf eine Weise, die dem Staat untersagt wäre.[^59] Der
+einfachgesetzliche Schutz vor Diskriminierungen im Privatrechtsverkehr,
+wie er insbesondere im [[Allgemeinen
+Gleichbehandlungsgesetz]{.underline}](https://www.gesetze-im-internet.de/agg/)
+(AGG) ausgestaltet ist, wird somit nicht als Ausfluss der Art. 3 II, III
+GG angesehen, sondern lediglich als unionsrechtlich determiniert.
+
+Alternativ lässt sich argumentieren, dass sowohl die durch Art. 2 I GG
+geschützte Privatautonomie als auch die in Art. 3 GG enthaltenen
+allgemeinen und speziellen Gleichheitssätze „unter dem Dach des
+Menschenwürdeschutzes nach Art. 1 I GG" stehen.[^60] Betrachtet man die
+in Art. 2 I GG geschützte Privatautonomie folglich nicht isoliert,
+sondern im Kontext anderer Grundrechte, so gebietet es der Grundsatz der
+Einheit der Verfassung, „Freiheit in Gleichheit als Verwirklichung der
+Menschenwürde zu ermöglichen". Folglich kann kein Grundrecht dazu
+ermächtigen, Freiheit diskriminierend zu nutzen.[^61]
+
+Das BVerfG hat die Frage nach erhöhten Schutzpflichten aus Art. 3 II und
+III GG in seiner Entscheidung über Stadionverbote bewusst
+offengelassen.[^62]
+
+## D. Konkurrenzen
+
+Art. 3 III GG hat als lex specialis Vorrang vor Art. 3 I GG.
+
+Andere spezielle Gleichheitssätze sowie Freiheitsrechte können neben
+Art. 3 III GG anwendbar sein.
+
+## E. Europäische und internationale Bezüge
+
+Der Schutz vor Diskriminierung ist in besonders hohem Maß unions- und
+völkerrechtlich determiniert.
+
+### I. Europarecht
+
+Die Europäische Grundrechtecharta enthält in [[Art.
+21]{.underline}](https://dejure.org/gesetze/GRCh/21.html) ein
+Diskriminierungsverbot mit einem ausführlichen Katalog an Merkmalen, der
+unter anderem auch die sexuelle Orientierung enthält: „Diskriminierungen
+insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der
+ethnischen oder sozialen Herkunft, der genetischen Merkmale, der
+Sprache, der Religion oder der Weltanschauung, der politischen oder
+sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit,
+des Vermögens, der Geburt, einer Behinderung, des Alters oder der
+sexuellen Ausrichtung sind verboten".
+
+**Weiterführendes Wissen**
+
+Die größte Bedeutung erlangt das Recht der Europäischen Union über die
+zahlreichen Antidiskriminierungsrichtlinien. Hervorzuheben ist
+insbesondere die sogenannte Rahmenrichtlinie, die das System des
+europäischen Antidiskriminierungsrechts bestimmt.[^63] In Umsetzung der
+europäischen Antidiskriminierungsrichtlinien wurde in Deutschland das
+AGG erlassen.
+
+### II. Völkerrecht
+
+Auf völkerrechtlicher Ebene finden sich eine Reihe allgemeiner
+sogenannter **akzessorischer** Diskriminierungsverbote. „Akzessorisch"
+bedeutet in diesem Zusammenhang, dass die Diskriminierungsverbote nicht
+isoliert angewendet werden, sondern dass sie sich schon ihrem Wortlaut
+nach auf die Freiheitsrechte beziehen.
+
+Art. 1 der [Allgemeinen Erklärung der
+Menschenrechte](https://www.un.org/depts/german/menschenrechte/aemr.pdf)
+lautet etwa in der nicht-amtlichen deutschen Übersetzung: „Jeder hat
+Anspruch auf alle in dieser Erklärung verkündeten Rechte und Freiheiten,
+ohne irgendeinen Unterschied, etwa nach Rasse, Hautfarbe, Geschlecht,
+Sprache, Religion, politischer oder sonstiger Anschauung, nationaler
+oder sozialer Herkunft, Vermögen, Geburt oder sonstigem Stand".
+
+Ähnlich statuiert Art. 2 II des Internationalen Pakts über bürgerliche
+und politische Rechte
+([IPbpR](https://www.un.org/depts/german/menschenrechte/ccpr-c-3-rev8.pdf)):[^64]:
+„Jeder Vertragsstaat verpflichtet sich, die in diesem Pakt anerkannten
+Rechte zu achten und sie allen in seinem Gebiet befindlichen und seiner
+Herrschaft unterstehenden Personen ohne Unterschied wie insbesondere der
+Rasse, der Hautfarbe, des Geschlechts, der Sprache, der Religion, der
+politischen oder sonstigen Anschauung, der nationalen oder sozialen
+Herkunft, des Vermögens, der Geburt oder des sonstigen Status zu
+gewährleisten".
+
+Auch [Art. 14 EMRK](https://dejure.org/gesetze/MRK/14.html) hat eine
+gegenüber den Freiheitsrechten akzessorische Struktur: „Der Genuss der
+in dieser Konvention anerkannten Rechte und Freiheiten ist ohne
+Diskriminierung insbesondere wegen des Geschlechts, der Rasse, der
+Hautfarbe, der Sprache, der Religion, der politischen oder sonstigen
+Anschauung, der nationalen oder sozialen Herkunft, der Zugehörigkeit zu
+einer nationalen Minderheit, des Vermögens, der Geburt oder eines
+sonstigen Status zu gewährleisten".
+
+Einzelnen vulnerablen Gruppen sind zusätzlich **spezielle
+Antidiskriminierungskonventionen** gewidmet, wie etwa das Internationale
+Übereinkommen zur Beseitigung jeder Form der Rassendiskriminierung[^65],
+das Übereinkommen zur Beseitigung jeder Form der Diskriminierung der
+Frau[^66] oder das Übereinkommen über die Rechte von Menschen mit
+Behinderungen.[^67]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Art. 3 III GG enthält besondere Diskriminierungsverbote, die den
+  allgemeinen Gleichheitssatz aus Art. 3 I GG konkretisieren.
+
+- Der Zweck der besonderen Diskriminierungsverbote besteht darin,
+  Gruppen, die strukturell besonders diskriminierungsgefährdet sind, zu
+  schützen.
+
+- Ungleichbehandlungen wegen der in Art. 3 III GG Merkmale sind nicht in
+  jedem Fall unzulässig, unterliegen jedoch erhöhten Anforderungen an
+  die Rechtfertigung.
+
+## Weiterführende Studienliteratur
+
+- Susanne Baer, Gleichberechtigung Revisited, NJW 2013, S. 3145--3149
+
+- Sigrid Boysen, Racial Profiling, Jura 2020, S. 1192--1199
+
+[^1]: [BVerfG, Urt. v. 18.12.1953, Az.: 1 BvL 106/53, Rn.
+    40](https://www.servat.unibe.ch/dfr/bv003225.html#Rn040) = BVerfGE
+    3, 225; [BVerfG, Beschl. v. 21.5.1974, Az.: 1 BvL 22/71 und 21/72,
+    Rn. 97](https://www.servat.unibe.ch/dfr/bv037217.html#Rn097) =
+    BVerfGE 37, 217.
+
+[^2]: [BVerfG, Beschl. v. 21.5.1974, Az.: 1 BvL 22/71 und 21/72, Rn.
+    97](https://www.servat.unibe.ch/dfr/bv037217.html#Rn097) = BVerfGE
+    37, 217.
+
+[^3]: [[Gesetz über die Gleichberechtigung von Mann und Frau auf dem
+    Gebiete des bürgerlichen Rechts vom 18.6.1957, BGBl. I 1957,
+    609]{.underline}](https://www.bgbl.de/xaver/bgbl/text.xav?SID=&tf=xaver.component.Text_0&tocf=&qmf=&hlf=xaver.component.Hitlist_0&bk=bgbl&start=%2F%2F*%5B@node_id%3D'863660'%5D&skin=pdf&tlevel=-2&nohist=1).
+
+[^4]: Zum Ganzen: [[Sacksofsky, Das Grundrecht auf Gleichberechtigung,
+    2. Aufl. 1996,
+    26--27]{.underline}](https://www.nomos-elibrary.de/10.5771/9783845261423.pdf?download_full_pdf).
+
+[^5]: Langenfeld, in: Maunz/Dürig, GG, 92. EL 2020, GG Art. 3 Abs. 2 Rn.
+    25.
+
+[^6]: [[BVerfG, Beschl. v. 27.11.1997, Az.: 1 BvL 12/91, Rn.
+    36]{.underline}](https://www.servat.unibe.ch/dfr/bv097035.html#Rn036)
+    = BVerfGE 97, 35 -- Hamburger Ruhegeldgesetz.
+
+[^7]: Siehe zum Prüfungsmaßstab bei Art. 3 I GG Macoun, § 19.1 B.I., in
+    diesem Lehrbuch.
+
+[^8]: [[BVerfG, Urt. v. 18.12.1953, Az.: 1 BvL 106/53, Rn.
+    42]{.underline}](https://www.servat.unibe.ch/dfr/bv003225.html#Rn042)
+    = BVerfGE 3, 225.
+
+[^9]: [[BVerfG, Urt. v. 28.1.1992, Az.: 1 BvR 1025/82, 1 BvL 16/83 und
+    10/91, Rn.
+    59]{.underline}](https://www.servat.unibe.ch/dfr/bv085191.html#Rn059)
+    = BVerfGE 85, 191 -- Nachtarbeitsverbot.
+
+[^10]: [[BVerfG, Urt. v. 28.1.1992, Az.: 1 BvR 1025/82, 1 BvL 16/83 und
+    10/91, Rn.
+    56]{.underline}](https://www.servat.unibe.ch/dfr/bv085191.html#Rn056)
+    = BVerfGE 85, 191 -- Nachtarbeitsverbot; [[BVerfG, Beschl. v.
+    25.10.2005, Az.: 2 BvR 524/01, Rn.
+    25]{.underline}](https://www.servat.unibe.ch/dfr/bv114357.html#Rn025)
+    = BVerfGE 114, 357.
+
+[^11]: [[BVerfG, Urt. v. 10.5.1957, Az.: 1 BvR 550/52, Rn.
+    142]{.underline}](https://www.servat.unibe.ch/dfr/bv006389.html#Rn142)
+    = BVerfGE 6, 389 -- Homosexuelle.
+
+[^12]: [[BVerfG, Beschl. v. 24.1.1995, Az.: 1 BvL 18/93 und 5,6,7/94, 1
+    BvR 403, 569/94, Rn.
+    65]{.underline}](https://www.servat.unibe.ch/dfr/bv092091.html#Rn065)
+    = BVerfGE 92, 91.
+
+[^13]: Siehe zur Berufsfreiheit Goldberg, § 21.2, in diesem Lehrbuch und
+    zur Privatautonomie Würkert, § 17 A.I., in diesem Lehrbuch.
+
+[^14]: [[BVerfG, Beschl. v. 18.11.2003, Az.: 1 BvR 302/96, Rn.
+    111]{.underline}](https://www.servat.unibe.ch/dfr/bv109064.html#Rn111)
+    = BVerfGE 109, 64 -- Mutterschaftsgeld II; [[BVerfG, Beschl. v.
+    25.10.2005, Az.: 2 BvR 524/01, Rn.
+    25]{.underline}](https://www.servat.unibe.ch/dfr/bv114357.html#Rn025)
+    = BVerfGE 114, 357.
+
+[^15]: [[BVerfG, Beschl. v. 5.4.2005, Az.: 1 BvR 774/02, Rn.
+    53]{.underline}](https://www.servat.unibe.ch/dfr/bv113001.html#Rn053)
+    = BVerfGE 113, 1 -- Kindererziehungszeiten in der Altersversorgung.
+
+[^16]: [BVerfG, Beschl. v. 5.4.2005, Az.: 1 BvR 774/02, Rn.
+    53]{.underline} -- Kindererziehungszeiten in der Altersversorgung.
+
+[^17]: [BVerfG, Urteil v. 28.1.1992, Az. 1 BvR 1025/82, 1 BvL 16/83 und
+    10/91, Rn. 54](https://www.servat.unibe.ch/dfr/bv085191.html#Rn054)
+    = BVerfGE 85, 191 -- Nachtarbeitsverbot.
+
+[^18]: [[Bericht der Gemeinsamen Verfassungskommission vom 5.11.1993,
+    BT-Drs. 12/6000,
+    49]{.underline}](https://dipbt.bundestag.de/doc/btd/12/060/1206000.pdf).
+
+[^19]: Gröpl, in: ders./Windthorst/v. Coelln (Hrsg.), Studienkommentar
+    GG, 4. Aufl. 2019, Art. 3 Rn. 70.
+
+[^20]: [[[BVerfG, Beschl. v. 18.11.2003, Az.: 1 BvR 302/96, Rn.
+    114]{.underline}](https://www.servat.unibe.ch/dfr/bv109064.html#Rn114)](https://www.servat.unibe.ch/dfr/bv109064.html#Rn114)
+    = BVerfGE 109, 64 -- Mutterschaftsgeld II.
+
+[^21]: [[BVerfG, Beschl. v. 18.11.2003, Az.: 1 BvR 302/96, Rn.
+    114]{.underline}](https://www.servat.unibe.ch/dfr/bv109064.html#Rn114)
+    = BVerfGE 109, 64 -- Mutterschaftsgeld II.
+
+[^22]: [BVerfG, Urt. v. 18.12.1953, Az.: 1 BvL 106/53, Rn.
+    39](https://www.servat.unibe.ch/dfr/bv003225.html#Rn039) = BVerfGE
+    3, 225.
+
+[^23]: [BVerfG, Beschl. v. 14.4.1959, Az.: 1 BvL 23, 34/57, Rn.
+    42](https://www.servat.unibe.ch/dfr/bv009237.html#Rn042) = BVerfGE
+    9, 237; Langenfeld, in: Maunz/Dürig, GG, 92. EL August 2020, Art. 3
+    Abs. 2 Rn. 14.
+
+[^24]: Kischel, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 3 Rn. 2.
+
+[^25]: [BVerfG, Beschl. v. 29.1.1969, Az.: 1 BvR 26/66, Rn.
+    20](https://www.servat.unibe.ch/dfr/bv025167.html#Rn020) = BVerfGE
+    25, 167.
+
+[^26]: [BVerfG, Beschl. v. 27.11.1997, Az.: 1 BvL 12/91, Rn.
+    36](https://www.servat.unibe.ch/dfr/bv097035.html#043) = BVerfGE 97,
+    35 -- Hamburger Ruhegeldgesetz; [BVerfG Beschl. v. 18.11.2003, Az.:
+    1 BvR 302/96, Rn. 112]{.underline} = BVerfGE 109, 64 --
+    Mutterschaftsgeld II.
+
+[^27]: Übereinkommen v. 18.12.1979 zur Beseitigung jeder Form der
+    Diskriminierung der Frau, BGBl. II 1985, 1234.
+
+[^28]: [[BVerfG, Beschl. v. 10.10.2017, Az.: 1 BvR 2019/16, Rn.
+    59](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/10/rs20171010_1bvr201916.html#abs59)]{.underline}
+    = BVerfGE 147, 1 -- Dritte Option.
+
+[^29]: [[BVerfG, Beschl. v. 10.10.2017, Az.: 1 BvR 2019/16, Rn.
+    56]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/10/rs20171010_1bvr201916.html#abs56)
+    = BVerfGE 147, 1 -- Dritte Option.
+
+[^30]: Siehe zum Recht auf Anerkennung der geschlechtlichen Identität
+    Valentiner, § 18.2 A.I.3., in diesem Lehrbuch.
+
+[^31]: Müller-Wille, in: Der (im-)perfekte Mensch, 2003, 57--71.
+
+[^32]: Dafür, dass gerade auch abgelehnte Rassebegriffe erfasst werden
+    müssen, und somit für eine Definition des Begriffs der Rasse anhand
+    vermeintlich vererbbarer Merkmale: Kischel, in: BeckOK GG, 46. Ed.
+    15.2.2021, Art. 3 Rn. 223.
+
+[^33]: Liebscher, Rasse im Recht -- Recht gegen Rassismus, 2021, 236 ff.
+
+[^34]: Barskanmaz, Recht und Rassismus, 2019, 21 f.
+
+[^35]: Barskanmaz, Recht und Rassismus, 2019, 21 f.
+
+[^36]: [[BVerfG, Beschl. v. 2.11.2020, Az.: 1 BvR 2727/19, Rn. 11,
+    18]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/11/rk20201102_1bvr272719.html#abs11).
+
+[^37]: Gröpl, ders./Windthorst/v. Coelln (Hrsg.), Studienkommentar GG,
+    4. Aufl. 2019, Art. 3 Rn. 91.
+
+[^38]: BVerfG, Beschl. v. 25.5.1956, Az.: 1 BvR 83/56, NJW 1956, 985
+    (986).
+
+[^39]: [[BVerfG, Beschl. v. 22.1.1959, Az.: 1 BvR 154/55, Rn.
+    18]{.underline}](https://www.servat.unibe.ch/dfr/bv009124.html#Rn018)
+    = BVerfGE 9, 124 -- Armenrecht.
+
+[^40]: [[BVerfG, Beschl. v. 22.1.1959, Az.: 1 BvR 154/55, Rn.
+    19]{.underline}](https://www.servat.unibe.ch/dfr/bv009124.html#Rn019)
+    = BVerfGE 9, 124 -- Armenrecht.
+
+[^41]: [[BVerfG, Beschl. v. 22.1.1959, Az.: 1 BvR 154/55, Rn.
+    18]{.underline}](https://www.servat.unibe.ch/dfr/bv009124.html#Rn018)
+    = BVerfGE 9, 124 -- Armenrecht.
+
+[^42]: [[BVerfG, Beschl. v. 27.1.2015, Az.: 1 BvR 471/10, Rn.
+    125]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2015/01/rs20150127_1bvr047110.html#abs125)
+    = BVerfGE 138, 296.
+
+[^43]: [[BVerfG, Beschl. v. 22.5.1975, Az.: 2 BvL 13/73, Rn.
+    41]{.underline}](https://www.servat.unibe.ch/dfr/bv039334.html#Rn41)
+    = BVerfGE 39, 334 -- Extremistenbeschluss.
+
+[^44]: [[BVerfG, Beschl. v. 22.5.1975, Az.: 2 BvL 13/73, Rn.
+    41]{.underline}](https://www.servat.unibe.ch/dfr/bv039334.html#Rn41)
+    = BVerfGE 39, 334 -- Extremistenbeschluss; Langenfeld, in:
+    Maunz/Dürig, GG, 92. EL August 2020, Art. 3 Abs. 3 Rn. 70.
+
+[^45]: [[Gesetz zur Änderung des Grundgesetzes vom 27.10.1994, BGBl. I
+    1994,
+    3146]{.underline}](https://www.bgbl.de/xaver/bgbl/start.xav#__bgbl__%2F%2F*%5B@attr_id%3D'bgbl194s3146.pdf'%5D__1620126901699).
+
+[^46]: [[BVerfG, Beschl. v. 8.10.1997, Az.: 1 BvR 9/97, Rn.
+    63]{.underline}](https://www.servat.unibe.ch/dfr/bv096288.html#Rn63)
+    = BVerfGE 96, 288 -- Integrative Beschulung.
+
+[^47]: Gröpl, in: ders./Windthorst/v. Coelln (Hrsg.), Studienkommentar
+    GG, 4. Aufl. 2019, Art. 3 Rn. 101.
+
+[^48]: Gröpl, in: ders./Windthorst/v. Coelln (Hrsg.), Studienkommentar
+    GG, 4. Aufl. 2019, Art. 3 Rn. 101.
+
+[^49]: [[BVerfG, Urt. v. 28.1.1992, Az.: 1 BvR 1025/82, 1 BvL 16/83 und
+    10/91, Rn.
+    53--54]{.underline}](https://www.servat.unibe.ch/Dfr/bv085191.html#Rn053).
+
+[^50]: BVerfG, Beschl. v. 17.5.1983, Az.: 2 BvR 731/80, NJW 1983, 2762
+    (2765); OVG Koblenz, Urt. v. 27.3.2014, Az.: 7 A 10993/12, Rn. 36.
+
+[^51]: So auch Kischel, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 3 Rn.
+    212a.
+
+[^52]: BVerfG, Beschl. v. 17.5.1983, Az.: 2 BvR 731/80 = NJW 1983, 2762
+    (2765).
+
+[^53]: Siehe zum Prüfungsmaßstab bei Art. 3 I GG, Macoun, § 19.1 B.I.,
+    in diesem Lehrbuch.
+
+[^54]: [[BVerfG, Beschl. v. 17.2.1999, Az.: 1 BvL 26/97, Rn.
+    13]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1999/02/lk19990217_1bvl002697.html#abs13).
+
+[^55]: [[BVerfG, Beschl. v. 24.1.1995, Az.: 1 BvL 18/93 und 5, 6, 7/94,
+    1 BvR 403, 569/94, Rn.
+    65]{.underline}](https://www.servat.unibe.ch/dfr/bv092091.html#rn65)
+    = BVerfGE 92, 91 -- Feuerwehrabgabe; [[BVerfG, Beschl. v. 17.2.1999,
+    Az.: 1 BvL 26/97, Rn.
+    13]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1999/02/lk19990217_1bvl002697.html#abs13).
+
+[^56]: Epping, Grundrechte, 8. Aufl. 2019, Rn. 830.
+
+[^57]: Gröpl, in: ders./Windthorst/v. Coelln (Hrsg.), Studienkommentar
+    GG, 4. Aufl. 2019, Art. 3 Rn. 99.
+
+[^58]: Kischel, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 3 Rn. 218.
+
+[^59]: Kischel, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 3 Rn. 210;
+    Langenfeld, in: Maunz/Dürig, GG, 92. EL August 2020, Art. 3 Abs. 3
+    Rn. 81--83.
+
+[^60]: Baer, ZRP 2002, 290 (291).
+
+[^61]: Baer, ZRP 2002, 290 (292).
+
+[^62]: [[BVerfG, Beschl. v. 11.4.2018, Az.: 1 BvR 3080/09, Rn.
+    40]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2018/04/rs20180411_1bvr308009.html#abs40)
+    = BVerfGE 148, 267 -- Stadionverbote.
+
+[^63]: RL 2000/78/EG des Rates v. 27.11.2000 zur Festlegung eines
+    allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in
+    Beschäftigung und Beruf.
+
+[^64]: Internationaler Pakt über bürgerliche und politische Rechte v.
+    19.12.1966, BGBl. II 1973, 1533.
+
+[^65]: Internationales Übereinkommen v. 7.3.1969 zur Beseitigung jeder
+    Form der Rassendiskriminierung, BGBl. II 1969, 961.
+
+[^66]: Übereinkommen v. 18.12.1979 zur Beseitigung jeder Form der
+    Diskriminierung der Frau, BGBl. II 1985, 1234.
+
+[^67]: Übereinkommen über die Rechte von Menschen mit Behinderungen v.
+    13.12.2006, BGBl. II 2008, 1419.

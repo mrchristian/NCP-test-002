@@ -1,0 +1,527 @@
+# § 2 Grundrechtsberechtigung Allgemein
+
+**Autorin:** Sué González Hauck
+
+> **Notwendiges Vorwissen:** Keins
+>
+> **Lernziel:** Grundrechtsberechtigung natürlicher Personen mit ihren
+> Einschränkungen verstehen und in der Klausur richtig einordnen
+
+Die Begriffe der Grundrechtsfähigkeit und Grundrechtsberechtigung werden
+häufig in austauschbarer Weise verwendet. Eine Differenzierung zwischen
+(abstrakter) Grundrechtsfähigkeit und (konkreter)
+Grundrechtsberechtigung lässt sich jedoch wie folgt treffen:
+Grundrechtsfähigkeit bezeichnet die Eigenschaft, überhaupt Träger:in von
+Grundrechten sein zu können. Natürliche Personen haben diese Eigenschaft
+und sie sind damit grundsätzlich Grundrechtsträger:innen. Entsprechend
+der Menschenwürdegarantie des Art. 1 I GG folgt die
+**Grundrechtsfähigkeit** bereits aus dem Menschsein und der daraus
+folgenden Subjektsqualität natürlicher Personen. Im **konkreten Fall
+grundrechtsberechtigt** ist eine Person jedoch nur dann, wenn das
+Grundrecht keine Einschränkungen -- insbesondere auf Deutsche --
+vornimmt und nicht sonstige Ausnahmekonstellationen gegeben sind,
+aufgrund derer sich die natürliche Person nicht auf das in Betracht
+kommende Grundrecht berufen kann. In der Regel fallen
+Grundrechtsfähigkeit und Grundrechtsberechtigung also zusammen. In
+Ausnahmefällen kann eine Person zwar abstrakt grundrechtsfähig, im
+konkreten Fall jedoch nicht grundrechtsberechtigt sein, wenn sie sich
+beispielsweise als Ausländer:in nicht auf das in Betracht kommende
+Grundrecht berufen kann oder wenn durch das BVerfG eine
+Grundrechtsverwirkung gemäß Art. 18 GG ausgesprochen wurde.
+
+**Klausurtaktik**
+
+Ist in der Klausur ein Gutachten über die Erfolgsaussichten einer
+Verfassungsbeschwerde anzufertigen, so wird die Grundrechtsfähigkeit
+bereits in der Zulässigkeit bei dem Prüfungspunkt
+[[Beschwerdefähigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Beschwerdefähigkeit)
+gemäß § 90 I BVerfGG relevant.[^1] In der Begründetheitsprüfung ist die
+Grundrechtsfähigkeit Teil der Prüfung der Eröffnung des [[persönlichen
+Schutzbereichs]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#Anker:Persönlicher_Schutzbereich).[^2]
+Siehe hierzu den
+[[Fall]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_6_Lösung)
+6 zur Versammlungsfreiheit im OpenRewi Grundrechte Fallbuch.
+
+## A. Jedermannsgrundrechte und Deutschengrundrechte
+
+Die Grundrechte lassen sich je nach Grundrechtsberechtigung unterteilen:
+einerseits in sogenannte „Jedermannsgrundrechte", die allen Menschen
+zukommen, und andererseits in sogenannte „Deutschengrundrechte", die nur
+deutschen Staatsangehörigen gewährt werden.
+
+**Weiterführendes Wissen zu Menschenrechten und Bürgerrechten**
+
+Die Unterscheidung zwischen Jedermannsgrundrechten und
+Deutschengrundrechten liegt begründet in der Aufteilung der Grundrechte
+in Menschenrechte auf der einen Seite und Bürgerrechte auf der anderen
+Seite. Auch die Deutschenrechte oder Bürgerrechte, die der Staat nur
+seinen eigenen Staatsangehörigen garantiert, sind in der
+Menschenrechtsidee verwurzelt. Historische Dokumente wie die
+französische Erklärung der Menschen- und Bürgerrechte und internationale
+Dokumente wie die Allgemeine Erklärung der Menschenrechte unterscheiden
+nicht zwischen zwei Kategorien, sondern verstehen auch die Rechte, die
+im Grundgesetz als Deutschengrundrechte ausgestaltet sind, als
+Menschenrechte. Allerdings kommt bei den sogenannten Bürgerrechten noch
+hinzu, dass sie stärker mit der Nationalstaatsidee verknüpft sind.
+Hiernach wird betont, dass der Staat gegenüber seinen eigenen
+Staatsangehörigen besondere Pflichten hat und hieraus zumindest
+teilweise seine Legitimation schöpft.[^3]
+
+### I. Jedermannsgrundrechte
+
+Zu den Jedermannsgrundrechten zählen die [[Menschenwürde (Art. 1 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG),
+die [allgemeine Handlungsfreiheit (Art. 2 I
+GG)](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG),
+das [[allgemeine Persönlichkeitsrecht (Art. 2 I in Verbindung mit 1 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG),
+das Recht auf [Leben und körperliche Unversehrtheit (Art. 2 II 1
+GG)](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_K%C3%B6rper_%26_Pers%C3%B6nlichkeit/_Leben_und_k%C3%B6rperliche_Unversehrtheit_-_Art._2_II_GG),
+die [[Freiheit der Person (Art. 2 II 2, 104
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freiheit_der_Person_-_Art._2_II_2,_104_GG),
+der [[allgemeine Gleichheitssatz (Art. 3 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG),
+der [[Gleichberechtigungsauftrag (Art. 3 II
+GG),]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichberechtigungsauftrag_-_Art._3_II_GG)
+die [[besonderen Diskriminierungsverbote (Art. 3 III
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Diskriminierungsverbote_-_Art._3_III_GG),
+die [[Religionsfreiheit (Art. 4
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religionsfreiheit_-_Art._4_GG),
+die
+[[Meinungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Meinungsfreiheit_-_Art._5_GG)
+und die [[Informationsfreiheit (Art. 5 I 1
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Informationsfreiheit_und_Medienfreiheiten_-_Art._5_GG),
+die [[Pressefreiheit (Art. 5 I 2
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Informationsfreiheit_und_Medienfreiheiten_-_Art._5_GG),
+die [[Kunst- und Wissenschaftsfreiheit (Art. 5 III 1
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kunst_%26_Wissenschaft),
+der Schutz von [[Ehe und Familie (Art. 6
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Ehe_%26_Familie_-_Art._6_GG),
+die [[Koalitionsfreiheit (Art. 9 III 1
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Koalitionsfreiheit_-_Art._9_III_GG),
+die [[Vertraulichkeit der Kommunikation (Art. 10
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_der_Kommunikation_-_Art._10_GG),
+die [[Unverletzlichkeit der Wohnung (Art. 13
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG),
+die [[Eigentumsfreiheit (Art. 14
+GG)](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG)
+und die]{.underline} [Rechtsweggarantie (Art. 19 IV 1
+GG)](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Rechtsschutz_-_Art._19_IV_GG).
+
+Allen Menschen in Deutschland stehen ebenfalls die grundrechtsgleichen
+[Verfahrensrechte vor
+Gericht](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Verfahrensgrundrechte_vor_Gericht_-_Art._101-103_GG)
+zu (Recht auf die gesetzliche Richter:in -- Art. 101 GG, rechtliches
+Gehör -- Art. 103 I GG, keine Strafe ohne Gesetz -- Art. 103 II GG,
+Verbot der Doppelbestrafung -- Art. 103 III).
+
+### II. Deutschengrundrechte
+
+Nur Deutsche im Sinne des Art. 116 GG können sich dagegen auf die
+[[Versammlungsfreiheit (Art. 8 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Versammlungsfreiheit_-_Art._8_GG),
+die [[Vereinigungsfreiheit (Art. 9 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Vereinigungsfreiheit_-_Art._9_GG),
+das Recht auf [[Freizügigkeit (Art. 11 I
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Freizügigkeit_-_Art._11_GG)
+und die [[Berufsfreiheit (Art. 12
+GG)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Berufsfreiheit_-_Art._12_GG)
+berufen.
+
+Deutschengrundrechte sind auch die grundrechtsgleichen Rechte, die als
+[[Mitwirkungsrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Mitwirkungsrechte)
+eine **spezielle staatsbürgerliche Komponente** haben.[^4] Darunter
+fallen das Wahlrecht (Art. 38 I GG), die staatsbürgerlichen
+Gleichheitsrechte (Art. 33 GG) und das Widerstandsrecht (Art. 20 IV GG).
+
+Ausländer:innen können sich in den durch Deutschengrundrechte geregelten
+Bereichen auf die allgemeine Handlungsfreiheit gemäß Art. 2 I GG
+berufen. Art. 2 I GG tritt in diesen Fällen nicht im Wege der
+[[Subsidiarität]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen#Anker:Spezialität)
+zurück.[^5]
+
+### III. Deutschengrundrechte und EU-Ausländer:innen
+
+Problematisch ist das Institut der Deutschengrundrechte insbesondere bei
+Unionsbürger:innen. Das in **Art. 18 AEUV** enthaltene
+**Diskriminierungsverbot** verlangt, dass Unionsbürger:innen aus anderen
+Mitgliedstaaten nicht schlechter gestellt werden als deutsche
+Staatsbürger:innen. Daraus ergibt sich ein potenzieller Konflikt
+zwischen dem Grundgesetz und dem Unionsrecht. Das Grundgesetz
+unterscheidet seinem Wortlaut nach bei den Deutschengrundrechten
+pauschal zwischen Deutschen und Nicht-Deutschen, während Art. 18 AEUV
+verlangt, dass Unionsbürger:innen gegenüber deutschen Staatsbürger:innen
+gleichgestellt werden. Aufgrund des **Anwendungsvorrangs** des
+Unionsrechts wäre ein solcher Konflikt zugunsten des Unionsrechts zu
+lösen. Die Folge: die inkompatible Verfassungsnorm müsste unangewendet
+bleiben.[^6]
+
+Im Hinblick auf [juristische
+Personen](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen#b)_Juristische_Personen_mit_Sitz_im_Ausland,_vor_allem_in_der_Europ%C3%A4ischen_Union)
+mit Sitz im europäischen Ausland hat das BVerfG festgestellt, dass sich
+diese aufgrund des europarechtlichen Diskriminierungsverbots auch auf
+Deutschengrundrechte berufen können.[^7] Für natürliche Personen fehlt
+es bislang an einer verfassungsgerichtlichen Klärung. Nach nahezu
+einhelliger Auffassung ist ein **äquivalenter Grundrechtsschutz für
+EU-Bürger:innen** herzustellen. Ungeklärt ist, ob dies über eine
+Erweiterung des Anwendungsbereichs der Deutschengrundrechte oder mittels
+eines gleichwertigen Schutzes über Art. 2 I GG zu erreichen ist.
+
+Nach einer Auffassung sind die Deutschengrundrechte so zu lesen als
+stünde dort nicht „Deutsche" sondern „**Deutsche und
+Unionsbürger:innen"**. Auf den ersten Blick scheint dieser Auslegung der
+Wortlaut der Norm entgegenzustehen. Auch bei der europarechtskonformen
+Auslegung ist die Wortlautgrenze zu beachten, wenn sie nicht mittels
+anderer Auslegungsmethoden in nachvollziehbarer Weise überwunden werden
+kann. Zum einen ist dabei zu beachten, dass die Definition der
+„Deutschen" in Art. 116 I GG unter dem Vorbehalt „anderweitiger
+gesetzlicher Regelung" steht. Dementsprechend ließen sich die
+Zustimmungsgesetze zu den Europäischen Verträgen als eine solche
+anderweitige gesetzliche Regelung verstehen, die es erlaubt, die
+Definition der „Deutschen" im Sinne der Deutschengrundrechte auf
+Unionsbürger:innen zu erweitern. Diesem Argument lässt sich wiederum
+entgegenhalten, dass der Vorbehalt der anderweitigen gesetzlichen
+Regelung überwiegend so ausgelegt wird, dass er sich nur auf sogenannte
+„Statusdeutsche" bezieht -- obwohl der Wortlaut, der den Vorbehalt der
+allgemeinen Definition voranstellt, hier anderes suggeriert. Schwerer
+noch wiegt als Gegenargument, dass der in Art. 116 I GG enthaltene
+Vorbehalt die Definition eines verfassungsrechtlichen Begriffs seinem
+Sinn und Zweck nach nicht gänzlich zur Disposition der Gesetzgebung
+gestellt haben könne, sodass eine anderweitige gesetzliche Regelung die
+Definition der „Deutschen" nur in engen Grenzen zulasse.[^8]
+
+Eine andere Möglichkeit, zu einem europarechtskonformen Ergebnis zu
+gelangen, besteht darin, nicht die Artikel 8, 9, 11 und 12 GG
+europarechtskonform auszulegen, sondern den **Art.** **2 I GG**. Danach
+sollen sich Unionsbürger:innen wie andere Ausländer:innen auch im
+Bereich der Deutschengrundrechte auf die allgemeine Handlungsfreiheit
+aus Art. 2 I GG berufen können. Jedoch sollen die Grundrechte bei der
+Anwendung auf Unionsbürger:innen nicht so weit eingeschränkt werden
+können wie das die sehr weite „Schrankentrias" des Art. 2 I GG zulässt.
+Vielmehr werden die engeren Einschränkungsmöglichkeiten des speziellen
+Grundrechts in den Art. 2 I GG hineingelesen.[^9]
+
+Auch diese Ansicht muss sich damit über den Wortlaut des Art. 2 I GG
+hinwegsetzen, weswegen teilweise von einer europarechtskonformen
+Rechtsfortbildung statt von einer europarechtskonformen Auslegung die
+Rede ist.[^10] Stützen lässt sich eine solche Rechtsfortbildung auf Art.
+23 I 3 GG, der ausdrücklich vorsieht, dass das Grundgesetz durch
+europarechtliche Normen in den Grenzen des Art. 79 II, III GG geändert
+werden kann.
+
+**Klausurtaktik**
+
+In dem
+[[Übungsfall]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_6_Lösung#Anker:Deutschengrundrecht_Unionsbürger)
+6 zur Versammlungsfreiheit aus dem OpenRewi Grundrechte Fallbuch findet
+sich ein Beispiel dafür, wie der Streit in der Klausur aufbereitet
+werden kann.[^11]
+
+## B. Grundrechtsmündigkeit
+
+Wie eingangs erwähnt, ist die Grundrechtsfähigkeit an keinerlei
+Voraussetzungen geknüpft, die über die bloße menschliche
+Subjektsqualität hinausgehen. Auch Minderjährige sind daher stets und
+uneingeschränkt grundrechtsfähig und grundrechtsberechtigt. Die unter
+dem Stichwort der „Grundrechtsmündigkeit" diskutierte **Fähigkeit,
+eigene Grundrechte geltend zu machen**, ist keine Frage der materiellen
+Grundrechtsberechtigung, sondern sie betrifft allein prozessuale Fragen.
+Erheben Minderjährige Verfassungsbeschwerde, so stellt sich die Frage
+der
+[[Prozessfähigkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde#Anker:Prozessfähigkeit),
+die Frage also, ob die minderjährige Person die Fähigkeit besitzt,
+prozessuale Handlungen wirksam vorzunehmen.[^12] Das
+Bundesverfassungsgerichtsgesetz enthält keine Regeln über die
+Prozessfähigkeit. Es können auch nicht pauschal die Vorschriften über
+die Prozessfähigkeit aus anderen Prozessordnungen angewendet werden.
+Vielmehr richtet sich im Rahmen der Verfassungsbeschwerde die Fähigkeit,
+die erforderlichen Prozesshandlungen vorzunehmen, nach der Ausgestaltung
+der in Anspruch genommenen Grundrechte.[^13]
+
+## C. Pränataler und postmortaler Grundrechtsschutz
+
+Die Rechtssubjektivität oder Rechtsfähigkeit eines Menschen und damit
+auch die Fähigkeit, Träger:in subjektiver Grundrechte zu sein, beginnt
+mit der Geburt (genauer: mit dem Einsetzen der Eröffnungswehen) und
+endet mit dem Hirntod. Auch vor der Geburt und nach dem Tod wirken
+jedoch besonders gewichtige Grundrechte in Form staatlicher
+[[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Schutzpflichten).[^14]
+
+### I. Pränataler Grundrechtsschutz
+
+Nach herrschender Ansicht sind auch Embryonen und Föten grundrechtlich
+geschützt. Relevant ist hier insbesondere die
+[[Menschenwürde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Menschenwürde_-_Art._1_GG#Anker:Menschenwürde)
+gemäß Art. 1 I GG und das [[Recht auf
+Leben]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Leben_und_körperliche_Unversehrtheit_-_Art._2_II_GG#Anker:Beginn_des_Lebens)
+gemäß Art. 2 II 1 GG, das nach der Rechtsprechung des BVerfG auch vor
+der Geburt besteht.
+
+**Weiterführendes Wissen**[^15]
+
+Bei der Auslegung des Art. 2 II 1 GG im Hinblick auf pränatalen
+Grundrechtsschutz setzt sich das BVerfG explizit über den Wortlaut
+hinweg und stellt vor allem auf den Sinn und Zweck ab. Der Zweck, das
+menschliche Leben gegenüber staatlichen Übergriffen zu schützen, werde
+jedenfalls in Teilen verfehlt, wenn diese Sicherung der menschlichen
+Existenz nicht auch „die Vorstufe des ‚fertigen Lebens', das ungeborene
+Leben" umfasste. [^16] Dieses teleologische Argument wiegt nach
+Auffassung des BVerfG schwerer als das Wortlautargument, das auf den
+allgemeinen umgangssprachlichen und juristischen Sprachgebrauch
+abstellt, in dem „jeder" in der Regel eine menschliche Person ist, die
+bereits geboren ist.[^17] Die sich aus Art. 2 II 1 GG ergebende Pflicht,
+das Leben des Embryos oder Fötus zu schützen, gilt nach der
+Rechtsprechung auch gegenüber der schwangeren Person[^18] und muss mit
+deren Recht auf Selbstbestimmung aus Art. 2 I in Verbindung mit Art. 1 I
+GG abgewogen werden.[^19] Obwohl das BVerfG davon ausgeht, dass die
+Schwangerschaft in die Intimsphäre der schwangeren Person gehört, in die
+die Gesetzgebung grundsätzlich nicht eingreifen kann, kommt es in seiner
+ersten Entscheidung zum Schwangerschaftsabbruch zu dem Ergebnis, dass
+ein schonender Ausgleich zwischen den betroffenen Grundrechten nur durch
+eine Entscheidung zugunsten des Lebensschutzes für den Embryo oder Fötus
+geschaffen werden kann.[^20] In der zweiten Entscheidung zum
+Schwangerschaftsabbruch konkretisiert das BVerfG, dass der Schutz des
+Ungeborenen nur möglich sei, indem man der schwangeren Person
+grundsätzlich den Schwangerschaftsabbruch verbiete.[^21] Gleichzeitig
+erkannte das Gericht jedoch an, dass die Grundrechte der schwangeren
+Person es ebenfalls gebieten, Ausnahmen von der Rechtspflicht zum
+Austragen des Fötus zu schaffen.[^22]
+
+### II. Postmortaler Grundrechtsschutz
+
+In der berühmten **Mephisto-Entscheidung** hat das BVerfG erstmals
+klargestellt, dass die Grundrechte auch über den Tod der
+Grundrechtsträger:in hinaus ihre Wirkung entfalten können. Es wäre mit
+dem Gebot der Unverletzlichkeit der Menschenwürde unvereinbar, wenn der
+Mensch, dem Würde kraft seines Personseins zusteht, in seinem
+**Achtungsanspruch nach dem Tod** erniedrigt oder herabgewürdigt werden
+dürfte. Dementsprechend endet die in Art. 1 I GG aller staatlichen
+Gewalt auferlegte Verpflichtung, den Einzelnen vor Angriffen auf seine
+Menschenwürde zu schützen, nicht mit dem Tod.[^23]
+
+Dabei betonte das BVerfG jedoch auch, dass mit dem Tod das subjektive
+Recht des Grundrechtsträgers erlischt. Schließlich besteht **kein
+Rechtssubjekt mehr**, das Träger eines Grundrechts (insbesondere der
+allgemeinen Handlungsfreiheit) sein könnte.[^24] Die Fortwirkung der in
+allen Grundrechten als Kern enthaltenen Menschenwürdegarantie --
+insbesondere in Form des sogenannten postmortalen
+Persönlichkeitsschutzes -- besteht also in einer objektiv-rechtlich
+wirkenden Schutzpflicht des Staates, nicht in einem subjektiven Recht
+des:der Einzelnen.
+
+## D. Grundrechtsverwirkung
+
+Als Ausfluss des Prinzips der **wehrhaften Demokratie** sieht Art. 18 GG
+eine Verwirkung von Grundrechten vor. Diese Norm ist vor dem Hintergrund
+der Erfahrungen in der Weimarer Republik zu sehen: Anders als die
+Weimarer Reichsverfassung soll das Grundgesetz es nicht zulassen, die
+darin garantierten Freiheiten gezielt einzusetzen, um die
+freiheitlich-demokratische Grundordnung zu untergraben. Art. 18 S. 1 GG
+zählt die Grundrechte auf, die von der Verwirkung betroffen sein können,
+und nennt zugleich die materiellen Voraussetzungen der Verwirkung. Art.
+18 S. 2 GG legt fest, dass allein das BVerfG die Kompetenz hat, die
+Grundrechtsverwirkung und deren Ausmaß auszusprechen. Die
+Grundrechtsverwirkung tritt somit nicht automatisch ein und sie kann
+auch nicht durch die Instanzgerichte ausgesprochen werden.
+
+## E. Grundrechtsverzicht
+
+Aus der Unveräußerlichkeit der Menschenrechte, wie sie in Art. 1 II GG
+bekräftigt wird, ergibt sich, dass niemand auf seine Grundrechte in der
+Weise verzichten kann, dass die Grundrechte insgesamt oder einzelne
+Grundrechte allgemein **veräußert** werden.[^25] Grundsätzlich besteht
+jedoch die Möglichkeit, dass der:die Grundrechtsträger:in in einen
+Grundrechtseingriff im Einzelfall einwilligt. Ist diese Einwilligung
+wirksam, so liegt kein staatlicher Eingriff mehr vor.[^26]
+
+**Klausurtaktik**
+
+Ein möglicher Grundrechtsverzicht ist in der Klausur daher im
+Prüfungspunkt
+[[\"Eingriff\"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+anzusprechen.[^27]
+
+Insbesondere die Grundrechte aus Art. 2 I in Verbindung mit 1 I, Art.
+10, Art. 13 und Art. 14 GG schützen die in den jeweiligen Grundrechten
+enthaltenen Rechtspositionen nur vor einem Eingriff gegen den Willen der
+grundrechtsberechtigten Person.[^28] Die Reichweite der **Einwilligung**
+und des damit einhergehenden punktuellen Grundrechtsverzichts ist durch
+Auslegung zu ermitteln. Wirksam ist die Einwilligung nur, wenn die
+grundrechtsberechtigte Person sich nicht in einer Zwangslage befindet
+und wenn sie die Tragweite der Einwilligung zu überblicken vermag.[^29]
+Andere Grundrechte, insbesondere das Recht auf Leben und die
+Menschenwürde, sind dagegen selbst im Einzelfall für den:die
+Grundrechtsträger:in nicht disponibel, sodass ein Grundrechtsverzicht
+nicht in Frage kommt.
+
+## F. Grundrechtsschutz in Sonderstatusverhältnissen
+
+Nach der mittlerweile überholten **Lehre vom besonderen
+Gewaltverhältnis** sollten für Personen, die in besonderer Abhängigkeit
+zum Staat stehen, die Grundrechte nur eingeschränkt gelten. Insbesondere
+sollte in diesen Bereichen der Vorbehalt des Gesetzes nicht gelten.
+
+In der **Strafgefangenen-Entscheidung** hat das BVerfG der Lehre vom
+besonderen Gewaltverhältnis jedoch eine klare Absage erteilt. Der in
+Art. 1 III GG angeordneten „umfassenden Bindung der staatlichen Gewalt
+an die Grundrechte widerspräche es, wenn im Strafvollzug die Grundrechte
+beliebig oder nach Ermessen eingeschränkt werden könnten".[^30]
+
+Um die Abkehr von der Lehre vom besonderen Gewaltverhältnis auch
+begrifflich deutlich zu machen, werden besondere Näheverhältnisse zum
+Staat nunmehr als **Sonderstatusverhältnisse** bezeichnet. Neben
+Strafgefangenen befinden sich auch Schüler:innen (Art. 7 GG),
+Soldat:innen (Art. 12a, 17a GG), Beamt:innen und Richter:innen (Art. 33
+V GG) in einem solchen Sonderstatusverhältnis.
+
+**Klausurtaktik**
+
+In der Klausur ist in Fällen, in denen es um die Grundrechte von
+Strafgefangenen, Soldat:innen, Beamt:innen, Richter:innen oder
+Schüler:innen geht, im Rahmen der Schutzbereichsprüfung in einem Satz
+anzusprechen, dass möglicherweise die Grundrechte dadurch eingeschränkt
+sein könnten, dass sich die Person in einem sogenannten besonderen
+Gewaltverhältnis befindet. Direkt im zweiten Satz ist aber die Figur des
+besonderen Gewaltverhältnisses abzulehnen. Insbesondere bei Beamt:innen
+ist anschließend dennoch abzugrenzen, ob die hoheitliche Maßnahme die
+Person in ihrer Eigenschaft als grundrechtsberechtigte Privatperson oder
+als Teil der grundrechtsverpflichteten staatlichen Sphäre betrifft.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Natürliche Personen sind aufgrund ihres Menschseins Träger:innen von
+  Grundrechten.
+
+- Nur in Ausnahmefällen ist die Fähigkeit, sich auf Grundrechte zu
+  berufen, eingeschränkt.
+
+- Die wichtigste Einschränkung besteht darin, dass einige Grundrechte
+  nur für deutsche Staatsbürger:innen (und EU-Bürger:innen) gelten.
+
+- Die Grundrechtsfähigkeit ist an die Eigenschaft als menschliches
+  Rechtssubjekt geknüpft. Grundsätzlich beginnt sie mit der Geburt und
+  endet mit dem Tod. Besonders gewichtige Grundrechte wie das Recht auf
+  Leben, die Menschenwürde und das allgemeine Persönlichkeitsrecht
+  entfalten auch vor der Geburt und nach dem Tod ihre Wirkung in Form
+  staatlicher Schutzpflichten.
+
+## Weiterführende Studienliteratur
+
+- Zu Deutschengrundrechten: [Deutscher Bundestag, Wissenschaftliche
+  Dienste, Das Tatbestandsmerkmal der „Deutschen" in den Grundrechten,
+  20.12.2018, Az.: WD 3 -- 3000 -- 430/18]{.underline}
+
+[^1]: Siehe zur Verfassungsbeschwerde Linke, § 10, in diesem Lehrbuch.
+
+[^2]: Siehe zur Prüfung von Schutzbereich und Eingriff bei
+    Freiheitsgrundrechten Ruschemeier, § 5, in diesem Lehrbuch.
+
+[^3]: Siehr, Die Deutschenrechte des Grundgesetzes, 2001, S. 7.
+
+[^4]: Siehe zu den Grundrechtsfunktionen Ruschemeier, § 1, in diesem
+    Lehrbuch.
+
+[^5]: [[BVerfG, Urt. v. 15.1.2002, Az. 1 BvR 1783/99, Rn.
+    31.]{.underline}](https://www.servat.unibe.ch/dfr/bv104337.html#Rn031);
+    andere Ansicht Depenheuer, Art. 8 GG, in: Maunz/Dürig, GG, 92. EL
+    August 2020, Rn. 109; siehe zu den Grundrechtskonkurrenzen Brade, §
+    12, in diesem Lehrbuch.
+
+[^6]: Vgl. [EuGH, Urt. v. 15.7.1964, Rs. 6/64, Slg. 1964/01235, S. 1270
+    --
+    Costa/E.N.E.L](https://curia.europa.eu/juris/liste.jsf?language=de,T,F&num=C-6/64)[.]{.underline};
+    [[BVerfG, Beschl. v. 6.7.2010, Az.: 2 BvR
+    2661/06]{.underline}](https://www.servat.unibe.ch/dfr/bv126286.html#Rn053)
+    = BVerfGE 126, 286 -- Honeywell.
+
+[^7]: Siehe zur Grundrechtsberechtigung juristischer Personen Ramson, §
+    3, in diesem Lehrbuch.
+
+[^8]: Zum Ganzen: Lücke, EuR 2001, 112 (112--114 m.w.N.).
+
+[^9]: Bauer/Kahl, JZ 1995, 1077; Nettesheim, AöR 1994, 261.
+
+[^10]: Lücke, EuR 2001, 112 (116 ff.).
+
+[^11]: Siehe für einen Übungsfall zur Versammlungsfreiheit González
+    Hauck, Fall 6, im OpenRewi Fallbuch.
+
+[^12]: Siehe zur Zulässigkeitsprüfung einer Verfassungsbeschwerde Linke,
+    § 10, in diesem Lehrbuch.
+
+[^13]: [[BVerfG, Beschl. v. 26.5.1970, Az.: 1 BvR 83, 244 und 345/68,
+    Rn.
+    53]{.underline}](https://www.servat.unibe.ch/dfr/bv028243.html#Rn53)
+    = BVerfGE 28, 243 -- Dienstpflichtverweigerung.
+
+[^14]: Siehe zu den Grundrechtsfunktionen Ruschemeier, § 1, in diesem
+    Lehrbuch.
+
+[^15]: Siehe für eine etwas anders akzentuierte Argumentation zum Thema
+    Schwangerschaftsabbruch Schröder, § 18.1 B.I. und Senders, § 18.3
+    A.I.1, in diesem Lehrbuch.
+
+[^16]: [[BVerfG, Urt. v. 25.2.1975, Az.: 1 BvF 1, 2, 3, 4, 5, 6/74, Rn.
+    134]{.underline}](https://www.servat.unibe.ch/dfr/bv039001.html#Rn134)
+    = BVerfGE 39, 1 -- Schwangerschaftsabbruch I.
+
+[^17]: [[BVerfG, Urt. v. 25.2.1975, Az.: 1 BvF 1, 2, 3, 4, 5, 6/74, Rn.
+    134]{.underline}](https://www.servat.unibe.ch/dfr/bv039001.html#Rn134)
+    = BVerfGE 39, 1 -- Schwangerschaftsabbruch I.
+
+[^18]: Das BVerfG bezeichnet schwangere Personen in den Entscheidungen
+    zum Schwangerschaftsabbruch überwiegend als „Mutter". Diese
+    Terminologie wird hier bewusst nicht übernommen. Zum einen wird der
+    Sprachgebrauch, in dem bereits in frühen Stadien einer
+    Schwangerschaft von „Mutter" und „Kind" statt von „schwangerer
+    Person" und „Embryo/Fötus" die Rede ist, dazu verwendet, emotionalen
+    Druck auf Personen auszuüben, die einen Schwangerschaftsabbruch in
+    Betracht ziehen. Zum anderen ist nach dem hier vertretenen
+    Verständnis Mutterschaft eine soziale Rolle, die bewusst übernommen
+    wird und nicht von außen zugeschrieben werden kann. In der
+    feministischen Literatur zum Thema Schwangerschaftsabbruch wird in
+    der Regel erst nach der Geburt von „Mutter" und „Kind" gesprochen,
+    vgl. [[Achtelik, Selbstbestimmte Norm, 2015, S.
+    10]{.underline}](http://gwi-boell.de/sites/default/files/leseprobe_achtelik_selbstbestimmte_norm.pdf|).
+
+[^19]: [[BVerfG, Urt. v. 25.2.1975, Az.: 1 BvF 1, 2, 3, 4, 5, 6/74, Rn.
+    150]{.underline}](https://www.servat.unibe.ch/dfr/bv039001.html#Rn150)
+    = BVerfGE 39, 1 -- Schwangerschaftsabbruch I.
+
+[^20]: [[BVerfG, Urt. v. 25.2.1975, Az.: 1 BvF 1, 2, 3, 4, 5, 6/74, Rn.
+    151]{.underline}](https://www.servat.unibe.ch/dfr/bv039001.html#Rn151)
+    = BVerfGE 39, 1 -- Schwangerschaftsabbruch I.
+
+[^21]: [[BVerfG, Urt. v. 28.5.1993, Az.: 2 BvF 2/90 und 4, 5/92, Rn.
+    154]{.underline}](https://www.servat.unibe.ch/dfr/bv088203.html#Rn154)
+    = BVerfGE 88, 203 -- Schwangerschaftsabbruch II.
+
+[^22]: [[BVerfG, Urt. v. 28.5.1993, Az.: 2 BvF 2/90 und 4, 5/92, Rn.
+    164]{.underline}](https://www.servat.unibe.ch/dfr/bv088203.html#rn164)
+    = BVerfGE 88, 203 -- Schwangerschaftsabbruch II.
+
+[^23]: [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 435/68, Rn.
+    60]{.underline}](https://www.servat.unibe.ch/dfr/bv030173.html#Rn60)
+    = BVerfGE 30, 173 -- Mephisto.
+
+[^24]: [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 435/68, Rn.
+    60]{.underline}](https://www.servat.unibe.ch/dfr/bv030173.html#Rn60)
+    = BVerfGE 30, 173 -- Mephisto.
+
+[^25]: Hillgruber, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 1 Rn. 74.
+
+[^26]: [[BVerfG, Beschl. v. 25.3.1992, Az.: 1 BvR 1430/88, Rn.
+    51]{.underline}](https://www.servat.unibe.ch/dfr/bv085386.html#Rn051)
+    = BVerfGE 85, 386.
+
+[^27]: Siehe zur Struktur der Prüfung von Freiheitsgrundrechten
+    Milas/Ruschemeier, Einleitung vor § 5, in diesem Lehrbuch.
+
+[^28]: Hillgruber, in: BeckOK GG, 46. Ed. 15.2.2021, Art. 1 Rn. 75.
+
+[^29]: Di Fabio, in: Maunz/Dürig, GG, 93. EL Oktober 2020, Art. 2 Abs. 1
+    Rn. 229.
+
+[^30]: [[BVerfG, Beschl. v. 14.3.1972, Az.: 2 BvR 41/71, Rn.
+    18]{.underline}](https://www.servat.unibe.ch/dfr/bv033001.html#abs18)
+    = BVerfGE 33, 1 -- Strafgefangene.

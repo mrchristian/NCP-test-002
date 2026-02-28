@@ -1,0 +1,824 @@
+# § 22.3 Schule -- Art. 7 GG
+
+**Autorin:** Verena Kahl
+
+> **Notwendiges Vorwissen:** [[Einführung in die allgemeinen
+> Grundrechtslehren]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[Religions-, Weltanschauungs- und Gewissensfreiheit -- Art.
+> 4]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG),
+> [[Ehe & Familie -- Art.
+> 6]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Ehe_%26_Familie_-_Art._6_GG)
+>
+> **Lernziel:** komplexe Grundstruktur des Art. 7 GG verstehen,
+> Überblick über dessen einzelne Grundrechte gewinnen
+
+Art. 7 GG stellt ein komplexes Geflecht bestehend aus
+organisationsrechtlichen Vorschriften, institutionellen Garantien sowie
+Grundrechten und grundrechtsgleichen Rechten im Kontext des Schulwesens
+dar. Die Norm ist entstehungsgeschichtlich auch ein Ausdruck
+verschiedener rechtlicher und rechtspolitischer Spannungsfelder. Das
+bisweilen wenig homogen wirkende Konstrukt ist unter anderem geprägt von
+der Unterscheidung von Staat und Gesellschaft, dem kirchlichen Einfluss
+auf die Bildung, Schulaufsicht und Religionsfreiheit, sowie dem
+Verhältnis von bundesverfassungsrechtlicher Regelung und föderalen
+Zuständigkeiten.[^1]
+
+## A. Die staatliche Schulaufsicht, Art. 7 I GG
+
+In grundrechtsdogmatischer Hinsicht fungiert Art. 7 I GG als Schranke
+anderer Grundrechte, beispielsweise des elterlichen Erziehungsrechts aus
+Art. 6 II GG oder der Religionsfreiheit aus Art. 4 GG, und kann somit
+Eingriffe in diese Grundrechte legitimieren.[^2] Ein Ausgleich
+kollidierender Rechte erfolgt wie üblich im Sinne einer praktischen
+Konkordanz.
+
+Art. 7 I GG enthält trotz seiner prominenten Stellung kein Grundrecht,
+sondern eine nicht weniger relevante **organisationsrechtliche
+Bestimmung**. Er unterstellt das gesamte Schulwesen der staatlichen
+Aufsicht (sogenannte **Schulhoheit**) und normiert eine entsprechend
+umfassende Organisations-, Leitungs- und Planungskompetenz.[^3] Darunter
+fallen neben strukturellen Aufgaben und Befugnissen, wie der Errichtung,
+Organisation und Schließung von Schulen, auch die inhaltliche Gestaltung
+und Festlegung von Unterrichtszielen, Ausbildungsgängen sowie Art und
+Inhalt des Schulunterrichts.[^4] Schulen definieren sich in der
+Tradition des Schulrechtlers Hans Heckel als auf Dauer angelegte
+Einrichtungen der Erziehung und des Unterrichts, die über ein
+zusammenhängendes Unterrichtsprogramm verfügen, das bestimmten
+Erziehungs- und Bildungszielen dient.[^5] Die in Art. 7 I GG verankerte
+staatliche Schulhoheit, welche Zuständigkeit der Länder ist, begründet
+zudem einen eigenständigen **staatlichen** **Bildungs- und
+Erziehungsauftrag**, der dem Elternrecht gleichgeordnet ist.[^6]
+
+**Weiterführendes Wissen**
+
+Mit Art. 7 I GG trifft das GG eine Entscheidung für die
+**Kollektivbeschulung** der (schulpflichtigen) Kinder und Jugendlichen
+und überträgt dem Staat damit die Verantwortung, einen Rahmen für das
+gesamte Schulwesen vorzugeben.[^7] Vor diesem Hintergrund wirft das
+sogenannte **Homeschooling** mehrere Rechtsprobleme auf: Wie weit geht
+die Schulpflicht der Kinder und Jugendlichen aus Art. 7 I GG? Schließt
+sie -- auch unter Einbeziehung des ebenfalls verfassungsrechtlich
+garantierten Elternrechts -- eine häusliche Beschulung ganz
+grundsätzlich aus, oder grenzt sie diese Option nur ein?[^8] Ob
+Homeschooling aus Glaubens- und Gewissensgründen zulässig sein sollte,
+bringt weitere Probleme hinsichtlich der sich hier stellenden Frage nach
+der Zumutbarkeit des Schulwesens als solches mit sich.[^9] Eine
+vollständige Übernahme der Lehre durch die Eltern oder durch die von den
+Eltern bestimmten Personen wird durch die Rechtsprechung abgelehnt.[^10]
+Das Homeschooling als vollständige Übernahme der Lehre im häuslichen und
+familiären Kontext ist selbstverständlich abzugrenzen von dem während
+der Covid-19-Pandemie praktizierten Fernunterricht.
+
+## B. Grundrechte im Kontext des Religionsunterrichts, Art. 7 II, III GG
+
+Art. 7 II und III GG enthalten Grundrechte im Kontext des
+Religionsunterrichts in Gestalt sogenannter Leistungs- und Abwehrrechte.
+
+Unter **Religionsunterricht** ist jede schulische Veranstaltung zur
+Glaubensunterweisung zu verstehen. Sie erfolgt in „**konfessioneller
+Positivität und Gebundenheit**" und mit Wahrheitsanspruch hinsichtlich
+des Bekenntnisinhalts und der vermittelten Glaubenssätze der
+Religionsgemeinschaften.[^11] Der Religionsunterricht ist zudem über
+Art. 7 III 1 GG als **Institutsgarantie** verankert.[^12] Dies stellt
+eine Ausnahme zu der grundsätzlichen Trennung von Staat und Kirche und
+der damit einhergehenden Bekenntnisneutralität[^13] des Staates
+dar.[^14] Der Religionsunterricht wird vor der allgemeinen Schulaufsicht
+des Staates aus Art. 7 I GG und dem subjektiven Mitwirkungsrecht der
+Religionsgemeinschaften aus Art. 7 III GG somit zu einer gemeinsamen
+Aufgabe von Staat und Religionsgemeinschaften (sogenannte res
+mixta).[^15]
+
+**Weiterführendes Wissen**
+
+In Abgrenzung zum Religionsunterricht stellt der **Ethikunterricht** auf
+eine reine **Wissen**svermittlung **ohne Bekenntnis**inhalt ab; das kann
+als überkonfessionelle und vergleichende Betrachtung religiöser Lehren
+geschehen. Auch bloße Morallehren, Sittenunterricht oder historisierende
+und relativierende Religionskunde fallen mangels konfessioneller
+Positivität und Gebundenheit nicht unter den Begriff des
+Religionsunterrichts.[^16] Hingegen sind zwischenkirchliche
+Kooperationen sowie bikonfessioneller, ökumenischer oder konfessionell
+geöffneter Religionsunterricht möglich.[^17]
+
+### I. Schutzbereich
+
+#### 1. Teilnahme am Religionsunterricht, Art. 7 II GG
+
+Art. 7 II GG verankert das Recht der Erziehungsberechtigten, über die
+Teilnahme des Kindes am Religionsunterricht zu bestimmen. Dieses Recht
+entspringt einerseits dem elterlichen
+[[Erziehungsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Ehe_%26_Familie_-_Art._6_GG#Anker:Elternrecht)
+des Art. 6 II GG und andererseits der [[Religions- und
+Weltanschauungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG)
+der Eltern aus Art. 4 I, II GG und stellt gleichermaßen eine Ergänzung
+wie auch Konkretisierung dieser Verbürgungen dar.[^18]
+
+**Examenswissen**
+
+Mit Eintritt der sogenannten Religionsmündigkeit entscheidet das Kind
+selbst, ob es am Religionsunterricht teilnehmen möchte. Diese
+Entscheidungsfreiheit gründet verfassungsrechtlich jedoch nicht auf Art.
+7 II GG, sondern folgt aus der Religions- und Weltanschauungsfreiheit
+des Kindes gemäß Art. 4 I, II GG.[^19] Somit haben die
+Erziehungsberechtigten zumindest bis zur Religionsmündigkeit des Kindes
+das Recht, dieses vom Religionsunterricht abzumelden.[^20] Art. 7 II GG
+verbürgt insofern eine Entscheidung über die Nichtteilnahme am
+Religionsunterricht.[^21]
+
+In persönlicher Hinsicht schützt Art. 7 II GG somit nur die
+Erziehungsberechtigten.
+
+Nicht Gegenstand des Art. 7 II GG ist der wertbezogene Ethikunterricht,
+dessen mögliche Einführung sich aus dem Erziehungsrecht des Staates des
+Art. 7 I GG ableitet.[^22]
+
+#### 2. Religionsunterricht als Grundrecht der Religionsausübung, Art. 7 III 1, 2 GG
+
+Die Norm des Art. 7 III 1, 2 GG verbürgt die Religionsausübung in
+Gestalt des **Religionsunterrichts**. Das Besondere hieran ist, dass der
+Religionsunterricht in dem grundsätzlich von Bekenntnisneutralität
+geprägten staatlichen Schulkontext verankert wird und damit auch
+Ausprägung der Ausübung öffentlicher Gewalt ist. In diesem Sinne
+konkretisiert Art. 7 III GG die Religions- und Weltanschauungsfreiheit
+des Art. 4 I, II GG und wird gleichzeitig zum lex specialis von Art. 140
+GG i.V.m. Art. 137 I WRV.[^23] Inhaltlich garantiert er das **Grundrecht
+der Religionsgemeinschaften** auf die Einrichtung und Veranstaltung des
+Religionsunterrichts als ordentliches Lehrfach an allen öffentlichen
+Schulen mit Ausnahme der bekenntnisfreien Schulen.[^24] Somit hat der
+Staat auch die damit einhergehenden Kosten zu tragen.[^25] Insofern
+stellt Art. 7 III GG neben der Institutsgarantie auch ein
+[**[Leistungsgrundrecht]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#a)_Leistungs-_und_Teilhaberechte)
+dar.[^26]
+
+**Examenswissen**
+
+Öffentliche Schulen verstehen sich in Abgrenzung zu sogenannten
+Privatschulen als alle vom Staat getragenen Schulen,[^27] während
+bekenntnisfreie Schulen als sogenannte Weltanschauungsschulen
+beziehungsweise solche Schulen gelten, an denen kein Religionsunterricht
+erteilt wird.[^28]
+
+Eine Religionsgemeinschaft wird klassischerweise definiert als jeder
+„Verband, der die Angehörigen ein und desselben Glaubensbekenntnisses --
+oder mehrerer verwandter Glaubensbekenntnisse -- zu allseitiger
+Erfüllung der durch das gemeinsame Bekenntnis gestellten Aufgaben
+zusammenfaßt."[^29] Der Religionsunterricht steht grundsätzlich allen
+Religionsgemeinschaften unabhängig von ihrer Organisationsform offen,
+sodass der Status einer Körperschaft des öffentlichen Rechts nicht
+erforderlich ist.[^30]
+
+**Weiterführendes Wissen**
+
+Kontrovers diskutiert wird in diesem Rahmen allerdings die
+**Einbeziehung islamischen Religionsunterrichts**. Einwände gibt es in
+formeller, materieller und praktischer Hinsicht: In formeller Hinsicht
+ist unklar, ob der Islam den genauen -- und in sich schon umstrittenen
+-- Anforderungen an die Organisation einer Religionsgemeinschaft genügt.
+Nach Ansicht des BVerwG muss eine Religionsgemeinschaft lediglich ein
+„Minimum an Organisation" vorweisen.[^31] Teilweise vertritt die
+Literatur den Standpunkt, dass es „exakter Regelungen zur
+Mitgliedschaft" bedürfe, weshalb es sich bei den in Deutschland
+ansässigen muslimischen Organisationen überwiegend nicht um
+Religionsgemeinschaften im Sinne des Art. 7 III GG handeln solle.[^32]
+In materieller Hinsicht wird zwar angenommen, dass der islamische
+Religionsunterricht durch den Art. 7 III GG grundsätzlich garantiert
+wird.[^33] Bisweilen wird jedoch vertreten, dass ein ordentlicher
+Islamunterricht erst dann stattfinden solle, wenn die Vereinbarkeit
+(verfassungs-)rechtlicher und pädagogischer Standards sichergestellt
+sei.[^34] Hiergegen wird wiederum vorgebracht, dass von den islamischen
+Religionsgemeinschaften wie von den Kirchen nur ein allgemeiner bona
+fides gegenüber dem Staat gefordert werde.[^35] In praktischer Hinsicht
+fehle es dem Islam in der Bundesrepublik an einem eigenen
+Selbstverständnis und an einer mit den (christlichen) Kirchen
+vergleichbaren religiösen Autorität und damit einer Ansprechpartnerin
+für die nach dem Staatskirchenrecht vorausgesetzte Kooperation zwischen
+Staat und Religionsgemeinschaften.[^36] In der Praxis existieren in den
+Ländern indes eine **Vielzahl von Modellen**, die islamischen
+Religionsunterricht in den Schulen einbeziehen.[^37]
+
+Ob neben den Religionsgemeinschaften auch Schüler:innen und
+Erziehungsberechtigte Grundrechtsträger:innen dieses
+Leistungsgrundrechts sind, ist **strittig**.[^38] Die Garantie des
+Religionsunterrichts als ordentliches Lehrfach macht dieses zum
+**Pflichtfach** und damit zum Teil der Schulpflicht.[^39] Dies schließt
+eine Benotung sowie die Versetzungsrelevanz des Religionsunterrichts mit
+ein.[^40] Als ordentliches Lehr- und Pflichtfach steht der
+Religionsunterricht somit gleichberechtigt neben anderen Fächern.[^41]
+Aus dem Recht auf Erteilung des Religionsunterrichts folgt auch das
+Recht der Religionsgemeinschaften, die Inhalte des Unterrichts nach
+ihrem Selbstverständnis selbst zu bestimmen.[^42] Mithin obliegt den
+Religionsgemeinschaften auch die Entscheidung darüber, ob sie Wert auf
+die konfessionelle Homogenität der Unterrichtsteilnehmenden legen oder
+auch konfessionslose oder -fremde Schüler:innen zum Religionsunterricht
+zulassen.[^43]
+
+**Weiterführendes Wissen**
+
+Während die inhaltliche Gestaltung des Religionsunterrichts als
+grundrechtliche Garantie den Religionsgemeinschaften zusteht, obliegt
+dem Staat aufgrund seiner allgemeinen Schulaufsicht gemäß Art. 7 I GG
+und infolge des Religionsunterrichts als res mixta die Regelung der
+organisatorischen Fragen,[^44] insbesondere die Bereitstellung der
+Lehrvoraussetzungen, die Fachaufsicht über den Unterricht wie auch die
+Dienstaufsicht über die Lehre.[^45]
+
+#### 3. (Negative) Religionsfreiheit von Lehrer:innen
+
+Art. 7 III 3 GG ist ein Grundrecht der Lehrer:innen, denen in
+Konkretisierung ihrer [[(negativen) Glaubens- und
+Weltanschauungsfreiheit gemäß Art. 4, I, II
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#I._Schutzbereich)
+die Ablehnung der Erteilung von Religionsunterricht freisteht.[^46] Sie
+können in Begrenzung der beamtenrechtlichen Direktionsbefugnis mithin
+nicht zur Erteilung von Religionsunterricht verpflichtet werden.[^47]
+Art. 7 III 3 GG fungiert insofern auch als Diskriminierungsverbot, als
+den Lehrenden aus der Weigerung, Religionsunterricht zu erteilen, keine
+Nachteile entstehen dürfen.[^48]
+
+### II. Eingriffe
+
+Im Rahmen des Art. 7 II GG sind Eingriffe in dessen Abwehr- und
+Leistungsrecht möglich.[^49] Ebenso kann ein Eingriff in das aus der
+institutionellen Garantie erwachsende Leistungsrecht des Art. 7 III GG
+erfolgen. Staatliche Maßgaben für die inhaltliche **Gestaltung** des
+Religionsunterrichts stellen Eingriffe in das Grundrecht aus Art. 7 III
+1, 2 GG dar.[^50] Angesichts der organisatorischen Befugnisse des
+Staates besteht für diesen jedoch ein gewisser Spielraum bei der
+Einrichtung des Religionsunterrichts, dessen Ausübung unter die
+Schulaufsicht des Art. 7 I GG fällt und damit kein Eingriff in den
+Schutzbereich des Art. 7 III 1, 2 GG ist.[^51] Allerdings umfasst dieser
+Spielraum nicht solche organisatorischen Maßnahmen, die den
+Religionsunterricht derart beeinträchtigen, dass er tatsächlich nicht
+mehr wahrgenommen werden kann.[^52]
+
+> **Beispiel:** Die Staatlich auferlegte Pflicht zur Teilnahme am
+> beziehungsweise Erteilung des Religionsunterrichts greifen in Art. 7
+> II, III 3 GG ein.[^53] Eine **Ergänzung** des Religionsunterrichts
+> durch einen religiös und weltanschaulich neutralen Ethikunterricht
+> stellt hingegen **keinen Eingriff** in Art. 7 III 1, 2 GG dar, ebenso
+> wenig die Pflicht der Kinder, anstelle des Religionsunterrichts
+> ersatzweise an diesem Unterricht teilzunehmen gegen Art. 7 II GG.[^54]
+
+### III. Verfassungsrechtliche Rechtfertigung
+
+Die Grundrechte aus Art. 7 II, III GG sind nicht mit expliziten
+Schranken versehen und somit vorbehaltlos
+[[gewährleistet]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken).[^55]
+Sie unterliegen folglich den [[verfassungsimmanenten
+Schranken]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#3._Verfassungsimmanente_Schranken),
+welche einen Ausgleich gegenüberstehender Interessen im Wege der
+[[praktischen
+Konkordanz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#dd)_Angemessenheit)
+erfordern.[^56] Im Sinne einer aus der Schulaufsicht folgenden
+Rechtsaufsicht des Staates darf er rechts- und verfassungswidrigen
+Religionsunterricht, beispielsweise in Form von staatsfeindlichen
+Bestrebungen oder Verstößen gegen das Toleranzgebot,[^57] mit
+entsprechenden Maßnahmen entgegentreten.[^58]
+
+## C. Die Privatschulfreiheit, Art. 7 IV, V GG
+
+Art. 7 IV und V GG normieren die Privatschulschulfreiheit.
+
+In Abgrenzung zu den öffentlich-rechtlichen Schulen handelt es sich bei
+Privatschulen um „**Schulen in freier Trägerschaft**", wobei die größte
+Gruppe der Schulträger:innen Kirchen und Religionsgemeinschaften
+sind.[^59] Art. 7 IV und V GG enthalten zum einen ein Grundrecht auf
+Errichtung und Betreibung von Privatschulen im Sinne eines
+**Abwehranspruchs** gegen staatliche Eingriffe.[^60] Zum anderen
+garantiert Art. 7 IV 1 GG Privatschulen als Institution (sogenannte
+**Instituts- oder Einrichtungsgarantie**).[^61] Dies gilt jedoch nur im
+Hinblick auf die Institution Privatschule als solche, die einzelne
+Privatschule genießt hingegen keinen individuellen Bestandsschutz.[^62]
+Während sich Art. 7 IV 1 GG auf Ersatzschulen und Ergänzungsschulen
+bezieht, gelten Art. 7 I 2 bis 4 und Art. 7 V GG nur für
+Ergänzungsschulen.[^63] In Art. 7 IV 1 GG konkretisiert sich die Absage
+an ein staatliches Schulmonopol.[^64] Ersatzschulen sind solche
+Privatschulen, die als Ersatz für eine vorhandene oder geplante
+öffentliche Schule dienen sollen, während der Begriff der
+Ergänzungsschule alle anderen Privatschulen bezeichnet.[^65] Neben dem
+Abwehrrecht und der Institutsgarantie erwächst aus Art. 7 IV GG zudem
+die Pflicht des Staates, das private Ersatzschulwesen neben dem
+öffentlichen Schulwesen zu fördern und seinen Bestand zu schützen,
+sogenannte [**[objektive
+Schutzpflicht]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#b)_Schutzpflichten).[^66]
+Da Schutz und Förderung der Institution „Privatschule" ohne eine
+finanzielle Förderung kaum möglich ist, erstarkt diese objektive
+Schutzpflicht zu einem **Leistungsgrundrecht**.[^67] Eine
+Handlungspflicht des Staates erfolgt jedoch erst dann, wenn das
+Ersatzschulwesen in seinem Bestand gefährdet ist.[^68]
+
+### I. Schutzbereich
+
+Art. 7 IV 1 GG verankert neben der Institutsgarantie und als Ausdruck
+der **Schulvielfalt**[^69] das Grundrecht, Privatschulen in freier
+Trägerschaft zu errichten und zu betreiben.[^70] Die Gründungsfreiheit
+umfasst im Sinne eines klassischen Abwehrrechts auch die personelle,
+finanzielle und inhaltliche Unabhängigkeit.[^71] Dies beinhaltet ein
+entsprechende Gestaltungsfreiheit der jeweiligen Träger\*:innen sowohl
+im Hinblick auf die Organisation der Schule und des Unterrichts
+(**Gestaltung des** **äußeren Schulbetriebs**), wie auch in Bezug auf
+die Konzeption und Auswahl der Fächer, Lehrmethoden, Bildungs- und
+Erziehungsziele und die Erstellung von Lehrplänen (**Gestaltung des
+inneren Schulbetriebs**).[^72]
+
+### Bei der Gründung und dem Betrieb von Ersatzschulen handelt es sich um ein sogenanntes [**[normgeprägtes Grundrecht]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#1._Sachlicher_Schutzbereich).[^73] Aufgrund der Tatsache, dass Ersatzschulen öffentliche Schulen ersetzen,[^74] fallen sie unter den in Art. 7 IV 2 HS 1 verankerten **Genehmigungsvorbehalt**.[^75] Dies beruht auch auf den mit der Ersetzung einhergehenden Gefahren für die Durchsetzung der Ziele des staatlichen Schulwesens.[^76] Verfolgen die Schulen keine staatsfeindlichen oder verfassungswidrigen Erziehungsziele und liegen die Voraussetzungen des Art. 7 IV 3-4, V GG vor, besteht jedoch ein Anspruch auf Erteilung der Genehmigung.[^77]
+
+### II. Eingriff
+
+Eingriffe in die Gründung und den Betrieb von Privatschulen sind
+verhindernde, behindernde oder erschwerende staatliche Ge- oder
+Verbote.[^78] Liegen die Voraussetzungen für die Genehmigung nach Art. 7
+IV, V GG vor, stellt deren Verweigerung ebenfalls einen Eingriff in den
+Schutzbereich des Art. 7 IV GG dar.[^79]
+
+### III. Verfassungsrechtliche Rechtfertigung
+
+Auch Art. 7 IV GG enthält keinen Gesetzesvorbehalt und wird damit
+vorbehaltlos -- im Rahmen der verfassungsimmanenten Schranken --
+gewährt.[^80] Einschränkungen des Art. 7 IV GG können somit nur
+erfolgen, wenn dies zur Wahrung von gleichwertigen Verfassungsgütern
+oder der Verwirklichung der in Art. 7 IV 3 GG genannten Ziele
+erforderlich ist.[^81] Insofern ergibt sich aus der in Art. 7 I GG
+verankerten Schulaufsicht und der aus der res mixta folgenden
+Zuständigkeit für organisatorische Fragen das Recht des Staates zur
+Überwachung des Betriebs der Privatschulen im Hinblick darauf, ob diese
+die Genehmigungsvoraussetzungen fortdauernd erfüllen.[^82] Insofern ist
+die Aufhebung der Genehmigung bei Verstoß gegen die genannten
+Voraussetzungen verfassungsrechtlich legitimiert.[^83] Art. 7 IV 2 GG
+stellt keine Eingriffsermächtigung dar, sondern setzt lediglich den
+Ausgestaltungsrahmen des Art. 7 IV 3-4, V GG voraus.[^84]
+
+## D. Europäische und internationale Bezüge
+
+Auch im Europa- und Völkerrecht finden sich Regelungen, welche die
+Bereiche Schule und Bildung in Bezug nehmen und bisweilen sogar über den
+im Grundgesetz gewährten Schutz hinausgehen.
+
+**Examenswissen**: Auf internationaler Ebene verankert die
+[**[Allgemeine Erklärung der Menschenrechte
+(AEMR)]{.underline}**[^85]](https://digitallibrary.un.org/record/666853?ln=en)
+ein **Recht auf Bildung** in Art. 26 I 1 und sieht darüber hinaus die
+Unentgeltlichkeit des Unterrichts an Elementar- und Grundschulen wie
+auch obligatorischen Elementarunterricht als Konkretisierungen dieses
+Rechts vor. In seinem Absatz 2 zeigt die Norm zudem die Verknüpfungen
+des Rechts auf Bildung mit anderen Menschenrechten als Ziel eben solcher
+Bildung auf.[^86] Rechtsverbindliches Gegenstück zu Art. 26 AEMR ist
+Art. 13 des Internationalen Paktes über wirtschaftliche, soziale und
+kulturelle Rechte,[^87] der ebenfalls das Recht auf Bildung mit
+entsprechenden Konkretisierungen kodifiziert. Besondere praktische
+Relevanz kommt Art. 24 der
+[**[Behindertenrechtskonvention]{.underline}**[^88]](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-15&chapter=4)
+zu, der das Recht von Menschen mit Behinderung auf Bildung normiert und
+zu dessen Verwirklichung die Vertragsstaaten zur Gewährleistung eines
+integrativen beziehungsweise inklusiven Bildungssystems
+verpflichtet.[^89]
+
+**Weiterführendes Wissen**
+
+Die deutsche Ratifikation der UN-Behindertenrechtskonvention führte zu
+vielzähligen Schulgesetznovellen und ist immer noch Anlass für
+kontrovers geführte Debatten,[^90] stellt doch der Grundsatz der
+Inklusion beziehungsweise Integration das deutsche Bildungssystem vor
+vielfältige Herausforderungen.[^91] Ferner von Bedeutung sind Art. 29
+der
+[[UN-Kinderrechtskonvention]{.underline}[^92]](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-11&chapter=4&clang=_en)
+wie auch Art. 7 des [[Internationalen Übereinkommens zur Beseitigung
+jeder Form von
+Rassendiskriminierung.]{.underline}[^93]](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-2&chapter=4)
+
+Im europäischen Kontext spielt Art. 2 des 1. Zusatzprotokolls der
+[**[Europäischen Menschenrechtskonvention
+(EMRK)]{.underline}**](https://dejure.org/gesetze/MRK) eine
+hervorgehobene Rolle.[^94] Er schafft einen Rechtsanspruch auf Bildung
+und bildet damit sowohl ein subjektives Teilhaberecht als auch eine
+entsprechende Institutsgarantie,[^95] welche die Vertragsstaaten --
+unter Verbleib eines weiten Entscheidungsspielraums -- zur Vorhaltung
+einer entsprechenden Bildungsinfrastruktur verpflichten.[^96] Zu den
+Inhaber:innen dieses Rechts gehören auch die in den Vertragsstaaten
+lebenden Ausländer:innen.[^97] Insofern geht Art. 2 des 1.
+Zusatzprotokolls der EMRK sowohl im Hinblick auf die inhaltliche
+Gewährleistung als auch die Grundrechtsträgerschaft über die Regelungen
+des GG hinaus.[^98]
+
+Im Bereich des EU-Rechts orientiert sich das in Art. 14 der
+[**[Europäischen Grundrechtecharta
+(GRCh)]{.underline}**](http://data.europa.eu/eli/treaty/char_2016/oj)
+kodifizierte Recht auf Bildung deutlich an Art. 2 des 1.
+Zusatzprotokolls der EMRK, nimmt jedoch zusätzlich explizit die
+berufliche Aus- und Weiterbildung in Bezug[^99] und sieht in den
+Absätzen 2 und 3 das Recht auf eine unentgeltliche Teilnahme am
+Pflichtschulunterricht ebenso vor wie die Gründungsfreiheit von
+Lehranstalten.[^100]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Art. 7 GG ist ein Konglomerat aus organisationsrechtlichen Normen
+  sowie Abwehr- und Leistungsgrundrechten in den Bereichen
+  Schulaufsicht, Religionsunterricht und Privatschulen. Sein Absatz 1
+  beauftragt als organisationsrechtliche Norm den Staat mit der Aufsicht
+  des Schulwesens.
+
+- Art. 7 II GG garantiert das Bestimmungsrecht der
+  Erziehungsberechtigten über die Teilnahme ihrer Kinder am
+  Religionsunterricht. Das Bestimmungsrecht der Kinder selbst folgt
+  nicht aus Art. 7 II GG, sondern unmittelbar aus der Glaubens- und
+  Gewissensfreiheit des Art. 4 I, II GG.
+
+- Der Religionsunterricht ist eine gemeinsame Aufgabe von
+  Religionsgemeinschaft und Staat (res mixta) und als Institutsgarantie
+  in Art. 7 III 1, 2 GG verankert.
+
+- Mit Art. 7 IV und V GG garantiert das GG die Privatschulfreiheit unter
+  Genehmigungsvorbehalt und erteilt gleichzeitig eine Absage an ein
+  staatliches Schulmonopol.
+
+## Weiterführende Studienliteratur
+
+- Christoph Tangermann, "Homeschooling" aus Glaubens- und
+  Gewissensgründen, ZevKR 51 (2006), S. 393--417
+
+[^1]: Zur Entstehungsgeschichte und Bedeutung des Art. 7 GG vgl.
+    insbesondere Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7
+    Rn. 1 ff.
+
+[^2]: Konstellationen solcher Kollisionen mit Hinweisen auf
+    entsprechende verfassungsrechtliche Rechtsprechung finden sich bei
+    Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl. 2020, §
+    12 Rn. 641, § 15 Rn. 773.
+
+[^3]: Vgl. [[BVerfG, Beschl. v. 24.6.1969, Az.: 2 BvR 446/64, Rn.
+    47]{.underline}](https://www.servat.unibe.ch/Dfr/bv026228.html#rn047)
+    = BVerfGE 26, 228 -- Sorsum.
+
+[^4]: Vgl. [[BVerfG, Urt. v. 6.12.1972, Az.: 1 BvR 230/70 u. 95/71, Rn.
+    84]{.underline}](https://www.servat.unibe.ch/Dfr/bv034165.html#rn084)
+    = BVerfGE 34, 165 -- Förderstufe; [[BVerfG, Beschl. v. 21.12.1977,
+    Az.: 1 BvL 1/75, 1 BvR 147/75, Rn. 98 f., 119
+    f.]{.underline}](https://www.servat.unibe.ch/dfr/bv047046.html#rn098)
+    = BVerfGE 47, 46 -- Sexualkundeunterricht; [[BVerfG, Beschl. v.
+    16.10.1979, Az.: 1 BvR 647/70 u. 7/74, Rn.
+    39]{.underline}](https://www.servat.unibe.ch/dfr/bv052223.html#rn039)
+    = BVerfGE 52, 223 -- Schulgebet; [[BVerfG, Urt. v. 14.7.1998, Az.: 1
+    BvR 1640/97, Rn.
+    125]{.underline}](https://www.servat.unibe.ch/dfr/bv098218.html#rn125)
+    = BVerfGE 98, 218 -- Rechtschreibreform.
+
+[^5]: Vgl. Heckel, Deutsches Privatschulrecht, 1955, 218 m.w.N. Siehe
+    auch Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 59;
+    Badura, in: Maunz/Dürig, GG, 93. EL Okt. 2020, Art. 7 Rn. 11.
+
+[^6]: Vgl. [[BVerfG, Urt. v. 6.12.1972, Az.: 1 BvR 230/70 u. 95/71, Rn.
+    105]{.underline}](https://www.servat.unibe.ch/Dfr/bv034165.html#rn105)
+    = BVerfGE 34, 165 -- Förderstufe; [[BVerfG, Beschl. v. 21.12.1977,
+    Az.: 1 BvL 1/75, 1 BvR 147/75, Rn.
+    99]{.underline}](https://www.servat.unibe.ch/dfr/bv047046.html#rn099)
+    = BVerfGE 47, 46 -- Sexualkundeunterricht. Zum staatlichen
+    Erziehungsauftrag siehe unter anderem Pieroth, DVBl. 1994, 949 (950
+    ff.); Richter, RdJB 2015, 483 ff. Zu den unterschiedlichen
+    Schwerpunkten des staatlichen Erziehungsauftrags einerseits und des
+    elterlichen Erziehungsrechts andererseits sowie entsprechenden
+    Konfliktfällen siehe Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021,
+    Art. 7 Rn. 53 ff.
+
+[^7]: Jestaedt, in: Handbuch des Staatsrechts, Bd. VII, 3. Aufl. 2009, §
+    156 Rn. 88.
+
+[^8]: Kritisch zur Absolutheit der allgemeinen Schulpflicht in Bezug auf
+    Art. 7 I GG Thurn/Reimer, NVwZ 2008, 718 (721).
+
+[^9]: Eine pauschale Unzumutbarkeit ablehnend Jestaedt, in: Handbuch des
+    Staatsrechts, Bd. VII, 3. Aufl. 2009, § 156 Rn. 88. Siehe zum Thema
+    Schulpflicht und elterliches Erziehungsrecht Hebeler/Schmidt, NVwZ
+    2005, 1368 ff. und zum Thema Homeschooling aus Glaubens- und
+    Gewissensgründen Tangermann, ZevKR 51 (2006), 393 ff.
+
+[^10]: Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32 Rn. 37
+    m.w.N. zur Rspr. des BVerfG, BVerwG und EGMR.
+
+[^11]: [[BVerwG, Urt. v. 16.4.2014, Az.: 6 C 11.13, Rn.
+    18]{.underline}](https://www.bverwg.de/160414U6C11.13.0#rn018) mit
+    Verweis auf [[BVerfG, Beschl. v. 25.2.1987, Az.: 1 BvR
+    47/84]{.underline}](http://datenbank.flsp.de/flsp/lpext.dll/Infobase8/r/religionsunterricht/652nr15?fn=document-frame.htm&f=templates&2.0)
+    = BVerfGE 74, 244 (252) -- Religionsunterricht -- Teilnahme am
+    Religionsunterricht eines anderen Bekenntnisses.
+
+[^12]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 785;.
+
+[^13]: Die Bekenntnisneutralität des Staates folgt aus Art. 4 I, II,
+    Art. 3 III 1, Art. 33 III sowie Art. 140 GG i.V.m. Art. 136 I, II,
+    IV GG und Art. 137 I WRV, vgl. Mager, in: v. Münch/Kunig, GG, 7.
+    Aufl. 2021, Art. 4 Rn. 5.
+
+[^14]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 12 Rn. 641, § 16 Rn. 786.
+
+[^15]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    81, 89;.
+
+[^16]: Vgl. [[BVerwG, Urt. v. 16.4.2014, Az.: 6 C 11.13, Rn.
+    18]{.underline}](https://www.bverwg.de/160414U6C11.13.0#rn018) mVa
+    [[BVerfG, Beschl. v. 25.2.1987, Az.: 1 BvR
+    47/84]{.underline}](http://datenbank.flsp.de/flsp/lpext.dll/Infobase8/r/religionsunterricht/652nr15?fn=document-frame.htm&f=templates&2.0)
+    = BVerfGE 74, 244 (252) -- Religionsunterricht.
+
+[^17]: Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl. 2020,
+    § 16 Rn. 790. Siehe allgemein auch Mückl, Religionsunterricht
+    bikonfessionell, ökumenisch, multireligiös, ZevKR 64 (2019), 225 ff.
+
+[^18]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 792. Siehe zum Erziehungsrecht Laing, § 22.2 A.II, in
+    diesem Lehrbuch. Siehe zur Religions- und Weltanschauungsfreiheit
+    Gerbig, § 22.1, in diesem Lehrbuch.
+
+[^19]: Vgl. Badura, in: Maunz/Dürig, 93. EL Okt. 2020, Art. 7 Rn. 84.
+
+[^20]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    77.
+
+[^21]: Vgl. Jeand'Heur/Korioth, Grundzüge des Staatskirchenrechts, 2000,
+    Rn. 312; Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    77.
+
+[^22]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 18.
+
+[^23]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 786.
+
+[^24]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 788.
+
+[^25]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    82.
+
+[^26]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 24. Siehe zu Leistungsrechten einführend Ruschemeier, § 1
+    C.I.2.a), in diesem Lehrbuch.
+
+[^27]: Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl. 2020,
+    § 16 Rn. 788.
+
+[^28]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    88.
+
+[^29]: Vgl. [[BVerwG, Urt. v. 15.6.1995, Az.: 3 C 31.93, Rn. 9
+    m.w.N](https://www.servat.unibe.ch/dfr/vw099001.html).]{.underline}
+    = BVerwGE 99, 1 -- Schächten; [[BVerwG, Urt. v. 23.2.2005, Az.: 6 C
+    2.04 m.w.N](https://www.bverwg.de/230205U6C2.04.0123).]{.underline}
+    = BVerwGE 123, 49 (54 f., 70).
+
+[^30]: Vgl. u.a. [[BVerfG, Urt. v. 19.12.2000, Az.: 2 BvR 1500/97, Rn.
+    95]{.underline}](https://www.servat.unibe.ch/dfr/bv102370.html) =
+    BVerfGE 102, 370 -- Körperschaftsstatus der Zeugen Jehovas.
+
+[^31]: [[BVerwG, Urt. v. 23.02.2005, Az.: 6 C
+    2.04]{.underline}](https://www.bverwg.de/230205U6C2.04.0123) =
+    BVerwGE 123, 49 (55).
+
+[^32]: Siehe Muckel, in: Merten/Papier, Handbuch der Grundrechte in
+    Deutschland und Europa, Bd. IV, 1. Aufl. 2011, § 96 Rn. 46. Kritisch
+    gegenüber zu strengen Anforderungen hingegen Boysen, in: v.
+    Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 92
+
+[^33]: [[BVerwG, Urt. v. 23.2.2005, Az.: 6 C
+    2.04]{.underline}](https://www.bverwg.de/230205U6C2.04.0123) =
+    BVerwGE 123, 49 (69 ff.); Heckel, JZ 54 (1999), 741 (741).
+
+[^34]: Germann, in: Epping/Hillgruber, BeckOK GG, 47. Ed. 15.05.2021,
+    Art. 7 Rn. 56.3.
+
+[^35]: Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 94.
+
+[^36]: So die Einschätzung von Hufen, Staatsrecht II -- Grundrechte, §
+    32 Rn. 45.
+
+[^37]: Zu den unterschiedlichen Modellen siehe [Mediendienst
+    Integration, Islamischer Religionsunterricht in Deutschland, Mai
+    2020](https://mediendienst-integration.de/fileadmin/Dateien/MDI_Informationspapier_Islamischer_Religionsunterricht_Mai_2020.pdf).
+
+[^38]: Für die Annahme einer Grundrechtsträgerschaft von Schüler:innen
+    siehe u.a. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    81. Für eine zusätzliche Grundrechtsträgerschaft der
+    Erziehungsberechtigten siehe Hufen, Staatsrecht II -- Grundrechte,
+    8. Aufl. 2020, § 32 Rn. 21; Badura, in: Maunz/Dürig, GG, 93. EL Okt.
+    2020, Art. 7 GG Rn. 69. Gegen eine über die Religionsgemeinschaften
+    hinausgehende Grundrechtsträgerschaft siehe hingegen
+    Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl. 2020, §
+    16 Rn. 786.
+
+[^39]: Vgl. Mückl, in: Handbuch des Staatsrechts, Bd. VII, 3. Aufl.
+    2009, § 161 Rn. 31.
+
+[^40]: Vgl. [[BVerwG, Urt. v. 6.7.1973, Az.: VII C
+    36/71]{.underline}](http://datenbank.flsp.de/flsp/lpext.dll/Infobase8/r/religionsunterricht/652nr6?fn=document-frame.htm&f=templates&2.0)
+    = BVerwGE 42, 346 (349) = NJW 1973, 1815.
+
+[^41]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 789.
+
+[^42]: Siehe [[BVerfG, Beschl. v. 25.2.1987, Az.: 1 BvR
+    47/84]{.underline}](http://datenbank.flsp.de/flsp/lpext.dll/Infobase8/r/religionsunterricht/652nr15?fn=document-frame.htm&f=templates&2.0)
+    = BVerfGE 74, 244 (252) -- Religionsunterricht.
+
+[^43]: Vgl. [[BVerfG, Beschl. v. 25.2.1987, Az.: 1 BvR
+    47/84]{.underline}](http://datenbank.flsp.de/flsp/lpext.dll/Infobase8/r/religionsunterricht/652nr15?fn=document-frame.htm&f=templates&2.0)
+    = BVerfGE 74, 244 (253) -- Religionsunterricht.
+
+[^44]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 790.
+
+[^45]: Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 82.
+
+[^46]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 791.
+
+[^47]: Vgl. Badura, in: Maunz/Dürig, GG, 93. EL Okt. 2020, Art. 7 Rn.
+    86. Siehe zur (negativen) Glaubens- und Weltanschauungsfreiheit
+    Gerbig, § 22.1 A.I.1., in diesem Lehrbuch.
+
+[^48]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    95.
+
+[^49]: Vgl. Brosius-Gersdorf, in: Dreier, GG, 3. Aufl. 2013, Art. 7 Rn.
+    83.
+
+[^50]: Siehe Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    89 zum Verzicht des Staates auf inhaltliche Einmischung.
+
+[^51]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    82--83.
+
+[^52]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 22.
+
+[^53]: Vgl. Badura, in: Maunz/Dürig, GG, 93. EL Okt. 2020, Art. 7 Rn.
+    83.
+
+[^54]: Vgl. [[BVerfG, Beschl. v. 15.3.2007, Az.: 1 BvR 2780/06, Rn. 26
+    f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/03/rk20070315_1bvr278006.html#rn026)
+    = NVwZ 2008, 72.
+
+[^55]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 793. Siehe zur Einschränkbarkeit des Grundrechts
+    Milas, § 6, in diesem Lehrbuch.
+
+[^56]: Siehe zu verfassungsimmanenten Schranken Milas, § 6 C.II.3, in
+    diesem Lehrbuch. Zur praktischen Konkordanz siehe Milas, § 7,
+    A.II.6.b.dd., in diesem Lehrbuch.
+
+[^57]: Vgl. Geis, in: Friauf/Höfling, Berliner Kommentar zum GG, 11. EL
+    2004, Art. 7 Rn. 61.
+
+[^58]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 23, der dort als Beispiel einen Religionsunterricht anführt,
+    welcher „sich gegen die Gleichberechtigung der Frau, die Trennung
+    von Staat und Kirche, die Gleichberechtigung der Religionen und die
+    Verneinung der negativen Religionsfreiheit richtet".
+
+[^59]: Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32 Rn. 25.
+
+[^60]: Vgl. [[BVerfG, Beschl. v. 14.11.1969, Az.: 1 BvL 24/64, Rn. 23
+    ff.]{.underline}](https://www.servat.unibe.ch/dfr/bv027195.html#rn023)
+    = BVerfGE 27, 195 -- Anerkannte Privatschulen.
+
+[^61]: Vgl. [[BVerfG, Urt. v. 26.3.1957, Az.: 2 BvG 1/55, Rn. 21
+    f.]{.underline}](https://www.servat.unibe.ch/dfr/bv006309.html#rn021)
+    = BVerfGE 6, 309 -- Reichskonkordat; [[BVerfG, Beschl. v. 9.3.1994,
+    Az.: 1 BvR 682, 712/88, Rn.
+    27]{.underline}](https://www.servat.unibe.ch/dfr/bv090107.html#rn027)
+    = BVerfGE 90, 107 -- Waldorfschule/Bayern.
+
+[^62]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    99.
+
+[^63]: Vgl. Kingreen/Poscher, Grundrechte - Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 796.
+
+[^64]: Vgl. [[BVerfG, Urt. v. 6.12.1972, Az.: 1 BvR 230/70 u. 95/71, Rn.
+    125]{.underline}](https://www.servat.unibe.ch/Dfr/bv034165.html#rn125)
+    = BVerfGE 34, 165 -- Förderstufe.
+
+[^65]: Siehe [[BVerfG, Beschl. v. 14.11.1969, Az.: 1 BvL 24/64, Rn. 26
+    f.]{.underline}](https://www.servat.unibe.ch/dfr/bv027195.html#rn26)
+    = BVerfGE 27, 195 -- Anerkannte Privatschulen.
+
+[^66]: Vgl. [[BVerfG, Urt. v. 8.4.1987, Az.: 1 BvL 8, 16/84, Rn. 88
+    ff.]{.underline}](https://www.servat.unibe.ch/dfr/bv075040.html#rn088)
+    = BVerfGE 75, 40 -- Privatschulfinanzierung I. Siehe zur objektiven
+    Schutzpflicht Ruschemeier, § 1 C.I.2.b), in diesem Lehrbuch.
+
+[^67]: Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32 Rn. 31
+    m.w.N. zur rechtlichen Begründung der Leistungsfunktion des
+    Grundrechts aus Art. 7 IV GG.
+
+[^68]: Vgl. [[BVerfG, Urt. v. 8.4.1987, Az.: 1 BvL 8, 16/84, Rn.
+    88]{.underline}](https://www.servat.unibe.ch/dfr/bv075040.html#rn088)
+    = BVerfGE 75, 40 -- Privatschulfinanzierung I.
+
+[^69]: Vgl. [[BVerfG, Urt. v. 8.4.1987, Az.: 1 BvL 8, 16/84, Rn. 87
+    ff.]{.underline}](https://www.servat.unibe.ch/dfr/bv075040.html#rn088)
+    = BVerfGE 75, 40 -- Privatschulfinanzierung I.
+
+[^70]: Vgl. [[BVerfG, Beschl. v. 14.11.1969, Az.: 1 BvL 24/64, Rn. 23
+    ff.]{.underline}](https://www.servat.unibe.ch/dfr/bv027195.html#rn023)
+    = BVerfGE 27, 195 -- Anerkannte Privatschulen.
+
+[^71]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 27.
+
+[^72]: Vgl. [[BVerfG, Beschl. v. 14.11.1969, Az.: 1 BvL 24/64, Rn.
+    24](https://www.servat.unibe.ch/dfr/bv027195.html#rn024)]{.underline}
+    = BVerfGE 27, 195 -- Anerkannte Privatschulen.
+
+[^73]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 797. Siehe zum normgeprägten Grundrecht Eisentraut, §
+    21.1 A.I.1, in diesem Lehrbuch.
+
+[^74]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 797.
+
+[^75]: Zur Unterscheidung von Genehmigung und Anerkennung von
+    Privatschulen vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021,
+    Art. 7 Rn. 106.
+
+[^76]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    102.
+
+[^77]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    102, 104; Badura, in: Maunz/Dürig, GG, 93. EL Okt. 2020, Art. 7 Rn.
+    111 m.w.N. Siehe auch Vogel, DÖV 2008, 895, insbes. 901 ff.
+
+[^78]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 29.
+
+[^79]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 29.
+
+[^80]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 801.
+
+[^81]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 30.
+
+[^82]: Siehe Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    104.
+
+[^83]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 802.
+
+[^84]: Vgl. Kingreen/Poscher, Grundrechte -- Staatsrecht II, 36. Aufl.
+    2020, § 16 Rn. 801.
+
+[^85]: Allgemeine Erklärung der Menschenrechte vom 10.12.1948,
+    Resolution 217 A (III) der Generalversammlung vom 10.12.1948.
+
+[^86]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    45.
+
+[^87]: [[Internationaler Pakt über wirtschaftliche, soziale und
+    kulturelle Rechte vom 16.12.1966, in Kraft getreten am
+    3.1.1976]{.underline}](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-3&chapter=4),
+    BGBl. 1973 II 1569.
+
+[^88]: Übereinkommen über die Rechte von Menschen mit Behinderungen vom
+    13.12.2006, in Kraft getreten am 3.5.2008, BGBl. 2008 II 1419.
+
+[^89]: Vgl. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, § 32
+    Rn. 35.
+
+[^90]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn. 46
+    m.w.N. zu Diskussionen um die Abgrenzung der Begriffe Inklusion und
+    Integration wie auch zu Fragen eines subjektiven Rechts auf Zugang
+    zum Regelunterricht und der Anwendung des Art. 24
+    Behindertenrechtskonvention auf Privatschulen Anwendung findet.
+
+[^91]: Vgl. u.a. Hufen, Staatsrecht II -- Grundrechte, 8. Aufl. 2020, §
+    32 Rn. 39.
+
+[^92]: Übereinkommen über die Rechte des Kindes vom 20.11.1989, in Kraft
+    getreten am 2.9.1990, BGBl. 1992 II 122.
+
+[^93]: Internationalen Übereinkommens zur Beseitigung jeder Form von
+    Rassendiskriminierung vom 7.3.1966, in Kraft getreten am 4.1.1969,
+    BGBl. 1969 II 962.
+
+[^94]: Siehe allgemein zum Recht auf Bildung im Rahmen der EMRK,
+    Langenfeld, RdJB 55 (2007), 412 ff.
+
+[^95]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    47.
+
+[^96]: Vgl. Langenfeld, RdJB 55 (2007), 412 (417).
+
+[^97]: Vgl. Langenfeld, RdJB 55 (2007), 412 (424).
+
+[^98]: Vgl. [[EGMR, Urt. v. 29.6.2007, No.:
+    15472/02]{.underline}](http://hudoc.echr.coe.int/eng?i=001-81356) =
+    NVwZ 2008, 1217 -- FOLGERØ AND OTHERS v. NORWAY; Hufen, Staatsrecht
+    II -- Grundrechte, 8. Aufl. 2020, § 32 Rn. 35.
+
+[^99]: Vgl. Langenfeld, RdJB 55 (2007), 412 (423).
+
+[^100]: Vgl. Boysen, in: v. Münch/Kunig, GG, 7. Aufl. 2021, Art. 7 Rn.
+    44.

@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.54">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>27&nbsp; § 24 Digitalität &amp; Privatsphäre – Testbuch</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./28_chapter.html" rel="next">
+<link href="./26_chapter.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./27_chapter.html"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">§ 24 Digitalität &amp; Privatsphäre</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Testbuch</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/mrchristian/NCP-test-002" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Testbuch.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Testbuch.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Testbuch.docx">
+              <i class="bi bi-file-word pe-1"></i>
+            Download Docx
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Zum Aufbau des Buches</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Abschnitt 1</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Abschnitt 4</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">§ 12 Grundrechtskonkurrenzen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">§ 13 Prüfungsschemata</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Abschnitt 5</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Abschnitt 6</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">§ 18 Körper &amp; Persönlichkeit</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">§ 18.2 Recht auf freie Entfaltung der Persönlichkeit – Art. 2 I i.V.m Art. 1 I GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">§ 18.3 Recht auf Leben und körperliche Unversehrtheit – Art. 2 II GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">§ 18.4 Grundrechtliche Bezüge von Umwelt- und Klimaschutz</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">§ 19 Gleichheit &amp; Nichtdiskriminierung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">§ 19.2 Gleichberechtigungsauftrag – Art. 3 II GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">§ 2 Grundrechtsberechtigung Allgemein</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">§ 20 Kommunikation &amp; Meinung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">§ 20.2 Informationsfreiheit und Medienfreiheiten – Art. 5 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">§ 20.3 Versammlungsfreiheit – Art. 8 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">§ 20.4 Vereinigungsfreiheit – Art. 9 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">§ 20.5 Petitionsrecht – Art. 17 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">§ 21 Wirtschaft &amp; Gemeinwohl</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">§ 21.2 Berufsfreiheit – Art. 12 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">§ 21.3 Koalitionsfreiheit – Art. 9 III GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">§ 22 Religion &amp; Familie</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">§ 22.2 Ehe &amp; Familie -- Art. 6 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">§ 22.3 Schule – Art. 7 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">§ 23 Kunst &amp; Wissenschaft</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27_chapter.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">§ 24 Digitalität &amp; Privatsphäre</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./28_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">§ 24.2 Wohnung als Rückzugsort – Art. 13 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./29_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">§ 24.3 Grundrecht auf informationelle Selbstbestimmung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./30_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">§ 25 Freiheit &amp; Mobilität</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./31_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">§ 25.2 Freizügigkeit – Art. 11 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./32_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">§ 25.3 Schutz vor Ausbürgerung und Auslieferung – Art. 16 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./33_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">§ 25.4 Recht auf Asyl – Art.16a GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./34_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">§ 26 Justiz &amp; Verfahren</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./35_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">§ 26.2 Verfahrensgrundrechte vor Gericht – Art. 101-103 GG</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./36_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">§ 3 Grundrechtsfähigkeit und -berechtigung juristischer Personen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./37_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">§ 4 Grundrechtsbindung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./38_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">Abschnitt 2</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./39_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">§ 6 Einschränkbarkeit des Grundrechts – Schranken</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./40_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Abschnitt 3</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./41_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">§ 9 Mittelbare Drittwirkung der Grundrechte</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./quiz.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">quiz.html</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#vertraulichkeit-der-kommunikation-art.-10-gg" id="toc-vertraulichkeit-der-kommunikation-art.-10-gg" class="nav-link active" data-scroll-target="#vertraulichkeit-der-kommunikation-art.-10-gg"><span class="header-section-number">28</span> § 24.1 Vertraulichkeit der Kommunikation – Art. 10 GG</a>
+  <ul class="collapse">
+  <li><a href="#a.-schutzbereich" id="toc-a.-schutzbereich" class="nav-link" data-scroll-target="#a.-schutzbereich"><span class="header-section-number">28.1</span> A. Schutzbereich</a>
+  <ul class="collapse">
+  <li><a href="#i.-sachlicher-schutzbereich" id="toc-i.-sachlicher-schutzbereich" class="nav-link" data-scroll-target="#i.-sachlicher-schutzbereich"><span class="header-section-number">28.1.1</span> I. Sachlicher Schutzbereich</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><span class="header-section-number">28.1.2</span> </a></li>
+  <li><a href="#ii.-persönlicher-schutzbereich" id="toc-ii.-persönlicher-schutzbereich" class="nav-link" data-scroll-target="#ii.-persönlicher-schutzbereich"><span class="header-section-number">28.1.3</span> II. Persönlicher Schutzbereich</a></li>
+  </ul></li>
+  <li><a href="#b.-eingriff" id="toc-b.-eingriff" class="nav-link" data-scroll-target="#b.-eingriff"><span class="header-section-number">28.2</span> B. Eingriff</a></li>
+  <li><a href="#c.-rechtfertigung" id="toc-c.-rechtfertigung" class="nav-link" data-scroll-target="#c.-rechtfertigung"><span class="header-section-number">28.3</span> C. Rechtfertigung</a>
+  <ul class="collapse">
+  <li><a href="#i.-einschränkbarkeit" id="toc-i.-einschränkbarkeit" class="nav-link" data-scroll-target="#i.-einschränkbarkeit"><span class="header-section-number">28.3.1</span> I. Einschränkbarkeit</a></li>
+  <li><a href="#ii.-grenzen-der-einschränkbarkeit" id="toc-ii.-grenzen-der-einschränkbarkeit" class="nav-link" data-scroll-target="#ii.-grenzen-der-einschränkbarkeit"><span class="header-section-number">28.3.2</span> II. Grenzen der Einschränkbarkeit</a></li>
+  </ul></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1"><span class="header-section-number">28.4</span> </a></li>
+  <li><a href="#d.-konkurrenzen" id="toc-d.-konkurrenzen" class="nav-link" data-scroll-target="#d.-konkurrenzen"><span class="header-section-number">28.5</span> D. Konkurrenzen</a></li>
+  <li><a href="#e.-europäische-und-internationale-bezüge" id="toc-e.-europäische-und-internationale-bezüge" class="nav-link" data-scroll-target="#e.-europäische-und-internationale-bezüge"><span class="header-section-number">28.6</span> E. Europäische und internationale Bezüge</a></li>
+  <li><a href="#zusammenfassung-die-wichtigsten-punkte" id="toc-zusammenfassung-die-wichtigsten-punkte" class="nav-link" data-scroll-target="#zusammenfassung-die-wichtigsten-punkte"><span class="header-section-number">28.7</span> Zusammenfassung: Die wichtigsten Punkte</a></li>
+  <li><a href="#weiterführende-studienliteratur" id="toc-weiterführende-studienliteratur" class="nav-link" data-scroll-target="#weiterführende-studienliteratur"><span class="header-section-number">28.8</span> Weiterführende Studienliteratur</a></li>
+  </ul></li>
+  <li><a href="#vertraulichkeit-und-integrität-informationstechnischer-systeme" id="toc-vertraulichkeit-und-integrität-informationstechnischer-systeme" class="nav-link" data-scroll-target="#vertraulichkeit-und-integrität-informationstechnischer-systeme"><span class="header-section-number">29</span> § 24.4 Vertraulichkeit und Integrität informationstechnischer Systeme</a>
+  <ul class="collapse">
+  <li><a href="#a.-schutzbereich-1" id="toc-a.-schutzbereich-1" class="nav-link" data-scroll-target="#a.-schutzbereich-1"><span class="header-section-number">29.1</span> A. Schutzbereich</a>
+  <ul class="collapse">
+  <li><a href="#i.-sachlicher-schutzbereich-1" id="toc-i.-sachlicher-schutzbereich-1" class="nav-link" data-scroll-target="#i.-sachlicher-schutzbereich-1"><span class="header-section-number">29.1.1</span> I. Sachlicher Schutzbereich</a></li>
+  <li><a href="#ii.-persönlicher-schutzbereich-1" id="toc-ii.-persönlicher-schutzbereich-1" class="nav-link" data-scroll-target="#ii.-persönlicher-schutzbereich-1"><span class="header-section-number">29.1.2</span> II. Persönlicher Schutzbereich</a></li>
+  </ul></li>
+  <li><a href="#b.-eingriff-1" id="toc-b.-eingriff-1" class="nav-link" data-scroll-target="#b.-eingriff-1"><span class="header-section-number">29.2</span> B. Eingriff</a></li>
+  <li><a href="#c.-rechtfertigung-1" id="toc-c.-rechtfertigung-1" class="nav-link" data-scroll-target="#c.-rechtfertigung-1"><span class="header-section-number">29.3</span> C. Rechtfertigung</a>
+  <ul class="collapse">
+  <li><a href="#i.-einschränkbarkeit-1" id="toc-i.-einschränkbarkeit-1" class="nav-link" data-scroll-target="#i.-einschränkbarkeit-1"><span class="header-section-number">29.3.1</span> I. Einschränkbarkeit</a></li>
+  <li><a href="#ii.-grenzen-der-einschränkbarkeit-1" id="toc-ii.-grenzen-der-einschränkbarkeit-1" class="nav-link" data-scroll-target="#ii.-grenzen-der-einschränkbarkeit-1"><span class="header-section-number">29.3.2</span> II. Grenzen der Einschränkbarkeit</a></li>
+  </ul></li>
+  <li><a href="#d.-konkurrenzen-1" id="toc-d.-konkurrenzen-1" class="nav-link" data-scroll-target="#d.-konkurrenzen-1"><span class="header-section-number">29.4</span> D. Konkurrenzen</a></li>
+  <li><a href="#e.-europäische-und-internationale-bezüge-1" id="toc-e.-europäische-und-internationale-bezüge-1" class="nav-link" data-scroll-target="#e.-europäische-und-internationale-bezüge-1"><span class="header-section-number">29.5</span> E. Europäische und internationale Bezüge</a></li>
+  <li><a href="#zusammenfassung-die-wichtigsten-punkte-1" id="toc-zusammenfassung-die-wichtigsten-punkte-1" class="nav-link" data-scroll-target="#zusammenfassung-die-wichtigsten-punkte-1"><span class="header-section-number">29.6</span> Zusammenfassung: Die wichtigsten Punkte</a></li>
+  <li><a href="#weiterführende-studienliteratur-1" id="toc-weiterführende-studienliteratur-1" class="nav-link" data-scroll-target="#weiterführende-studienliteratur-1"><span class="header-section-number">29.7</span> Weiterführende Studienliteratur</a></li>
+  </ul></li>
+  <li><a href="#recht-auf-vergessen" id="toc-recht-auf-vergessen" class="nav-link" data-scroll-target="#recht-auf-vergessen"><span class="header-section-number">30</span> § 24.5 Recht auf Vergessen</a>
+  <ul class="collapse">
+  <li><a href="#a.-schutzbereich-2" id="toc-a.-schutzbereich-2" class="nav-link" data-scroll-target="#a.-schutzbereich-2"><span class="header-section-number">30.1</span> A. Schutzbereich</a>
+  <ul class="collapse">
+  <li><a href="#i.-sachlicher-schutzbereich-2" id="toc-i.-sachlicher-schutzbereich-2" class="nav-link" data-scroll-target="#i.-sachlicher-schutzbereich-2"><span class="header-section-number">30.1.1</span> I. Sachlicher Schutzbereich</a></li>
+  <li><a href="#ii.-persönlicher-schutzbereich-2" id="toc-ii.-persönlicher-schutzbereich-2" class="nav-link" data-scroll-target="#ii.-persönlicher-schutzbereich-2"><span class="header-section-number">30.1.2</span> II. Persönlicher Schutzbereich</a></li>
+  </ul></li>
+  <li><a href="#b.-eingriff-2" id="toc-b.-eingriff-2" class="nav-link" data-scroll-target="#b.-eingriff-2"><span class="header-section-number">30.2</span> B. Eingriff</a></li>
+  <li><a href="#c.-rechtfertigung-2" id="toc-c.-rechtfertigung-2" class="nav-link" data-scroll-target="#c.-rechtfertigung-2"><span class="header-section-number">30.3</span> C. Rechtfertigung</a>
+  <ul class="collapse">
+  <li><a href="#i.-einschränkbarkeit-des-grundrechts" id="toc-i.-einschränkbarkeit-des-grundrechts" class="nav-link" data-scroll-target="#i.-einschränkbarkeit-des-grundrechts"><span class="header-section-number">30.3.1</span> I. Einschränkbarkeit des Grundrechts</a></li>
+  <li><a href="#ii.-grenzen-der-einschränkbarkeit-2" id="toc-ii.-grenzen-der-einschränkbarkeit-2" class="nav-link" data-scroll-target="#ii.-grenzen-der-einschränkbarkeit-2"><span class="header-section-number">30.3.2</span> II. Grenzen der Einschränkbarkeit</a></li>
+  </ul></li>
+  <li><a href="#d.-konkurrenzen-2" id="toc-d.-konkurrenzen-2" class="nav-link" data-scroll-target="#d.-konkurrenzen-2"><span class="header-section-number">30.4</span> D. Konkurrenzen</a></li>
+  <li><a href="#e.-europäische-und-internationale-bezüge-2" id="toc-e.-europäische-und-internationale-bezüge-2" class="nav-link" data-scroll-target="#e.-europäische-und-internationale-bezüge-2"><span class="header-section-number">30.5</span> E. Europäische und internationale Bezüge</a></li>
+  <li><a href="#zusammenfassung-der-wichtigsten-punkte" id="toc-zusammenfassung-der-wichtigsten-punkte" class="nav-link" data-scroll-target="#zusammenfassung-der-wichtigsten-punkte"><span class="header-section-number">30.6</span> Zusammenfassung der wichtigsten Punkte</a></li>
+  <li><a href="#weiterführende-studienliteratur-2" id="toc-weiterführende-studienliteratur-2" class="nav-link" data-scroll-target="#weiterführende-studienliteratur-2"><span class="header-section-number">30.7</span> Weiterführende Studienliteratur</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/mrchristian/NCP-test-002/edit/main/27_chapter.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/mrchristian/NCP-test-002/blob/main/27_chapter.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/mrchristian/NCP-test-002/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">§ 24 Digitalität &amp; Privatsphäre</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Die <strong>Privatsphäre</strong> wird aus dem allgemeinen Persönlichkeitsrecht <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Privatsphäre"><u>abgeleitet</u></a> und schützt einen Raum der Privatheit, des Höchstpersönlichen, des Eigenen, der anderen nicht zugänglich ist. Hieraus haben sich unterschiedliche Grundrechte entwickelt, die den privaten Bereich auf unterschiedliche Weise spezifizieren. Das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG"><u>Grundrecht aus Art. 13 GG</u></a> schützt den konkreten <strong>physischen</strong> Rückzugsraum (insbesondere die Wohnung). Hingegen werden alle Arten der <strong>Kommunikation</strong> vom Brief bis zur digitalen Nachricht über <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_der_Kommunikation_-_Art._10_GG"><u>Art. 10 GG</u></a> geschützt.</p>
+<p>Der Schutz der Privatsphäre wird schwieriger, je mehr Daten es gibt, aus denen sich Informationen über Personen gewinnen lassen. Diese Informationen können sich aus dem Inhalt der Kommunikation mit anderen, der Ausgestaltung und Nutzung des eigenen räumlichen Rückzugsortes, gespeicherten Daten auf digitalen Endgeräten oder aus Internetquellen ergeben. Aufgrund der <strong>„Digitalität”</strong><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> von Staat und Gesellschaft sind elektronisch gespeicherte Informationen schneller und in größerer Anzahl verfügbar. Durch technische Entwicklungen kann sich auch die Intensität von Grundrechtseingriffen erhöhen, zum Beispiel durch die vollautomatisierte Auswertung großer Datenmengen. Dabei ist die Privatsphäre sowohl durch zunehmende staatliche Ermittlungs- und Überwachungstätigkeit aus abwehrrechtlicher Perspektive als auch durch die Datensammlung großer Digitalkonzerne nach objektiven Grundrechtsmaßstäben gefährdet.</p>
+<p>In den letzten Jahrzehnten hat das BVerfG verschiedene Grundrechte gestärkt und <strong>ausdifferenziert</strong>, um auf besondere Bedrohungsszenarien der Datenverarbeitung durch Großcomputer zu reagieren. Bereits in seinem Urteil zur Volkszählung aus dem Jahr 1983 begründete das Gericht das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung"><u>Grundrecht auf informationelle Selbstbestimmung</u></a>. Der passive Schutz der Privatsphäre wird ergänzt durch die aktive Gestaltung personenbezogener Daten. Auch das vom EuGH übernommene <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Recht_auf_Vergessen"><u>Recht auf Vergessenwerden</u></a> gibt den Betroffenen das Recht, Daten über die eigene Person zu beeinflussen. Hingegen steht das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme"><u>Recht auf Vertraulichkeit und Integrität informationstechnischer Systeme</u></a> eher in der Tradition eines abgeschirmten Privatsphärenschutzes; es schützt lediglich persönliche digitale Systeme.</p>
+<p>Die <strong>Sicherheitsgesetzgebung</strong> der letzten Jahre verfolgte oft das Ziel, die Kompetenzen von Polizei und Geheimdiensten auszuweiten, um so immer tiefer in die Privatsphäre der Bürger:innen eingreifen zu können. Die Änderung des Bundeskriminalamtgesetzes (BKAG), zur Antiterrordatei, zu den Befugnissen des Bundesnachrichtendienstes (BND) oder die erweiterte Nutzung von Bestandsdaten wurden vom BVerfG für verfassungswidrig erklärt. Eingriffe in die Privatsphäre liegen im Spannungsfeld der Argumentationslinien nach mehr Sicherheit einerseits und der Erhaltung von Freiheitsrechten andererseits und sind deshalb oft Gegenstand politischer Debatten.</p>
+<section id="vertraulichkeit-der-kommunikation-art.-10-gg" class="level1" data-number="28">
+<h1 data-number="28"><span class="header-section-number">28</span> § 24.1 Vertraulichkeit der Kommunikation – Art. 10 GG</h1>
+<p><strong>Autor:</strong> <a href="https://de.wikibooks.org/wiki/Benutzer:Maximilian.Petras"><u>Maximilian Petras</u></a></p>
+<blockquote class="blockquote">
+<p><strong>Notwendiges Vorwissen:</strong> <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung"><u>Grundrechtsberechtigung</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung"><u>Grundrechtsbindung</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht"><u>Freiheitsgrundrechte</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen"><u>Konkurrenzen</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung"><u>Grundrecht auf informationelle Selbstbestimmung</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme"><u>IT-Grundrecht</u></a></p>
+<p><strong>Lernziel:</strong> Brief-, Post- und Fernmeldegeheimnis verstehen und voneinander abgrenzen können</p>
+</blockquote>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+<p>Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte einfach deine Smartphone-Kamera vor den Kasten mit den Punkten (QR-Code).</p>
+<p><a href="https://www.gesetze-im-internet.de/gg/art_10.html"><u>Art. 10 GG</u></a> gewährleistet die Privatheit der individuellen Kommunikation auf Distanz.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Hierbei soll verhindert werden, dass der freie Fluss des Informationsaustausches zwischen den Bürger:innen durch die Sorge um die Möglichkeit einer staatlichen Überwachung gehemmt wird.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Gerade wenn Telekommunikationseinrichtungen genutzt werden, ist die Kommunikation einer besonderen Gefährdung der Kenntnisnahme durch Dritte ausgesetzt und erfordert einen besonderen Schutz.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<section id="a.-schutzbereich" class="level2" data-number="28.1">
+<h2 data-number="28.1" class="anchored" data-anchor-id="a.-schutzbereich"><span class="header-section-number">28.1</span> A. Schutzbereich</h2>
+<section id="i.-sachlicher-schutzbereich" class="level3" data-number="28.1.1">
+<h3 data-number="28.1.1" class="anchored" data-anchor-id="i.-sachlicher-schutzbereich"><span class="header-section-number">28.1.1</span> I. Sachlicher Schutzbereich</h3>
+<p>Art. 10 GG schützt drei unterschiedliche Kommunikationsformen: das Postgeheimnis, das Briefgeheimnis und das Fernmeldegeheimnis.</p>
+<section id="brief--und-postgeheimnis" class="level4" data-number="28.1.1.1">
+<h4 data-number="28.1.1.1" class="anchored" data-anchor-id="brief--und-postgeheimnis"><span class="header-section-number">28.1.1.1</span> 1. Brief- und Postgeheimnis</h4>
+<p>Das <strong>Briefgeheimnis</strong> spezifiziert den Schutz der Privatheit der Sendung selbst. Geschützt wird jede individuelle Mitteilung, unabhängig ob es sich um einen Brief, ein Paket oder eine Postkarte handelt.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Der Schutz gilt unabhängig von der befördernden Organisation.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>Das <strong>Postgeheimnis</strong> begründet eine <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Schutzpflichten"><u>Schutzpflicht des Staates</u></a> gegenüber den Kommunikationsteilnehmer:innen.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> Der Staat muss gewährleisten, dass die Privatheit der Kommunikation auch bei privaten Unternehmen gewahrt wird. Eine einfachgesetzliche Konkretisierung des Postgeheimnisses findet sich in <a href="https://www.gesetze-im-internet.de/postg_1998/__39.html"><u>§ 39 Postgesetz</u></a>.</p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Früher war die komplette Postbeförderung staatlich organisiert. Weil die Exekutive hier das Monopol besaß, wurde das Grundrecht des Postgeheimnisses geschaffen. In den letzten Jahren ist die Bundespost privatisiert worden. Außerdem sind mehrere private Anbieter auf den Markt gekommen. Was daraus für das Postgeheimnis in Art. 10 GG folgt, ist umstritten.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> Zumindest <a href="https://www.gesetze-im-internet.de/gg/art_87f.html">Art. 87f I GG</a> deutet darauf hin, dass es sich bei dem Markt der Telekommunikation um eine besondere Konstellation handelt und der Staat diese über entsprechende Schutzpflichten garantieren muss.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p><strong>Klausurtaktik</strong></p>
+<p>Zwischen Post- und Briefgeheimnis kann es zu <strong>Überschneidungen</strong> kommen, wobei kein Vorrangverhältnis, sondern <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen#Anker:Idealkonkurrenz"><u>Idealkonkurrenz</u></a> besteht.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> Für die Klausur wird das eher <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen#Anker:Fallbearbeitung"><u>weniger Auswirkungen</u></a> haben und die Grundrechte sollten hintereinander geprüft werden.</p>
+</section>
+<section id="fernmeldegeheimnis" class="level4" data-number="28.1.1.2">
+<h4 data-number="28.1.1.2" class="anchored" data-anchor-id="fernmeldegeheimnis"><span class="header-section-number">28.1.1.2</span> 2. Fernmeldegeheimnis</h4>
+<p>Aufgrund der zunehmenden Digitalisierung der Kommunikation ist das Fernmeldegeheimnis inzwischen wichtiger als Brief und Post. Gerade hier sind Informationen besonders leicht durch externe Personen zu erlangen und auszuwerten.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a> Das Fernmeldegeheimnis schützt die Kommunikation über Telekommunikationseinrichtungen (Telefon, Internet) unabhängig von dessen Inhalt.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> Die kommunizierenden Personen sind durch Art. 10 GG so zu stellen als wären sie anwesend.<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a> Nicht geschützt ist Massenkommunikation (an eine beliebig große Öffentlichkeit).</p>
+<p>Gleichzeitig sind auch die <strong>Umstände</strong> der Kommunikation geschützt. Dazu gehört insbesondere, ob, wann und wie oft zwischen welchen Personen Nachrichten ausgetauscht worden sind.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a> Auch aus diesen Daten lassen sich wesentliche Informationen über eine Person gewinnen, selbst wenn die Inhalte der Kommunikation nicht bekannt sind.</p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> A ruft bei seiner Psychotherapeutin an, um einen Termin zu vereinbaren. Die konkreten Gesprächsinhalte sind den überwachenden Behörden nicht bekannt. Aber die Tatsache, dass psychische Hilfe in Anspruch genommen werden muss, ist eine weitreichende Information.</p>
+</blockquote>
+<p>Der Schutz des Art. 10 GG reicht nur solange, wie der <strong>Vorgang der Kommunikation</strong> andauert, da mit Ankunft bei dem:der Empfänger:in die typischen Gefahren des nicht beherrschbaren Kommunikationsvorgangs entfallen.<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Speziell bei E-Mails geht das BVerfG davon aus, dass der Kommunikationsvorgang andauert, solange die Mails noch auf dem Mailserver des Providers gespeichert sind.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a> Überhaupt ist die Abgrenzung, wann der Vorgang noch andauert und wann er schon vorbei ist, in der Praxis häufig schwierig.<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a></p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Die Polizei überwacht die Telefongespräche und Bewegungsdaten eines Verdächtigen, die jener über sein Mobiltelefon vornimmt. In diesem Fall ist Art. 10 GG einschlägig. Sobald die Polizei aber die Wohnung durchsucht und das Handy mitnimmt, um die Daten auszulesen, wäre Art. 10 GG nicht mehr einschlägig.</p>
+</blockquote>
+<p>Der Schutz von Art. 10 GG gilt in <strong>örtlicher Hinsicht</strong> auch für Ausländer:innen im Ausland. Die deutsche Staatsgewalt ist hier schon wegen Art. 1 III GG <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung#Anker:Extraterritorial"><u>umfassend gebunden</u></a>.<a href="#fn18" class="footnote-ref" id="fnref18" role="doc-noteref"><sup>18</sup></a></p>
+<p>Den Staat trifft gegenüber privaten Telekommunikationsanbietern eine Schutzpflicht. Diese wird primär über einfachgesetzliche Normen, wie <a href="https://www.gesetze-im-internet.de/tkg_2004/__88.html">§ 88 TKG</a>, <a href="https://dejure.org/gesetze/StGB/201.html">§§ 201 ff.&nbsp;StGB</a> oder <a href="https://www.gesetze-im-internet.de/postg_1998/__39.html">§ 39 PostG</a> erfüllt. Gleichzeitig entfaltet Art. 10 GG gegenüber privaten Anbietern von Telekommunikation eine <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung">mittelbare Drittwirkung</a>.<a href="#fn19" class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a></p>
+</section>
+</section>
+<section id="section" class="level3" data-number="28.1.2">
+<h3 data-number="28.1.2" class="anchored" data-anchor-id="section"><span class="header-section-number">28.1.2</span> </h3>
+</section>
+<section id="ii.-persönlicher-schutzbereich" class="level3" data-number="28.1.3">
+<h3 data-number="28.1.3" class="anchored" data-anchor-id="ii.-persönlicher-schutzbereich"><span class="header-section-number">28.1.3</span> II. Persönlicher Schutzbereich</h3>
+<p>Bei Art. 10 GG handelt es sich nicht um ein sogenanntes <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Jedermann"><u>„Deutschengrundrecht”</u></a>.<a href="#fn20" class="footnote-ref" id="fnref20" role="doc-noteref"><sup>20</sup></a> Deshalb sind auch Ausländer:innen geschützt. Inländische juristische Personen sind gemäß Art. 19 III GG <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen"><u>ebenfalls geschützt</u></a>, was auch für juristische Personen aus der EU gilt.<a href="#fn21" class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a></p>
+</section>
+</section>
+<section id="b.-eingriff" class="level2" data-number="28.2">
+<h2 data-number="28.2" class="anchored" data-anchor-id="b.-eingriff"><span class="header-section-number">28.2</span> B. Eingriff</h2>
+<p>Ein Eingriff ist jede „Kenntnisnahme, Aufzeichnung und Verwertung von kommunikativen Daten”<a href="#fn22" class="footnote-ref" id="fnref22" role="doc-noteref"><sup>22</sup></a> durch staatliche Stellen.</p>
+<p><strong>Examenswissen</strong></p>
+<p>Ein solcher Eingriff kann ausnahmsweise entfallen, wenn die Daten technisch bedingt miterfasst, aber sofort danach <strong>spurenlos ausgesondert</strong> werden.<a href="#fn23" class="footnote-ref" id="fnref23" role="doc-noteref"><sup>23</sup></a>. Für den staatlichen Eingriff reicht es auch, wenn private Telekommunikationsanbieter:innen verpflichtet werden, die Daten für eine potentielle staatliche Durchsuchung zu speichern, wie dies bei der sogenannten <strong>Vorratsdatenspeicherung</strong> der Fall ist.<a href="#fn24" class="footnote-ref" id="fnref24" role="doc-noteref"><sup>24</sup></a></p>
+<p>Typischerweise bleibt der Eingriff selbst aufgrund der Heimlichkeit der Maßnahme von den Betroffenen unbemerkt.</p>
+<p><strong>Klausurtaktik</strong></p>
+<p>In der Zulässigkeit der Verfassungsbeschwerde wird dieser Punkt bei der Betroffenheit (selbst und gegenwärtig) der Maßnahme relevant. Gerade wenn sich die Verfassungsbeschwerde gegen ein Gesetz wendet, dass lediglich die Kompetenz für Überwachungsmaßnahmen enthält, ist wegen der Heimlichkeit nicht klar, ob überhaupt überwacht worden ist. Deshalb fordert das BVerfG nur, dass die Beschwerdeführer:in mit einiger Wahrscheinlichkeit geltend machen kann, durch die Überwachungsmaßnahme betroffen zu sein.<a href="#fn25" class="footnote-ref" id="fnref25" role="doc-noteref"><sup>25</sup></a></p>
+<p>Gerade nicht geschützt ist das <strong>Vertrauen der Kommunikationspartner:innen</strong> untereinander. Sofern eine beteiligte Person eine andere Person heimlich mithören lässt, fällt dies nicht unter den Schutz des Art. 10 GG, da hier die Telekommunikationseinrichtung selbst intakt ist.<a href="#fn26" class="footnote-ref" id="fnref26" role="doc-noteref"><sup>26</sup></a> Die Betroffenen sind hier durch das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung"><u>Grundrecht auf informationelle Selbstbestimmung</u></a> geschützt.<a href="#fn27" class="footnote-ref" id="fnref27" role="doc-noteref"><sup>27</sup></a></p>
+</section>
+<section id="c.-rechtfertigung" class="level2" data-number="28.3">
+<h2 data-number="28.3" class="anchored" data-anchor-id="c.-rechtfertigung"><span class="header-section-number">28.3</span> C. Rechtfertigung</h2>
+<section id="i.-einschränkbarkeit" class="level3" data-number="28.3.1">
+<h3 data-number="28.3.1" class="anchored" data-anchor-id="i.-einschränkbarkeit"><span class="header-section-number">28.3.1</span> I. Einschränkbarkeit</h3>
+<p>Gemäß Art. 10 II 1 GG bedürfen Eingriffe in das Grundrecht einer gesetzlichen Grundlage, die ausreichend <strong>bestimmt</strong> sein muss.<a href="#fn28" class="footnote-ref" id="fnref28" role="doc-noteref"><sup>28</sup></a> Die Voraussetzungen an eine solche Norm hat das BVerfG aus dem Volkszählungsurteil mit dem dort geschaffenen <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung"><u>Grundrecht auf informationelle Selbstbestimmung</u></a> übertragen. Voraussetzungen und Umfang der Eingriffsermächtigungen müssen sich klar und für einzelne Personen erkennbar aus dem Gesetz ergeben, wobei insbesondere der Zweck der Maßnahme aufgeführt werden muss.<a href="#fn29" class="footnote-ref" id="fnref29" role="doc-noteref"><sup>29</sup></a> Auch die Befugnisse der Geheimdienste müssen sich hinreichend klar aus dem Gesetz ergeben, weil diese verdeckt und somit besonders intransparent arbeiten.<a href="#fn30" class="footnote-ref" id="fnref30" role="doc-noteref"><sup>30</sup></a> Zweckänderungen bedürfen wiederum der gesetzlichen Grundlage.</p>
+<p><strong>Examenswissen</strong></p>
+<p>In den zugrundeliegenden Normen der Sicherheitsbehörden müssen zum Beispiel Gesamthaushalt, Personalstärke, konkrete Befugnisse zur Überwachung sowie die interne Verteilung der Verantwortlichkeiten enthalten sein. Speziell für die Überwachung bestimmter Personen müssen konkrete Eingriffsschwellen definiert werden.<a href="#fn31" class="footnote-ref" id="fnref31" role="doc-noteref"><sup>31</sup></a> In Bezug auf die <strong>Übermittlung von Geheimdienstdaten</strong> an ausländische Geheimdienste muss zum Beispiel ein hinreichend gewichtiges Rechtsgut kombiniert mit einer konkretisierten Gefahrenlage oder einem hinreichend konkretisierten Tatverdacht vorliegen.<a href="#fn32" class="footnote-ref" id="fnref32" role="doc-noteref"><sup>32</sup></a></p>
+</section>
+<section id="ii.-grenzen-der-einschränkbarkeit" class="level3" data-number="28.3.2">
+<h3 data-number="28.3.2" class="anchored" data-anchor-id="ii.-grenzen-der-einschränkbarkeit"><span class="header-section-number">28.3.2</span> II. Grenzen der Einschränkbarkeit</h3>
+<p>Zunächst muss bei der Prüfung der Angemessenheit eines Eingriffs auf den Sinn und Zweck des Art. 10 GG abgestellt werden. Geschützt wird der freie Informationsfluss zwischen den Bürger:innen. Gerade auf der Ebene der Verhältnismäßigkeit ergeben sich nach dem BVerfG verschiedene konkrete Vorkehrungen für die <strong>Rechtfertigung</strong> der jeweiligen Maßnahmen.</p>
+<p><strong>Klausurtaktik</strong></p>
+<p>In der Klausur sind die folgenden Kriterien zu berücksichtigen: die Gewichtung des durch eine Überwachungsmaßnahme geschützten Rechtsgutes, Sicherungen durch Verfahren (vor allem Kontrolle durch Gericht), Wahrung der Intimsphäre, Löschpflichten und Grundsätze der Zweckbindung.<a href="#fn33" class="footnote-ref" id="fnref33" role="doc-noteref"><sup>33</sup></a></p>
+<p>Bei der Angemessenheitsprüfung muss die <strong>Schwere</strong> der individuellen Überwachungsmaßnahme bestimmt werden. Der Eingriff ist intensiver, sofern eine Person gezielt überwacht wird, als wenn Kommunikationsströme im Rahmen der strategischen Überwachung im Ausland ganz allgemein auf bestimmte Schlagwörter gescannt werden.<a href="#fn34" class="footnote-ref" id="fnref34" role="doc-noteref"><sup>34</sup></a> Gleichzeitig können mehrere Überwachungsmaßnahmen (zum Beispiel durch unterschiedliche Behörden) zusammentreffen, wodurch die Eingriffsintensität insgesamt erhöht wird (additiver Grundrechtseingriff, Überwachungsgesamtrechnung).<a href="#fn35" class="footnote-ref" id="fnref35" role="doc-noteref"><sup>35</sup></a> Gerade im Zuge jüngst ausgeweiteter Überwachungsbefugnisse wird eine Überwachungs-Gesamtbilanz <a href="https://netzpolitik.org/2021/ueberwachungsgesamtrechnung-das-geflecht-aus-gesetzen-bleibt-undurchsichtig"><u>wieder diskutiert</u></a>.<a href="#fn36" class="footnote-ref" id="fnref36" role="doc-noteref"><sup>36</sup></a></p>
+<p>Betroffene Personen haben aufgrund von Art. 10 GG einen Anspruch auf Kenntnis von Maßnahmen der Fernmeldeüberwachung. Daraufhin folgen Rechte auf Löschung und Berichtigung.<a href="#fn37" class="footnote-ref" id="fnref37" role="doc-noteref"><sup>37</sup></a></p>
+<p><strong>Examenswissen</strong></p>
+<p>In Art. 10 II 2 GG findet sich ein qualifizierter Gesetzesvorbehalt, der heimliche Eingriffe in die Telekommunikation durch die <strong>Geheimdienste</strong> möglich macht und gleichzeitig das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Rechtsschutz_-_Art._19_IV_GG"><u>Grundrecht aus Art. 19 IV GG</u></a> einschränkt.<a href="#fn38" class="footnote-ref" id="fnref38" role="doc-noteref"><sup>38</sup></a> Behördliche Überwachung muss einer kontinuierlichen, unabhängigen Rechtskontrolle unterliegen, da hier individueller Rechtsschutz schwer zu erlangen ist.<a href="#fn39" class="footnote-ref" id="fnref39" role="doc-noteref"><sup>39</sup></a></p>
+<p>Ein <strong>Richtervorbehalt</strong> wie in <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG"><u>Art. 13 GG</u></a> ist in Art. 10 GG gerade nicht enthalten.<a href="#fn40" class="footnote-ref" id="fnref40" role="doc-noteref"><sup>40</sup></a> Ausnahmsweise kann sich ein solcher jedoch aus der Schwere des Eingriffs ergeben.<a href="#fn41" class="footnote-ref" id="fnref41" role="doc-noteref"><sup>41</sup></a></p>
+<p>Speziell bei anlassloser Massenüberwachung im Ausland ergeben sich einige besondere Anforderungen. Zwar ist bei der Prüfung der Verhältnismäßigkeit zu berücksichtigen, dass die Überwachung im Ausland weniger schwer wiegt als im Inland, da die überwachten Personen nicht gleichzeitig der deutschen Staatsgewalt ausgesetzt sind.<a href="#fn42" class="footnote-ref" id="fnref42" role="doc-noteref"><sup>42</sup></a> Allerdings ist die anlasslose Massenüberwachung gleichzeitig sehr weitreichend, weil viele Bereiche des Alltages digitalisiert sind und die Menge der kommunizierten Daten beständig wächst. Mag die Überwachung zunächst anlasslos erfolgen, können die Daten mittels Sprach- und Bilderkennung automatisch individualisiert werden.<a href="#fn43" class="footnote-ref" id="fnref43" role="doc-noteref"><sup>43</sup></a> Gleichzeitig müsse die Auslandsüberwachung möglichst breit erfolgen, um die für die Handlungsfähigkeit der Bundesrepublik notwendigen Informationen zu erlangen.<a href="#fn44" class="footnote-ref" id="fnref44" role="doc-noteref"><sup>44</sup></a> All das bedeutet nicht, dass die Überwachung rechtlich nicht eingehegt wird. Im Gegenteil hat das Bundesverfassungsgericht hier zahlreiche Kriterien wie zum Beispiel Filtertechniken, spezifische Zwecke der Maßnahmen, geographische Begrenzungen oder Vorgaben für Löschpflichten festgelegt.<a href="#fn45" class="footnote-ref" id="fnref45" role="doc-noteref"><sup>45</sup></a></p>
+</section>
+</section>
+<section id="section-1" class="level2" data-number="28.4">
+<h2 data-number="28.4" class="anchored" data-anchor-id="section-1"><span class="header-section-number">28.4</span> </h2>
+</section>
+<section id="d.-konkurrenzen" class="level2" data-number="28.5">
+<h2 data-number="28.5" class="anchored" data-anchor-id="d.-konkurrenzen"><span class="header-section-number">28.5</span> D. Konkurrenzen</h2>
+<p>Die informationelle Selbstbestimmung wird wegen des spezielleren Anwendungsbereiches von Art. 10 GG durch diesen verdrängt.<a href="#fn46" class="footnote-ref" id="fnref46" role="doc-noteref"><sup>46</sup></a></p>
+<p>Das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme"><u>Recht auf Integrität und Vertraulichkeit informationstechnischer Systeme</u></a> oder der Schutz aus <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG"><u>Art. 13 GG</u></a> ist gegenüber Art. 10 GG vorrangig einschlägig, wenn die Nachricht im Herrschaftsbereich der Empfänger:in angekommen ist.<a href="#fn47" class="footnote-ref" id="fnref47" role="doc-noteref"><sup>47</sup></a></p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Der Brief ist in der Wohnung oder die Nachricht auf dem Smartphone angekommen und wird dort gespeichert.</p>
+</blockquote>
+<p>Gegebenenfalls kann zusätzlich das über das Recht auf freie Entfaltung der Persönlichkeit geschützte Recht am eigenen Wort oder Bild (je nach Kommunikation) einschlägig sein.</p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Der Schutz aus Art. 10 GG entfällt, weil eine der Kommunikationsteilnehmer:innen die Polizei mithören lässt.</p>
+</blockquote>
+</section>
+<section id="e.-europäische-und-internationale-bezüge" class="level2" data-number="28.6">
+<h2 data-number="28.6" class="anchored" data-anchor-id="e.-europäische-und-internationale-bezüge"><span class="header-section-number">28.6</span> E. Europäische und internationale Bezüge</h2>
+<p>In der europäischen Grundrechte-Charta schützt Art. 7 GRCh die Privatsphäre und explizit auch die Privatheit der „Kommunikation”. Genau wie in Art. 10 GG wird hier die Kommunikation unter Abwesenden geschützt, allerdings unabhängig von dem verwendeten Medium.<a href="#fn48" class="footnote-ref" id="fnref48" role="doc-noteref"><sup>48</sup></a></p>
+<p>Gleiches gilt für Art. 8 EMRK, der von „Korrespondenz” spricht.<a href="#fn49" class="footnote-ref" id="fnref49" role="doc-noteref"><sup>49</sup></a></p>
+</section>
+<section id="zusammenfassung-die-wichtigsten-punkte" class="level2" data-number="28.7">
+<h2 data-number="28.7" class="anchored" data-anchor-id="zusammenfassung-die-wichtigsten-punkte"><span class="header-section-number">28.7</span> Zusammenfassung: Die wichtigsten Punkte</h2>
+<ul>
+<li><p>Art. 10 GG schützt die Privatheit der individuellen Kommunikation per Brief oder digitaler Endgeräte.</p></li>
+<li><p>Art. 10 GG gilt nur während des Kommunikationsvorganges selbst.</p></li>
+<li><p>Zur Rechtfertigung eines Eingriffs (Schranken-Schranken) muss der Gesetzgeber zahlreiche Verfahrensvorgaben einhalten.</p></li>
+</ul>
+</section>
+<section id="weiterführende-studienliteratur" class="level2" data-number="28.8">
+<h2 data-number="28.8" class="anchored" data-anchor-id="weiterführende-studienliteratur"><span class="header-section-number">28.8</span> Weiterführende Studienliteratur</h2>
+<ul>
+<li><p>Franziska Bantlin, Grundrechtsschutz bei Telekommunikationsüberwachung und Online-Durchsuchung, JuS 2019, S. 669–673</p></li>
+<li><p>Friedrich Schoch, Der verfassungsrechtliche Schutz des Fernmeldegeheimnisses (Art. 10 GG), Jura 2011, S. 194–204</p></li>
+<li><p>Robert Uerpmann-Wittzack, Der offene Rechtsstaat und seine Freunde, Jura 2020, S. 953–961</p></li>
+</ul>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+</section>
+</section>
+<section id="vertraulichkeit-und-integrität-informationstechnischer-systeme" class="level1" data-number="29">
+<h1 data-number="29"><span class="header-section-number">29</span> § 24.4 Vertraulichkeit und Integrität informationstechnischer Systeme</h1>
+<p><strong>Autor:</strong> <a href="https://de.wikibooks.org/wiki/Benutzer:Maximilian.Petras"><u>Maximilian Petras</u></a></p>
+<blockquote class="blockquote">
+<p><strong>Notwendiges Vorwissen:</strong> <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht"><u>Prüfung eines Freiheitsgrundrechts</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG"><u>Recht auf freie Entfaltung der Persönlichkeit</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung"><u>Grundrecht auf informationelle Selbstbestimmung</u></a></p>
+<p><strong>Lernziel:</strong> Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme verstehen und von anderen Gewährleistungen abgrenzen können</p>
+</blockquote>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+<p>Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte einfach deine Smartphone-Kamera vor den Kasten mit den Punkten (QR-Code).</p>
+<p>Das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme (teilweise etwas unpräzise als „Computergrundrecht” bezeichnet) wurde vom BVerfG als Ausformung des Persönlichkeitsrechts vor dem Hintergrund neuer Persönlichkeitsgefahren formuliert.<a href="#fn50" class="footnote-ref" id="fnref50" role="doc-noteref"><sup>50</sup></a> Es schützt davor, dass digitale Endgeräte heimlich überwacht werden. Das BVerfG hielt den Schutz bestehender Grundrechte nicht für ausreichend, da so viele private Aspekte unserer Persönlichkeit auf Smartphone oder Computer zu finden sind, dass eine Überwachung sehr viel über die betroffene Person aussagt.</p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Das BVerfG hielt es für notwendig, die Dogmatik weiter zu entwickeln, weil digitale Endgeräte omnipräsent sind. Faktisch ist ein großer Bereich gesellschaftlicher Teilhabe nur über digitale Kommunikation möglich. Gusy spricht hier anschaulich von einer „Informations- und Kommunikationsgesellschaft”<a href="#fn51" class="footnote-ref" id="fnref51" role="doc-noteref"><sup>51</sup></a>. Dass ein erhöhter Schutzbedarf besteht, war auch in der Literatur unumstritten, allerdings war unklar, ob hierfür tatsächlich ein neues Grundrecht notwendig war. Teilweise wurde die informationelle Selbstbestimmung als ausreichend empfunden, da es letztendlich auch um den Schutz (einer größeren Menge) Daten gehe.<a href="#fn52" class="footnote-ref" id="fnref52" role="doc-noteref"><sup>52</sup></a> Wegen der ebenfalls bestehenden Schwächen der informationellen Selbstbestimmung wurde auch eine Anknüpfung an das Persönlichkeitsrecht unter Einbeziehung von Art. 8 EMRK vorgeschlagen.<a href="#fn53" class="footnote-ref" id="fnref53" role="doc-noteref"><sup>53</sup></a> Andererseits könnte das neue Grundrecht auch so gelesen werden, dass eine rein abwehrrechtliche Perspektive der sonstigen digitalen Grundrechte nicht ausreicht und es auch darum gehen muss, die Vertraulichkeit und Integrität der Systeme einer privaten Kommunikationsinfrastruktur freiheitsfördernd zu gestalten.<a href="#fn54" class="footnote-ref" id="fnref54" role="doc-noteref"><sup>54</sup></a> Gerade die informationelle Selbstbestimmung ist – trotz Ansätzen zu einem Systemdatenschutz – auf die selbstbestimmte Kontrolle einzelner Datenverarbeitungen gerichtet.<a href="#fn55" class="footnote-ref" id="fnref55" role="doc-noteref"><sup>55</sup></a> Wenn auf ein informationstechnisches System zugegriffen wird, ist nicht nur eine Vielzahl unterschiedlicher Datenbestände einsehbar, sondern gleichzeitig (z.B. durch den Zugriff auf Passwörter) der Zugriff auf externe Datenspeicher möglich.<a href="#fn56" class="footnote-ref" id="fnref56" role="doc-noteref"><sup>56</sup></a> Dieses Gefährdungspotential lässt ich nur mit dem Grundrecht auf informationelle Selbstbestimmung nicht abbilden.</p>
+<section id="a.-schutzbereich-1" class="level2" data-number="29.1">
+<h2 data-number="29.1" class="anchored" data-anchor-id="a.-schutzbereich-1"><span class="header-section-number">29.1</span> A. Schutzbereich</h2>
+<section id="i.-sachlicher-schutzbereich-1" class="level3" data-number="29.1.1">
+<h3 data-number="29.1.1" class="anchored" data-anchor-id="i.-sachlicher-schutzbereich-1"><span class="header-section-number">29.1.1</span> I. Sachlicher Schutzbereich</h3>
+<p>Das Grundrecht bezieht sich auf <strong>Systeme</strong>, die so viele personenbezogene Daten der betroffenen Person enthalten, dass ein Zugriff auf das System einen Einblick in wesentliche Teile der Lebensgestaltung oder sogar ein aussagekräftiges Bild der Persönlichkeit der Person ermöglicht.<a href="#fn57" class="footnote-ref" id="fnref57" role="doc-noteref"><sup>57</sup></a> Hierbei muss das System als eigenes genutzt werden, sodass eine gewisse Vertraulichkeits- und Integritätserwartung der Nutzer:in besteht.<a href="#fn58" class="footnote-ref" id="fnref58" role="doc-noteref"><sup>58</sup></a> Geschützt wird also nicht nur das System selbst, sondern vor allem das <strong>Vertrauen</strong> darauf, dass ein eingesetztes System so funktioniert, wie es von der Nutzer:in erwartet werden kann.<a href="#fn59" class="footnote-ref" id="fnref59" role="doc-noteref"><sup>59</sup></a> In den Schutz einbezogen sind auch Daten, die zwar auf externen Servern („Cloud”) gespeichert werden, aber nur über das Gerät zugänglich sind.</p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Geschützt sind der eigene Laptop, das eigene Tablet oder das persönliche Smartphone. Nicht geschützt wären öffentlich zugängliche Computer in der Universität. Auch Smart-Home Geräte können darunter fallen, wenn sie im WLAN hängen.</p>
+</blockquote>
+<p>Wichtig für die Eröffnung des Schutzbereiches ist der Eingriff auf das System über das Internet (zum Beispiel durch einen „Staatstrojaner” als verwendete Spähsoftware). Wenn die staatlichen Sicherheitsbehörden manuell in die Wohnung eindringen würden, um händisch Spähsoftware auf dem Computer der Zielperson zu installieren, wären eher das Persönlichkeitsrecht in der Dimension des Privatsphärenschutzes und der <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG"><u>Schutz der Wohnung aus Art. 13 GG</u></a> relevant.<a href="#fn60" class="footnote-ref" id="fnref60" role="doc-noteref"><sup>60</sup></a></p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Weitgehend ungeklärt ist die Reichweite des Schutzes gegenüber Privaten.<a href="#fn61" class="footnote-ref" id="fnref61" role="doc-noteref"><sup>61</sup></a> Die Frage wird umso drängender im Angesicht einer Netz-, Soft- und Hardwareinfrastruktur, die weitgehend von global agierenden, durch Geschäftsgeheimnisse notorisch intransparenten Konzernen zur Verfügung gestellt wird.</p>
+</section>
+<section id="ii.-persönlicher-schutzbereich-1" class="level3" data-number="29.1.2">
+<h3 data-number="29.1.2" class="anchored" data-anchor-id="ii.-persönlicher-schutzbereich-1"><span class="header-section-number">29.1.2</span> II. Persönlicher Schutzbereich</h3>
+<p>Das Grundrecht findet auf alle natürlichen Personen Anwendung, da es aus dem Recht auf freie Entfaltung der Persönlichkeit hergeleitet wird.</p>
+</section>
+</section>
+<section id="b.-eingriff-1" class="level2" data-number="29.2">
+<h2 data-number="29.2" class="anchored" data-anchor-id="b.-eingriff-1"><span class="header-section-number">29.2</span> B. Eingriff</h2>
+<p>Ein Eingriff in den Schutzbereich liegt schon dann vor, wenn eine entsprechende Spähsoftware („Trojaner”) auf dem Gerät installiert ist und noch keine Daten abgegriffen worden sind. Bereits jetzt ist die <strong>Integrität</strong> des Gerätes betroffen, da schon zu diesem Zeitpunkt beliebige Daten ausgelesen oder sogar verändert/gelöscht werden können.<a href="#fn62" class="footnote-ref" id="fnref62" role="doc-noteref"><sup>62</sup></a> Im Gegensatz zu anderen Beeinträchtigungen digitaler Grundrechte ist der <strong>heimliche</strong> Eingriff hier der Normalfall. Das führt unter anderem zu den besonders hohen Anforderungen an die Rechtfertigung.</p>
+</section>
+<section id="c.-rechtfertigung-1" class="level2" data-number="29.3">
+<h2 data-number="29.3" class="anchored" data-anchor-id="c.-rechtfertigung-1"><span class="header-section-number">29.3</span> C. Rechtfertigung</h2>
+<section id="i.-einschränkbarkeit-1" class="level3" data-number="29.3.1">
+<h3 data-number="29.3.1" class="anchored" data-anchor-id="i.-einschränkbarkeit-1"><span class="header-section-number">29.3.1</span> I. Einschränkbarkeit</h3>
+<p>Das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme kann wegen der Herleitung aus Art. 2 I GG durch ein Gesetz beschränkt werden. Es handelt sich lediglich um einen <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#Anker:EinfGesetzesvorbehalt"><u>einfachen Gesetzesvorbehalt</u></a>.<a href="#fn63" class="footnote-ref" id="fnref63" role="doc-noteref"><sup>63</sup></a></p>
+</section>
+<section id="ii.-grenzen-der-einschränkbarkeit-1" class="level3" data-number="29.3.2">
+<h3 data-number="29.3.2" class="anchored" data-anchor-id="ii.-grenzen-der-einschränkbarkeit-1"><span class="header-section-number">29.3.2</span> II. Grenzen der Einschränkbarkeit</h3>
+<p>Ein Eingriff in das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme kann gerechtfertigt werden, solange die gesetzliche Grundlage bestimmte Anforderungen erfüllt. Auch hier steht das Gericht in seiner Tradition, gegenüber staatlicher Überwachung formelle Anforderungen und äußere Grenzen zu definieren.<a href="#fn64" class="footnote-ref" id="fnref64" role="doc-noteref"><sup>64</sup></a></p>
+<p>Die gesetzliche Grundlage muss dem <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Bestimmtheit"><strong><u>Bestimmtheitsgebot</u></strong></a> entsprechen.<a href="#fn65" class="footnote-ref" id="fnref65" role="doc-noteref"><sup>65</sup></a> Insbesondere müssen die tatbestandlichen Voraussetzungen der Eingriffsgrundlage klar herausgestellt werden.<a href="#fn66" class="footnote-ref" id="fnref66" role="doc-noteref"><sup>66</sup></a> Gerade hier ist eine sorgfältige Beachtung des Bestimmtheitsgebotes besonders wichtig, da die Eingriffe heimlich erfolgen und wenigstens die Möglichkeit des Eingriffs bekannt sein soll. Ein Eingriff in das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme ist nur zum Schutz <strong>besonders hochwertiger Rechtsgüter</strong> möglich, für deren Gefährdung tatsächliche Anhaltspunkte bestehen.<a href="#fn67" class="footnote-ref" id="fnref67" role="doc-noteref"><sup>67</sup></a></p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Hochwertige Rechtsgüter, die den Eingriff in ein informationstechnisches System rechtfertigen würden, wären zum Beispiel Leib, Leben, Freiheit der Person oder solche Güter der Allgemeinheit, die staatliche Existenzgrundlagen sichern (kritische Infrastruktur).</p>
+</blockquote>
+<p>Ein <strong>heimlicher</strong> Zugriff auf private Endgeräte ist nicht nur besonders <strong>umfangreich</strong> hinsichtlich der erlangten Daten, er gefährdet auch die Integrität des Rechners, da bestehende Sicherheitslücken ausgeweitet und die Dateien selbst durch den Staat verändert werden könnten.<a href="#fn68" class="footnote-ref" id="fnref68" role="doc-noteref"><sup>68</sup></a> Deshalb steht der Eingriff unter <strong>Richtervorbehalt</strong>.<a href="#fn69" class="footnote-ref" id="fnref69" role="doc-noteref"><sup>69</sup></a> Der Richtervorbehalt wird hier vor allem mit der Hochwertigkeit des betroffenen Rechtsguts, der Heimlichkeit der Maßnahme sowie mit der Schaffung vollendeter Tatsachen, wofür Rechtsschutz typischerweise nicht rechtzeitig möglich ist, begründet.<a href="#fn70" class="footnote-ref" id="fnref70" role="doc-noteref"><sup>70</sup></a></p>
+<p>Ein Eingriff in den Kernbereich der Lebensgestaltung (<a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Sphären"><strong><u>Intimsphäre</u></strong></a>) muss durch den Staat von Anfang an vermieden werden.<a href="#fn71" class="footnote-ref" id="fnref71" role="doc-noteref"><sup>71</sup></a> Sofern diese Daten unabsichtlich erhoben werden, muss durch geeignete Verfahren garantiert werden, dass sie anschließend wieder gelöscht werden.<a href="#fn72" class="footnote-ref" id="fnref72" role="doc-noteref"><sup>72</sup></a></p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Hier besteht folglich das Dilemma, dass die Daten erst sicher der Intimsphäre zugeordnet werden können, wenn sie durch die Behörden ausgewertet werden und somit bereits erhoben sind. Allerdings bleibt es laut BVerfG bei dem Vorrang der Nichterhebung. Deshalb muss im Sinne des „zweistufigen Schutzkonzeptes”<a href="#fn73" class="footnote-ref" id="fnref73" role="doc-noteref"><sup>73</sup></a> gezielt nach Anhaltspunkten gesucht werden, ob die Intimsphäre berührt sein könnte.</p>
+</section>
+</section>
+<section id="d.-konkurrenzen-1" class="level2" data-number="29.4">
+<h2 data-number="29.4" class="anchored" data-anchor-id="d.-konkurrenzen-1"><span class="header-section-number">29.4</span> D. Konkurrenzen</h2>
+<p><strong>Art. 10 GG</strong> ist immer dann einschlägig, wenn der Staat den Kommunikations<strong>vorgang</strong> selbst überwacht. Der Schutz reicht jedoch nicht so weit, dass auch die auf dem Endgerät gespeicherten Daten erfasst würden.<a href="#fn74" class="footnote-ref" id="fnref74" role="doc-noteref"><sup>74</sup></a></p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Ein Sonderproblem besteht hier bei der sogenannten „Quellen-Telekommunikationsüberwachung”. Hier wird in das zur Kommunikation benutzte Geräte eingedrungen, weil die über das Internet verschickten Datenpakete verschlüsselt sind und von den Sicherheitsbehörden nicht gelesen werden können. In diesem Fall müsste auch das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme greifen.<a href="#fn75" class="footnote-ref" id="fnref75" role="doc-noteref"><sup>75</sup></a></p>
+<p>Das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme ist gegenüber dem <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG"><u>Schutz der Wohnung aus Art. 13 GG</u></a> spezieller, sofern nicht die komplette Wohnung sondern lediglich der in der Wohnung stehende Computer überwacht wird. Darüber hinaus werden gerade kleine Geräte wie Laptops oder Smartphones nicht ständig in der Wohnung gelagert, sodass sie grundlegend geschützt werden müssen.<a href="#fn76" class="footnote-ref" id="fnref76" role="doc-noteref"><sup>76</sup></a> Wenn allerdings über das Gerät eine Überwachung der Wohnung erfolgt (Kamera oder Mikrofon werden eingeschaltet), stellt das einen eigenständigen Eingriff in Art. 13 GG dar, der auch hieran gemessen werden muss.<a href="#fn77" class="footnote-ref" id="fnref77" role="doc-noteref"><sup>77</sup></a></p>
+<p>Das Recht auf freie Entfaltung der Persönlichkeit in Ausformung des Schutzes der <strong>Privatsphäre</strong> hilft ebenfalls nicht weiter, da die auf einem Endgerät gespeicherten Daten allen möglichen Sphären zugerechnet werden können.<a href="#fn78" class="footnote-ref" id="fnref78" role="doc-noteref"><sup>78</sup></a></p>
+<p>Ebenfalls ist das <strong>Grundrecht auf informationelle Selbstbestimmung</strong> wegen der besonders großen Menge betroffener Daten nicht einschlägig.<a href="#fn79" class="footnote-ref" id="fnref79" role="doc-noteref"><sup>79</sup></a></p>
+</section>
+<section id="e.-europäische-und-internationale-bezüge-1" class="level2" data-number="29.5">
+<h2 data-number="29.5" class="anchored" data-anchor-id="e.-europäische-und-internationale-bezüge-1"><span class="header-section-number">29.5</span> E. Europäische und internationale Bezüge</h2>
+<p>Ein den Gehalt dieses Grundrechts erfassendes ähnliches Grundrecht auf GRCh- oder EMRK-Ebene gibt es nicht. Am ehesten würde der Schutz durch Art. 7, 8 GRCh garantiert werden. Sowohl in Bezug auf die gespeicherten Daten als auch ihren Privatsphärebezug. Gleiches gilt für Art. 8 EMRK.</p>
+</section>
+<section id="zusammenfassung-die-wichtigsten-punkte-1" class="level2" data-number="29.6">
+<h2 data-number="29.6" class="anchored" data-anchor-id="zusammenfassung-die-wichtigsten-punkte-1"><span class="header-section-number">29.6</span> Zusammenfassung: Die wichtigsten Punkte</h2>
+<ul>
+<li><p>Das „Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme” schützt persönliche digitale Endgeräte.</p></li>
+<li><p>Für die Rechtfertigung eines Eingriffes müssen zahlreiche Verfahrensvorkehrungen eingehalten werden.</p></li>
+</ul>
+</section>
+<section id="weiterführende-studienliteratur-1" class="level2" data-number="29.7">
+<h2 data-number="29.7" class="anchored" data-anchor-id="weiterführende-studienliteratur-1"><span class="header-section-number">29.7</span> Weiterführende Studienliteratur</h2>
+<ul>
+<li>Bernhard Wegener/Sven Muth, Das „neue Grundrecht” auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme, Jura 2010, S. 847–852</li>
+</ul>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+</section>
+</section>
+<section id="recht-auf-vergessen" class="level1" data-number="30">
+<h1 data-number="30"><span class="header-section-number">30</span> § 24.5 Recht auf Vergessen</h1>
+<p><strong>Autor:</strong> Maximilian Petras</p>
+<blockquote class="blockquote">
+<p><strong>Notwendiges Vorwissen:</strong> <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht"><u>Freiheitsgrundrechte</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht"><u>Europarechtliche Dimension der Grundrechte</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen"><u>Konkurrenzen zwischen Grundrechten</u></a>, <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG"><u>allgemeines Persönlichkeitsrecht</u></a></p>
+<p><strong>Lernziel:</strong> das neue „Recht auf Vergessen” verstehen und in Kontext zu anderen digitalen Grundrechten setzen</p>
+</blockquote>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+<p>Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte einfach deine Smartphone-Kamera vor den Kasten mit den Punkten (QR-Code).</p>
+<p>Das Recht auf Vergessen ist eines der „jüngsten” Grundrechte. Es wurde vom BVerfG ausdrücklich formuliert, um auf neuartige Probleme öffentlich abrufbarer Informationen von Personen zu reagieren. In den Entscheidungen wird besonders deutlich, dass die Vorschriften des Grundgesetzes eng mit der Grundrechte-Charta der Europäischen Union (GRCh) verwoben sind.<a href="#fn80" class="footnote-ref" id="fnref80" role="doc-noteref"><sup>80</sup></a> Das BVerfG hat anhand des Rechts auf Vergessen am selben Tag ähnliche Sachverhalte einmal anhand der europäischen Grundrechte-Charta<a href="#fn81" class="footnote-ref" id="fnref81" role="doc-noteref"><sup>81</sup></a> und einmal anhand des Grundgesetzes<a href="#fn82" class="footnote-ref" id="fnref82" role="doc-noteref"><sup>82</sup></a> beurteilt. Sofern das Recht auf Vergessen nur auf das Grundgesetz bezogen wird, handelt es sich um eine Fallgruppe des <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Selbstdarstellung"><u>allgemeinen Persönlichkeitsrechts</u></a> in dessen Ausformung des Rechts auf Selbstdarstellung.</p>
+<p><strong>Examenswissen</strong>: Was wann einschlägig ist, bestimmt sich danach, ob reines EU-Recht (dann GRCh) oder vom deutschen Gesetzgeber mit eigenem Gestaltungsspielraum umgesetztes EU-Recht (dann Grundrechte) einschlägig ist. Zu den Hintergründen und der Einordnung in der Prüfung vgl. das <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:AnwendungGRCh"><u>Kapitel zur europarechtlichen Dimension des Grundrechtsschutzes</u></a>. Vgl. dort auch die konkrete <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Klausurtaktik"><u>Behandlung in der Klausur</u></a>.<a href="#fn83" class="footnote-ref" id="fnref83" role="doc-noteref"><sup>83</sup></a> Dabei erfolgt die Prüfung der Charta-Grundrechte ähnlich zu den Freiheitsgrundrechten des Grundgesetzes, weicht jedoch <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:PrüfungGRCh"><u>an einigen Stellen</u></a> von dieser ab.</p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Der konkrete Hintergrund dieser Differenzierung liegt in der behandelten Materie. Bei den Entscheidungen zum Recht auf Vergessen II war vor allem das europäische Datenschutzrecht einschlägig. Mit der Datenschutz-Grundverordnung liegt die Zuständigkeit hier alleine bei der Europäischen Union. Hiervon gibt es in der Datenschutz-Grundverordnung (DSGVO) wiederum eine Gegenausnahme in Form der Öffnungsklausel des Art. 85 DSGVO, die speziell für den Bereich von Presse und Medien den Mitgliedsstaaten die Möglichkeit eröffnet, eigenes Recht zu schaffen. In der Entscheidung Recht auf Vergessen I ging es um einen Anspruch gegenüber dem Magazin Spiegel.<a href="#fn84" class="footnote-ref" id="fnref84" role="doc-noteref"><sup>84</sup></a> Deshalb konnte das BVerfG den Fall am Grundgesetz messen.</p>
+<section id="a.-schutzbereich-2" class="level2" data-number="30.1">
+<h2 data-number="30.1" class="anchored" data-anchor-id="a.-schutzbereich-2"><span class="header-section-number">30.1</span> A. Schutzbereich</h2>
+<p>Reichweite und Bezugspunkt des Schutzes können entweder in den äußerungsrechtlichen Schutzgehalten des allgemeinen Persönlichkeitsrechts<a href="#fn85" class="footnote-ref" id="fnref85" role="doc-noteref"><sup>85</sup></a> oder in den Art. 7 und 8 GRCh<a href="#fn86" class="footnote-ref" id="fnref86" role="doc-noteref"><sup>86</sup></a> liegen. Letztere garantieren das Recht auf Achtung des Privat- und Familienlebens sowie den Schutz personenbezogener Daten. Beide Grundrechte sind eng aufeinander bezogen und bilden eine „einheitliche Schutzverbürgung”<a href="#fn87" class="footnote-ref" id="fnref87" role="doc-noteref"><sup>87</sup></a> insbesondere für den Schutz betroffener Personen gegenüber Suchmaschinen.</p>
+<p><strong>Klausurtaktik</strong></p>
+<p>Das Recht auf Vergessen wird typischerweise in einer Konstellation zwischen Privaten relevant. Ein Prüfungsaufbau Schutzbereich-Eingriff-Rechtfertigung ist hier zwar möglich, es muss aber im Prüfungsschema auf die jeweiligen Besonderheiten der mittelbaren Drittwirkung eingegangen werden. Die in Frage kommenden Grundrechte sind im Wege praktischer Konkordanz zu einem Ausgleich zu bringen, nachdem ihre allgemeine Ausstrahlungswirkung auf das Privatrecht festgestellt worden ist (mittelbare Drittwirkung). Auch auf der Ebene der GRCh gelten die Grundrechte gegenüber Privaten.<a href="#fn88" class="footnote-ref" id="fnref88" role="doc-noteref"><sup>88</sup></a> Zu den daraus resultierenden Aufbaufragen vgl. <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung"><u>das Kapitel zur mittelbaren Drittwirkung</u></a>.<a href="#fn89" class="footnote-ref" id="fnref89" role="doc-noteref"><sup>89</sup></a> Hier wird aus Gründen der Übersichtlichkeit der klassische Aufbau (Schutzbereich-Eingriff-Rechtfertigung) gewählt, aber <strong>an den jeweiligen Stellen auf die korrekte Verwendung in der Klausur</strong> hingewiesen.</p>
+<section id="i.-sachlicher-schutzbereich-2" class="level3" data-number="30.1.1">
+<h3 data-number="30.1.1" class="anchored" data-anchor-id="i.-sachlicher-schutzbereich-2"><span class="header-section-number">30.1.1</span> I. Sachlicher Schutzbereich</h3>
+<p>Geschützt wird die Möglichkeit eines gesellschaftlichen Neuanfangs. Unangenehme eigene Handlungen aus der Vergangenheit sind über Suchmaschinen auffindbar, sofern es darüber im Internet festgehaltene Informationen gibt. Dadurch wird die Bildung strukturierter persönlicher Profile über den Inhalt einer einzelnen Homepage hinaus möglich.<a href="#fn90" class="footnote-ref" id="fnref90" role="doc-noteref"><sup>90</sup></a> Die Macht der intermediär tätigen Suchmaschinen ist hier häufig größer als der Einfluss einzelner Webseiten, welche die Inhalte zur Verfügung stellen.<a href="#fn91" class="footnote-ref" id="fnref91" role="doc-noteref"><sup>91</sup></a> Gerade mit zunehmendem Zeitablauf wächst die Notwendigkeit, nicht jedes Mal erneut mit vergangenem Fehlverhalten konfrontiert zu werden. Deshalb wird grundrechtlich garantiert, dass solche Informationen nicht mehr auffindbar gemacht werden können. Das ist nicht nur für die Persönlichkeitsentfaltung der betroffenen Personen wichtig, sondern auch eine Grundbedingung eines demokratischen Gemeinwesens, das von der Eigeninitiative seiner Individuen abhängig ist.<a href="#fn92" class="footnote-ref" id="fnref92" role="doc-noteref"><sup>92</sup></a></p>
+<blockquote class="blockquote">
+<p><strong>Beispiel:</strong> Eine Person wird „gegoogelt” und als erstes Suchergebnis kommt stets eine Jahrzehnte zurückliegende schwere Straftat. Hierüber gab es umfangreiche Berichterstattung in weit verbreiteten Presseorganen, die über das Archiv des Magazins frei abgerufen werden können und deshalb in den oberen Suchergebnissen der Suchmaschinen auftauchen.</p>
+</blockquote>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Der EuGH sprach in seinem ersten Urteil von einem „Recht auf Auslistung”, hat diese Terminologie jedoch später im Anschluss an die Überschrift in Art. 17 der Datenschutzgrundverordnung in „Recht auf Vergessen” geändert.<a href="#fn93" class="footnote-ref" id="fnref93" role="doc-noteref"><sup>93</sup></a></p>
+</section>
+<section id="ii.-persönlicher-schutzbereich-2" class="level3" data-number="30.1.2">
+<h3 data-number="30.1.2" class="anchored" data-anchor-id="ii.-persönlicher-schutzbereich-2"><span class="header-section-number">30.1.2</span> II. Persönlicher Schutzbereich</h3>
+<p>Das Recht auf Vergessen als Ausformung des allgemeinen Persönlichkeitsrechts ist auf alle natürlichen Personen anwendbar.<a href="#fn94" class="footnote-ref" id="fnref94" role="doc-noteref"><sup>94</sup></a> Im Rahmen der Grundrechtecharta ist das Recht auf Vergessen laut dem BVerfG zusätzlich auf juristische Personen anwendbar.<a href="#fn95" class="footnote-ref" id="fnref95" role="doc-noteref"><sup>95</sup></a></p>
+<p><strong>Weiterführendes Wissen zur Anwendung der Grundrechtecharta auf juristische Personen</strong></p>
+<p>Selbstverständlich ist die Anwendung der Art. 7, 8 GRCh auf juristische Personen nicht. Eine Vorschrift wie Art. 19 III GG fehlt auf europäischer Ebene. Allerdings spricht die starke wirtschaftliche Ausrichtung der EU für eine <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Schranke"><u>grundsätzliche Anwendung</u></a> der Charta auf juristische Personen.<a href="#fn96" class="footnote-ref" id="fnref96" role="doc-noteref"><sup>96</sup></a> Darüber hinaus schützt Art. 7 GRCh im Anschluss an die EGMR Rechtsprechung zu Art. 8 EMRK auch berufliche Tätigkeiten juristischer Personen.<a href="#fn97" class="footnote-ref" id="fnref97" role="doc-noteref"><sup>97</sup></a></p>
+</section>
+</section>
+<section id="b.-eingriff-2" class="level2" data-number="30.2">
+<h2 data-number="30.2" class="anchored" data-anchor-id="b.-eingriff-2"><span class="header-section-number">30.2</span> B. Eingriff</h2>
+<p>Von einem Eingriff im klassischen Sinne lässt sich hier <strong>nicht</strong> sprechen, da in den bis jetzt behandelten Konstellationen Beziehungen zwischen Privaten vorliegen und kein Staat dazu kommt, der in Grundrechte eingreift. Die Beeinträchtigung von Privatpersonen oder Unternehmen erfolgt meistens durch Presseorgane oder Suchmaschinen.</p>
+<p><strong>Klausurtaktik</strong></p>
+<p>In der Klausur ist ein Eingriff in Form des modernen Eingriffsbegriffes möglich, allerdings müssen <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:Dreischritt"><u>die Besonderheiten der mittelbaren Drittwirkung</u></a> beachtet werden.<a href="#fn98" class="footnote-ref" id="fnref98" role="doc-noteref"><sup>98</sup></a> Für die beispielhafte Umsetzung in einem Fall vgl. die Lösung bei <u><a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_7_Lösung#Anker:Eingriff">Fall 7 im OpenRewi Fallbuch</a> zu den Grundrechten</u>.</p>
+</section>
+<section id="c.-rechtfertigung-2" class="level2" data-number="30.3">
+<h2 data-number="30.3" class="anchored" data-anchor-id="c.-rechtfertigung-2"><span class="header-section-number">30.3</span> C. Rechtfertigung</h2>
+<section id="i.-einschränkbarkeit-des-grundrechts" class="level3" data-number="30.3.1">
+<h3 data-number="30.3.1" class="anchored" data-anchor-id="i.-einschränkbarkeit-des-grundrechts"><span class="header-section-number">30.3.1</span> I. Einschränkbarkeit des Grundrechts</h3>
+<p>Durch die Verankerung im allgemeinen Persönlichkeitsrecht oder in den Grundrechten auf Achtung der Privatsphäre und der persönlichen Daten aus Art. 7, 8 GRCh ist das Recht auf Vergessen durch Gesetze einschränkbar, an die keine weiteren speziellen Anforderungen gestellt werden.</p>
+<p>Für das allgemeine Persönlichkeitsrecht gilt der <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Schranke"><u>einfache Gesetzesvorbehalt</u></a> aus der Schrankentrias.<a href="#fn99" class="footnote-ref" id="fnref99" role="doc-noteref"><sup>99</sup></a> Für Art. 7, 8 GRCh folgt die Einschränkbarkeit aus <a href="https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Schranke"><u>Art. 52 I 1 GRCh</u></a>.</p>
+<p><strong>Klausurtaktik</strong></p>
+<p>In der Klausur wird es an dieser Stelle bei den zugrundeliegenden Normen, die häufig aus dem Zivil- oder Medienrecht stammen, keine weiteren Probleme geben, sodass im Regelfall nur kurz ihre Verfassungsmäßigkeit festgestellt werden sollte. Etwas anderes gilt natürlich, wenn die Klausur neu geschaffene Normen enthält und sich die Verfassungsbeschwerde direkt gegen diese richtet.</p>
+</section>
+<section id="ii.-grenzen-der-einschränkbarkeit-2" class="level3" data-number="30.3.2">
+<h3 data-number="30.3.2" class="anchored" data-anchor-id="ii.-grenzen-der-einschränkbarkeit-2"><span class="header-section-number">30.3.2</span> II. Grenzen der Einschränkbarkeit</h3>
+<p>Das Recht auf Vergessen kann nicht unbegrenzt garantiert werden, da Individuen kein unbegrenztes Verfügungsrecht darüber haben, was andere über sie öffentlich kommunizieren.<a href="#fn100" class="footnote-ref" id="fnref100" role="doc-noteref"><sup>100</sup></a></p>
+<p>Sofern hier das <strong>Grundgesetz</strong> einschlägig ist, steht dem Recht auf Vergessen das Grundrecht auf Meinungsfreiheit und das Grundrecht auf Pressefreiheit aus Art. 5 GG entgegen.<a href="#fn101" class="footnote-ref" id="fnref101" role="doc-noteref"><sup>101</sup></a> Gerade das Grundrecht auf Pressefreiheit schützt ebenfalls die Zugänglichmachung von alten Berichten in einem digitalen Archiv. Sofern die <strong>Grundrechtecharta</strong> einschlägig ist, können sich v.a. private Suchmaschinenbetreiber auf Art. 16 GRCh berufen. Die damit gewährleistete <strong>unternehmerische Freiheit</strong> beinhaltet die Verfolgung wirtschaftlicher Interessen durch das Angebot von Waren und Dienstleistungen.<a href="#fn102" class="footnote-ref" id="fnref102" role="doc-noteref"><sup>102</sup></a></p>
+<p>Die unternehmerische Freiheit wird <strong>verstärkt</strong> durch die Rechte betroffener Medien aus Art. 11 GRCh, deren Inhalte durch die Einwirkung auf die Suchmaschinen beeinträchtigt werden.<a href="#fn103" class="footnote-ref" id="fnref103" role="doc-noteref"><sup>103</sup></a> Zugleich können sich die Suchmaschinen jedoch nicht direkt auf Art. 11 GRCh berufen, sondern der Schutz tritt ergänzend hinzu. Gleiches gilt für das ebenfalls in Art. 11 GRCh verankerte Informationsinteresse der Nutzer:innen, welches durch die Einwirkung auf Suchmaschinen beeinträchtigt wird.</p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Diese klare Berufung auf Medienfreiheiten wird vom EuGH nicht so vertreten, wie vom BVerfG behauptet.<a href="#fn104" class="footnote-ref" id="fnref104" role="doc-noteref"><sup>104</sup></a> Vielmehr geht der EuGH primär auf das Informationsinteresse der Internetnutzer:innen ein und behauptet gar, dass diese gegenüber dem Interesse an der Löschung der Inhalte <strong>grundsätzlich zurücktreten</strong>.<a href="#fn105" class="footnote-ref" id="fnref105" role="doc-noteref"><sup>105</sup></a> Das BVerfG urteilt hier ebenfalls anders als der EuGH, da es keinen prinzipiellen Vorrang des Persönlichkeitsrechts annimmt.<a href="#fn106" class="footnote-ref" id="fnref106" role="doc-noteref"><sup>106</sup></a></p>
+<p>Bei der <strong>Abwägung</strong> der gegenüberstehenden Rechtspositionen, die in einen Ausgleich zu bringen sind (praktische Konkordanz), müssen verschiedene Kriterien berücksichtigt werden. Diese lassen sich sowohl auf die europarechtliche als auch die grundgesetzliche Rechtslage anwenden.</p>
+<p>Entscheidend ist zunächst die <strong>Auswirkung</strong> der Berichterstattung für die Privatsphäre und Entfaltung der betroffenen Person gegenüber der gesamtgesellschaftlichen Bedeutung.</p>
+<p><strong>Examenswissen</strong></p>
+<p>Eine Betroffenheit der Privatsphäre einer Einzelperson wiegt jedenfalls schwerer als die Betroffenheit der Sozialsphäre einer juristischen Person, die gegebenenfalls ihre Zustimmung zu erfolgten Presseberichterstattungen erteilt hat.<a href="#fn107" class="footnote-ref" id="fnref107" role="doc-noteref"><sup>107</sup></a> Ein weiteres Kriterium kann sein, welche Art von Daten betroffen sind. Die DSGVO beinhaltet in Art. 9 sensible Daten (rassische und ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen, genetischen Daten, biometrischen Daten, Gesundheitsdaten oder Daten zum Sexualleben oder der sexuellen Orientierung) die einen Eingriff besonders schwer wiegen lassen.<a href="#fn108" class="footnote-ref" id="fnref108" role="doc-noteref"><sup>108</sup></a> Demgegenüber steht das zu gewichtende Informationsinteresse der Allgemeinheit an den Ereignissen und Berichten darüber.<a href="#fn109" class="footnote-ref" id="fnref109" role="doc-noteref"><sup>109</sup></a> Zu fragen ist also, ob die Information für gesellschaftspolitische Debatten bedeutsam ist. Hierbei kann auch wichtig sein, ob die betroffene Person das Interesse an den Ereignissen durch wiederholte Bezugnahmen in der Öffentlichkeit wach gehalten hat.</p>
+<p>Wichtig für die Geltendmachung eines Rechts auf Vergessen ist die <strong>abgelaufene Zeit</strong> seit dem in Frage stehenden Ereignis.<a href="#fn110" class="footnote-ref" id="fnref110" role="doc-noteref"><sup>110</sup></a></p>
+<p><strong>Examenswissen</strong></p>
+<p>Je länger ein Ereignis zurück liegt, desto höher sind die Anforderungen an die Interessen der Presse oder Suchmaschinen, die jeweiligen Informationen zugänglich zu machen. Auch die <strong>Reichweite und Fixierung</strong> der Veröffentlichung selbst ist entscheidend. Damit muss zum Beispiel berücksichtigt werden, ob die Information in den Suchergebnissen der Suchmaschinen einen hohen Rang einnimmt oder ob es sich um eine Datei in einem Archiv (nicht veränderbar) oder einen Foreneintrag bzw. eine Bewertung (veränder- und kommentierbar) handelt.<a href="#fn111" class="footnote-ref" id="fnref111" role="doc-noteref"><sup>111</sup></a></p>
+<p><strong>Weiterführendes Wissen</strong></p>
+<p>Dass ein Eintrag nicht mehr bei Google auftauchen darf, heißt nicht, dass er überall auf der Welt nicht mehr in den Suchmaschinenergebnissen auftaucht. Zunächst hatte Google die Praxis etabliert, in den jeweiligen Herkunftsländern der Betroffenen die Informationen aus den Suchergebnissen zu nehmen. Diese Art des Geoblockings ist durch geringe technische Kenntnisse leicht zu umgehen. In einem nachfolgenden Urteil hat der EuGH festgestellt, dass Google zumindest in allen Ländern der Europäischen Union das jeweilige Suchergebnis verschwinden lassen muss.<a href="#fn112" class="footnote-ref" id="fnref112" role="doc-noteref"><sup>112</sup></a></p>
+</section>
+</section>
+<section id="d.-konkurrenzen-2" class="level2" data-number="30.4">
+<h2 data-number="30.4" class="anchored" data-anchor-id="d.-konkurrenzen-2"><span class="header-section-number">30.4</span> D. Konkurrenzen</h2>
+<p>Sofern für die Prüfung europarechtliche Grundlagen einschlägig sind, stellt sich die Frage anderer möglicher Grundrechte nicht. Hier arbeitet das BVerfG schlicht mit Art. 7, 8 GRCh.</p>
+<p>Gegenüber dem Recht auf <strong>informationelle Selbstbestimmung</strong> ist das Recht auf Vergessen spezieller.<a href="#fn113" class="footnote-ref" id="fnref113" role="doc-noteref"><sup>113</sup></a> Die informationelle Selbstbestimmung schützt vor konkreter Datenverarbeitung und Profilbildung, die oftmals unter Ausschluss der Öffentlichkeit vor sich geht. Das Recht auf Vergessen in seiner Verankerung im allgemeinen Persönlichkeitsrecht schützt vor Informationen, über die öffentlich kommuniziert wird.</p>
+</section>
+<section id="e.-europäische-und-internationale-bezüge-2" class="level2" data-number="30.5">
+<h2 data-number="30.5" class="anchored" data-anchor-id="e.-europäische-und-internationale-bezüge-2"><span class="header-section-number">30.5</span> E. Europäische und internationale Bezüge</h2>
+<p>Art. 8 EMRK hat einen ähnlichen Gehalt hinsichtlich der Gewährleistung der Privatsphäre, auf den sich der EuGH in seinen Google-Urteilen explizit bezieht.<a href="#fn114" class="footnote-ref" id="fnref114" role="doc-noteref"><sup>114</sup></a></p>
+</section>
+<section id="zusammenfassung-der-wichtigsten-punkte" class="level2" data-number="30.6">
+<h2 data-number="30.6" class="anchored" data-anchor-id="zusammenfassung-der-wichtigsten-punkte"><span class="header-section-number">30.6</span> Zusammenfassung der wichtigsten Punkte</h2>
+<ul>
+<li><p>Das Recht auf Vergessen ermöglicht es, dass Inhalte aus der Ergebnisliste von Suchmaschinen gelöscht werden beziehungsweise bei entsprechenden Suchanfragen nicht mehr auftauchen.</p></li>
+<li><p>Dieses Recht ist nicht grenzenlos gewährleistet, da die Allgemeinheit über die Pressefreiheit eventuell ein legitimes Informationsinteresse hat.</p></li>
+<li><p>Das Recht auf Vergessen kann entweder aus dem Grundgesetz oder aus der europäischen Grundrechtecharta hergeleitet werden.</p></li>
+</ul>
+</section>
+<section id="weiterführende-studienliteratur-2" class="level2" data-number="30.7">
+<h2 data-number="30.7" class="anchored" data-anchor-id="weiterführende-studienliteratur-2"><span class="header-section-number">30.7</span> Weiterführende Studienliteratur</h2>
+<ul>
+<li>Walther Michl, Die Neuausrichtung des Bundesverfassungsgerichts in der digitalisierten Grundrechtelandschaft, Jura 2020, S. 479–490</li>
+</ul>
+<p>Zur Gegenüberstellung der Inhalte in den Entscheidungen Recht auf Vergessen I und Recht auf Vergessen II findet sich online eine Übersichtstabelle.</p>
+<p>Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet sich unter: https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/</p>
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Stalder, Kultur der Digitalität, 2. Aufl. 2017, 18.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><u><a href="http://www.bverfg.de/e/fs20040303_1bvf000392.html#abs104">BVerfG, Urt. v. 3.3.2004, Az.: 1 BvF 3/92, Rn. 104 f</a>.</u> = BVerfGE 110, 33 – Zollkriminalamt.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><u><a href="https://openjur.de/u/175163.html#rdnr176">BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 176 f</a>.</u> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><a href="https://openjur.de/u/175109.html#rdnr30"><u>BVerfG, Beschl. v. 9.10.2002, Az.: 1 BvR 1611/96, Rn. 30</u></a> = BVerfGE 106, 28 – Mithörvorrichtung.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Epping, Grundrechte, 9. Aufl. 2021, Rn. 690 ff.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art. 10 Rn. 49.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art. 10 Rn. 58.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>zu den unterschiedlichen Positionen Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art. 10 Rn. 55 ff.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art. 10 Rn. 40.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>Epping, Grundrechte, 9. Aufl. 2021, Rn. 693.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p><a href="http://www.bverfg.de/e/rs20060302_2bvr209904.html#abs80"><u>BVerfG, Urt. v. 2.3.2006, Az.: 2 BvR 2099/04, Rn. 80</u></a> = BVerfGE 115, 166 – Kommunikationsverbindungsdaten.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p><a href="https://openjur.de/u/175104.html#rdnr61"><u>BVerfG, Urt. v. 20.6.1984, Az.: 1 BvR 1494/78, Rn. 61</u></a> = BVerfGE 67, 157 – G 10, <a href="https://openjur.de/u/175163.html#rdnr174"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 174</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>Schoch, Jura 2011, 194 (195).<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p><a href="https://openjur.de/u/175163.html#rdnr175"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 175</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p><a href="https://openjur.de/u/59229.html#rdnr72"><u>BVerfG, Urt. v. 2.3.2006, Az.: 2 BvR 2099/04, Rn. 72</u></a> = BVerfGE 115, 166 – Kommunikationsverbindungsdaten.<a href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p><a href="http://www.bverfg.de/e/rs20090616_2bvr090206.html#abs46"><u>BVerfG, Beschl. v. 16.6.2009, Az.: 2 BvR 902/06, Rn. 46</u></a> = BVerfGE 124, 43 – Beschlagnahme von E-Mails.<a href="#fnref16" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn17"><p>Schoch, Jura 2011, 194 (198).<a href="#fnref17" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn18"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs87"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 87 ff.</u></a> = BND.<a href="#fnref18" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn19"><p>Schoch, Jura 2011, 194 (196).<a href="#fnref19" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn20"><p>Siehe zur Grundrechtsberechtigung, González Hauck, § 2, in diesem Lehrbuch.<a href="#fnref20" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn21"><p>Vgl. Ogorek, in: BeckOK GG, 45. Ed. 15.11.2020, GG Art. 10 Rn. 7.<a href="#fnref21" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn22"><p><a href="https://openjur.de/u/176558.html#rdnr59"><u>BVerfG, Beschl. v. 25.3.1992, Az.: 1 BvR 1430/88, Rn. 59</u></a> = BVerfGE 85, 386 – Fangschaltung.<a href="#fnref22" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn23"><p><a href="https://openjur.de/u/175163.html#rdnr202"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 202</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref23" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn24"><p><a href="http://www.bverfg.de/e/rs20100302_1bvr025608.html#abs193"><u>BVerfG, Urt. v. 2.3.2010, Az.: 1 BvR 256/08, Rn. 193</u></a> = BVerfGE 125, 260 – Vorratsdatenspeicherung.<a href="#fnref24" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn25"><p>Uerpmann-Wittzack, Jura 2020, 953 (958) m.w.N.<a href="#fnref25" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn26"><p><a href="https://openjur.de/u/59199.html#rdnr292"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 292</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref26" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn27"><p>Siehe zur informationellen Selbstbestimmung, Ruschemeier, § 24.3, in diesem Lehrbuch.<a href="#fnref27" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn28"><p><a href="https://openjur.de/u/175163.html#rdnr178"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 178</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref28" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn29"><p><a href="https://openjur.de/u/175163.html#rdnr178"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 178</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref29" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn30"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs139"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 139</u></a> = BND.<a href="#fnref30" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn31"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs156"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 156</u></a> = BND.<a href="#fnref31" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn32"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs211"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 211</u></a> = BND.<a href="#fnref32" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn33"><p>Vgl. die Auflistung bei Bumke/Voßkuhle, Casebook Verfassungsrecht 8. Aufl. 2020, Rn. 1001 f.<a href="#fnref33" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn34"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs148"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 147 f.</u></a> = BND.<a href="#fnref34" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn35"><p><a href="http://www.bverfg.de/e/rs20050412_2bvr058101.html#abs60"><u>BVerfG, Urt. v. 12.4.2005, Az.: 2 BvR 581/01, Rn. 60 ff.</u></a> = BND.<a href="#fnref35" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn36"><p>Kulbatzki, Netzpolitik.org, 26.2.2021.<a href="#fnref36" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn37"><p><a href="https://openjur.de/u/175163.html#rdnr183"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 183</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref37" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn38"><p>Siehe Grundrecht aus Art. 19 IV GG, Hahn, § 26.1, in diesem Lehrbuch.<a href="#fnref38" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn39"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs272"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 272</u></a> = BND.<a href="#fnref39" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn40"><p>Siehe zu Art. 13 GG, Kohal, § 24.2, in diesem Lehrbuch.<a href="#fnref40" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn41"><p><a href="http://www.bverfg.de/e/rs20100302_1bvr025608.html#abs248"><u>BVerfG, Urt. v. 2.3.2010, Az.: 1 BvR 256/08, Rn. 248</u></a> = BVerfGE 125, 260 – Vorratsdatenspeicherung.<a href="#fnref41" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn42"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs149"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 149</u></a> = BND.<a href="#fnref42" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn43"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs151"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 151</u></a> = BND.<a href="#fnref43" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn44"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs159"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 159 ff.</u></a> = BND.<a href="#fnref44" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn45"><p><a href="http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs169"><u>BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 169 ff.</u></a> = BND.<a href="#fnref45" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn46"><p><a href="https://openjur.de/u/175163.html#rdnr172"><u>BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 172</u></a> = BVerfGE 100, 313 – Telekommunikationsüberwachung I.<a href="#fnref46" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn47"><p>Epping, Grundrechte, 9. Aufl. 2021, Rn. 695.<a href="#fnref47" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn48"><p>Jarass, GrCh, 4. Aufl. 2021, Art. 7 Rn. 25.<a href="#fnref48" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn49"><p>Pätzold, in: Karpenstein/Mayer/Pätzold, EMRK, 2. Aufl. 2015, Art. 8 Rn. 59.<a href="#fnref49" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn50"><p><a href="https://openjur.de/u/59199.html#rdnr168"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 168</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref50" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn51"><p>Gusy, DuD 2009, 33 (41).<a href="#fnref51" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn52"><p>Eifert, NVwZ 2008, 521 (522).<a href="#fnref52" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn53"><p>Wegener/Muth, Jura 2010, 847 (849).<a href="#fnref53" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn54"><p>Gusy, DuD 2009, 33 (37).<a href="#fnref54" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn55"><p>Hoffmann-Riem, JZ 2008, 1009 (1015).<a href="#fnref55" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn56"><p>Hoffmann-Riem, JZ 2008, 1009 (1016).<a href="#fnref56" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn57"><p><a href="https://openjur.de/u/59199.html#rdnr205"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 205</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref57" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn58"><p><a href="https://openjur.de/u/59199.html#rdnr208"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 208</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref58" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn59"><p>Hoffmann-Riem, JZ 2008, 1009 (1012).<a href="#fnref59" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn60"><p>Gusy, DuD 2009, 33 (39).<a href="#fnref60" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn61"><p>Hoffmann-Riem, JZ 2008, 1009 (1019).<a href="#fnref61" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn62"><p><a href="https://openjur.de/u/59199.html#rdnr242"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 242</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref62" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn63"><p>Siehe zur Einschränkbarkeit von Grundrechten, Milas, § 6, in diesem Lehrbuch.<a href="#fnref63" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn64"><p>Wegener/Muth, Jura 2010, 847 (848).<a href="#fnref64" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn65"><p>Siehe zu dieser und anderen Grenzen der Einschränkbarkeit von Grundrechten, Milas, § 7, in diesem Lehrbuch.<a href="#fnref65" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn66"><p><a href="https://openjur.de/u/59199.html#rdnr216"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 216</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref66" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn67"><p><a href="https://openjur.de/u/59199.html#rdnr252"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 252</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref67" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn68"><p><a href="https://openjur.de/u/59199.html#rdnr199"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 242f</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref68" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn69"><p><a href="https://openjur.de/u/59199.html#rdnr261"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 261</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref69" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn70"><p>Gusy, DuD 2009, 33 (40).<a href="#fnref70" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn71"><p>Siehe zum Sphärenkonzept, Valentiner, § 18.2 A. I. 1., in diesem Lehrbuch.<a href="#fnref71" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn72"><p><a href="https://openjur.de/u/59199.html#rdnr283"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 283ff.</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref72" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn73"><p>Hoffmann-Riem, JZ 2008, 1009 (1021).<a href="#fnref73" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn74"><p><a href="https://openjur.de/u/59199.html#rdnr187"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 187</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref74" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn75"><p>Hoffmann-Riem, JZ 2008, 1009 (1022).<a href="#fnref75" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn76"><p><a href="https://openjur.de/u/59199.html#rdnr196"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 196</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref76" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn77"><p>Hoffmann-Riem, JZ 2008, 1009 (1021).<a href="#fnref77" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn78"><p><a href="https://openjur.de/u/59199.html#rdnr199"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 199</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref78" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn79"><p><a href="https://openjur.de/u/59199.html#rdnr202"><u>BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn. 202</u></a> = BVerfGE 120, 274 – Online-Durchsuchung.<a href="#fnref79" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn80"><p>Siehe zur Verwobenheit mit dem Europarecht, Brade/Ramson, § 14, in diesem Lehrbuch.<a href="#fnref80" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn81"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref81" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn82"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref82" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn83"><p>Siehe zur Klausur, Brade/Ramson, § 14 A. II. 2., in diesem Lehrbuch.<a href="#fnref83" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn84"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref84" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn85"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs92"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 92</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref85" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn86"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point69"><u>EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn. 69</u></a> = Google I, <a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs99"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 99</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref86" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn87"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs99"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 99</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref87" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn88"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs96"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 96</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref88" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn89"><p>Siehe zur mittelbaren Drittwirkung, Wienfort, § 9, in diesem Lehrbuch.<a href="#fnref89" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn90"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point37"><u>EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn. 37</u></a> = Google I.<a href="#fnref90" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn91"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point80"><u>EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn. 80</u></a> = Google I.<a href="#fnref91" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn92"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs108"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 108</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I<a href="#fnref92" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn93"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0507#point46"><u>EuGH, Urt. v. 24.9.2019, Az.: C-507/17, Rn. 46</u></a> = Google II.<a href="#fnref93" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn94"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref94" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn95"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs98"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 98</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref95" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn96"><p>Siehe zu juristischen Personen, Brade/Ramson, § 14 A. II. 2., in diesem Lehrbuch.<a href="#fnref96" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn97"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62006CJ0450#point48"><u>EuGH, Urt. v. 14.2.2008, Az.: C-450/06, Rn. 48</u></a> = Varec.<a href="#fnref97" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn98"><p>Siehe zur mittelbaren Drittwirkung in der Klausur, Wienfort, § 9 C. IV., in diesem Lehrbuch.<a href="#fnref98" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn99"><p>Siehe zur Einschränkbarkeit von Grundrechten, Milas, § 6, in diesem Lehrbuch.<a href="#fnref99" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn100"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs82"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 82</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref100" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn101"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs93"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 93</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref101" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn102"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs103"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 103</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref102" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn103"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs105"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 105</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref103" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn104"><p>Hierzu kritisch Kühling, NJW 2020, 275 (281).<a href="#fnref104" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn105"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point97"><u>EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn. 97</u></a> = Google I.<a href="#fnref105" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn106"><p>Michl, Jura 2020, 479 (490).<a href="#fnref106" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn107"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs129"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn. 129</u></a> = BVerfGE 152, 216 – Recht auf Vergessen II.<a href="#fnref107" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn108"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0136#point67"><u>EuGH, Urt. v. 24.9.2019, Az.: C-136/17, Rn. 67</u></a> = Google III.<a href="#fnref108" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn109"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs121"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 121</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref109" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn110"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point98"><u>EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn. 98</u></a> = Google I.<a href="#fnref110" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn111"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs124"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 124 f.</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref111" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn112"><p><a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0507#point65"><u>EuGH, Urt. v. 24.9.2019, Az.: C-507/17, Rn. 65</u></a> = Google II.<a href="#fnref112" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn113"><p><a href="http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs91"><u>BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 91</u></a> = BVerfGE 152, 152 – Recht auf Vergessen I.<a href="#fnref113" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn114"><p>Vgl. nur <a href="https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0136#point76"><u>EuGH, Urt. v. 24.9.2019, Az.: C-136/17, Rn. 76</u></a> = Google III.<a href="#fnref114" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./26_chapter.html" class="pagination-link" aria-label="§ 23 Kunst &amp; Wissenschaft">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">§ 23 Kunst &amp; Wissenschaft</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./28_chapter.html" class="pagination-link" aria-label="§ 24.2 Wohnung als Rückzugsort -- Art. 13 GG">
+        <span class="nav-page-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">§ 24.2 Wohnung als Rückzugsort – Art. 13 GG</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/mrchristian/NCP-test-002/edit/main/27_chapter.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/mrchristian/NCP-test-002/blob/main/27_chapter.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/mrchristian/NCP-test-002/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div></div></footer></body></html>

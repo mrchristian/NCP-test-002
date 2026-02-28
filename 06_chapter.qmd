@@ -1,0 +1,2514 @@
+# Abschnitt 5 
+
+# § 14 Europarecht
+
+**Autoren:** [[Alexander
+Brade]{.underline}](https://de.wikibooks.org/wiki/Benutzer:BradeAlexander)**/**[[Lasse
+Ramson]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Lasse_Ramson)
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[Prüfungsstruktur
+> Freiheitsgrundrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+> und
+> [[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten)
+>
+> **Lernziel:** Zusammenspiel der Grundrechtsordnungen und
+> Prüfungsstruktur der Chartagrundrechte verstehen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Der Grundrechtsschutz in Deutschland lässt sich nicht mehr allein mit
+Blick auf die Grundrechte des Grundgesetzes verstehen. Er wird
+einerseits innerstaatlich mitgeprägt durch die [[Grundrechte der
+Landesverfassungen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Landesverfassungen)
+und andererseits durch die Eingliederung Deutschlands in inter- und
+supranationale Organisationen mit eigenen Grundrechtskatalogen,
+namentlich der [[Europäischen Menschenrechtskonvention
+(EMRK)]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht)
+und der Charta der Grundrechte der Europäischen Union (GRCh).[^1] Dieses
+Kapitel behandelt das Verständnis dieser (überstaatlichen)
+Gewährleistungen und ihr Verhältnis zu den Grundrechten des
+Grundgesetzes. Nicht behandelt werden die Europäischen Grundfreiheiten
+wie etwa die Warenverkehrsfreiheit, die zu den Unionsgrundrechten
+wesensverschieden sind, da sie sich zuvörderst an die Mitgliedstaaten
+richten und hauptsächlich wirtschaftlichen Allgemeininteressen
+dienen.[^2]
+
+**Klausurtaktik**
+
+Besonders die unions- und europarechtlichen Bezüge spielen zunehmend
+auch in den Prüfungen des ersten Staatsexamens eine Rolle. Das Lehrbuch
+behandelt sie daher an dieser prominenten Stelle. Die nachstehenden
+Ausführungen sind grundsätzlich eher dem Examenswissen zuzuordnen. Aus
+unserer Sicht empfiehlt es sich aber auch für Studierende in den
+Anfangssemestern, sich einen Überblick zu verschaffen.
+
+## A. Charta der Grundrechte der Europäischen Union
+
+Zum Primärrecht der Europäischen Union gehört neben dem Vertrag über die
+europäische Union (EUV) und dem Vertrag über die Arbeitsweise der
+Europäischen Union (AEUV) auch die Charta der Grundrechte der
+Europäischen Union. Gemäß Art. 19 I 1 EUV ist der Gerichtshof der
+Europäischen Union, der gegenwärtig aus dem Europäischen Gerichtshof
+(EuGH) und dem Gericht (EuG) besteht, zur „Wahrung des Rechts" in der
+Europäischen Union berufen. Aufgrund der eingeschränkten Zuständigkeit
+des Gerichtshofs für individuelle Verfahren (vgl. Art. 263 IV AEUV)
+gelangen Fragen bezüglich der Auslegung der GRCh in der Regel im Rahmen
+von Vorabentscheidungsverfahren (Art. 267 AEUV) durch Vorlage nationaler
+Gerichte zum EuGH.
+
+### I. Anwendungsbereich
+
+Vor der eigentlichen
+[[Grundrechtsprüfung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:PrüfungGRCh)
+ist der Frage nachzugehen, ob die Grundrechte der Charta überhaupt
+anwendbar sind.[^3]
+
+#### 1. Anwendungsbereich nach Art. 51 GRCh
+
+Die Grundrechte der Charta binden nach Art. 51 I 1 GRCh stets die
+Unionsorgane,[^4] die Mitgliedstaaten dagegen nur bei der „Durchführung"
+des Rechts der Union. Dies setzt nach der ständigen Rechtsprechung des
+EuGH voraus, dass sich die Mitgliedstaaten im „Anwendungsbereich des
+Unionsrechts" bewegen.[^5] Darunter fallen zunächst die Fälle, in denen
+die **Mitgliedstaaten als Vollzugsorgane der EU** fungieren, wobei es
+nicht entscheidend darauf ankommen soll, ob den nationalen Behörden beim
+Vollzug Ermessen eingeräumt ist oder nicht.[^6] Auch die **Einschränkung
+einer unionsrechtlich geschaffenen Rechtsposition**, einschließlich der
+Grundfreiheiten,[^7] oder sonstiger unionsrechtlicher Verpflichtungen
+durch einen Mitgliedstaat rechnet der EuGH dem Anwendungsbereich der
+Unionsgrundrechte zu.[^8] Dies gilt allerdings nur, sofern ein
+„hinreichender Zusammenhang von einem gewissen Grad" besteht, der
+darüber hinausgeht, dass „die fraglichen Sachbereiche benachbart sind
+oder der eine von ihnen mittelbare Auswirkungen auf den anderen haben
+kann."[^9] Diesen Voraussetzungen entsprechen jedenfalls die Fälle, in
+denen die Mitgliedstaaten mit der legislativen Umsetzung von Richtlinien
+im Sinne des Art. 288 III AEUV betraut sind. Selbst dort, wo den
+Mitgliedstaaten bei der Umsetzung ein Gestaltungsspielraum zusteht, soll
+nach Ansicht des EuGH eine mitgliedstaatliche Unionsgrundrechtsbindung
+bestehen,[^10] die im Grundsatz neben die Bindung an die
+mitgliedstaatlichen Grundrechte -- hier die Grundrechte des
+Grundgesetzes -- treten kann (sogenannte „bedingte
+Doppelgeltung"[^11]).[^12]
+
+**Weiterführendes Wissen**
+
+Das Verständnis des EuGH zu Art. 51 I 1 GRCh geht zu weit. Der Begriff
+„Durchführung" ist schon seinem Wortsinn nach restriktiver zu verstehen
+als der des „Anwendungsbereichs". „Durchführung" meint danach
+„Ausführung" beziehungsweise „Vollzug" des Unionsrechts, und zwar (nur)
+in dem Umfang, den das Unionsrecht zwingend vorgibt.[^13] Etwas anderes
+ergibt sich auch nicht aus teleologischen Gesichtspunkten: Der Zweck
+mitgliedstaatlicher Bindung an die Grundrechtecharta besteht in der
+Absicherung des Anwendungsvorrangs des übrigen Unionsrechts, *soweit*
+dessen Einheitlichkeit durch konkurrierende mitgliedstaatliche
+Grundrechte gefährdet wäre. Überall dort, wo keine einheitliche
+Anwendung des Unionsrechts intendiert ist, bleibt also Raum für einen
+vielfältigen nationalen Grundrechtsschutz.[^14] Diese Erwägungen dürfen
+auch nicht durch den Verweis auf die nach Art. 52 VII GRCh „gebührend"
+zu berücksichtigenden
+[[Erläuterungen]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007X1214(01))
+überspielt werden.[^15] So dürfte auch der Hinweis des BVerfG zu
+verstehen sein, wonach Art. 51 I 1 GRCh nicht in der Art verstanden
+werden dürfe, dass „jeder sachliche Bezug einer Regelung zum bloß
+abstrakten Anwendungsbereich des Unionsrechts oder rein tatsächliche
+Auswirkungen auf dieses"[^16] ausreiche.
+
+#### 2. Territoriale Geltung
+
+In räumlicher Hinsicht kommen die Chartagrundrechte im Geltungsbereich
+des Unionsrechts (Art. 52 EUV i.V.m. Art. 355 AEUV) zur Anwendung.
+Bislang ungeklärt ist die Frage nach einer extraterritorialen Geltung
+der EU-Grundrechte.[^17] Zumindest für ihre „klassische"
+[[Abwehrfunktion]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:PrüfungGRCh)
+wird man die Bindung der nach Art. 51 I 1 GRCh Grundrechtsverpflichteten
+auch außerhalb des Territoriums der EU bejahen müssen.[^18]
+
+### II. Die Charta-Rechte in der Rechtsprechung des BVerfG
+
+Das BVerfG ging zunächst -- anders als der EuGH -- nicht von einer
+parallelen Geltung der Grundrechte des Grundgesetzes und der
+Europäischen Grundrechtecharta aus. Von dieser sogenannten
+**Trennungsthese** ist das BVerfG inzwischen aber zum Teil abgerückt.
+Insgesamt haben die Chartagrundrechte für die Rechtsprechung des BVerfG
+enorm an Bedeutung gewonnen, und zwar einerseits dadurch, dass das
+Gericht sie nunmehr zum **unmittelbaren Prüfungsmaßstab** erklärt hat
+und die Grundrechte des Grundgesetzes andererseits in ihrem Licht
+auslegt.
+
+#### 1. Ursprüngliche „Trennungsthese" des BVerfG
+
+Das BVerfG ging zunächst davon aus, dass die nationalen Grundrechte im
+Falle der Gewährung eines Gestaltungsspielraums, insbesondere im Rahmen
+der Richtlinienumsetzung, vollumfänglich anwendbar bleiben sollen.[^19]
+Demgegenüber hielt es im Bereich der zwingenden Vorgaben des
+Unionsrechts allein die Chartagrundrechte für einschlägig.[^20] Daraus
+resultierte eine Art „Trennungsthese", die darauf abzielte, die deutsche
+und die unionale Grundrechtssphäre möglichst präzise voneinander zu
+unterscheiden.[^21]
+
+#### 2. Kehrtwende mit „Recht auf Vergessen" und „Europäischem Haftbefehl III"
+
+Das änderte sich 2019 mit den Beschlüssen [[„Recht auf Vergessen I und
+II"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Recht_auf_Vergessen):
+Das BVerfG stellt hiermit klar, dass die beiden Grundrechtskataloge
+prinzipiell parallel anwendbar sind.[^22] Das betrifft zunächst den für
+die Mitgliedstaaten **gestaltungsoffenen Bereich** („**Recht auf
+Vergessen I**").
+
+**Weiterführendes Wissen**
+
+Ob das europäische Recht dem deutschen Gesetzgeber und der deutschen
+Rechtsanwendung Gestaltungsspielraum lässt, ist anhand der konkreten
+unionsrechtlichen Normen zu bestimmen. In der Regel lassen die --
+unmittelbar Rechtswirkung erzeugenden -- **Verordnungen** im Sinne des
+Art. 288 II AEUV keinen Umsetzungsspielraum in den Mitgliedsstaaten.
+Ausnahmsweise können sie allerdings so genannte Öffnungsklauseln
+enthalten, die es den Mitgliedsstaaten erlauben, eigene Akzente zu
+setzen. Dann kann sich auch Verordnungsrecht ausnahmsweise im
+gestaltungsoffenen Bereich bewegen. Die **Richtlinien** im Sinne des
+Art. 288 III AEUV lassen in der Regel ihrer Konzeption gemäß große
+Gestaltungsspielräume. Ausnahmsweise können sich aber auch Anforderungen
+aus Richtlinien so zu Details verdichten, dass die nationale Umsetzung
+praktisch nur in einer Wiederholung der unionsrechtlichen Regelung
+besteht. Dann befindet sich Richtlinienrecht ausnahmsweise nicht im
+gestaltungsoffenen Bereich.
+
+Insoweit wendet das BVerfG die Grundrechte des Grundgesetzes **auch**
+dann an, wenn das innerstaatliche Recht der Durchführung des
+Unionsrechts im Sinne des Art. 51 I 1 GRCh dient.[^23] Es spricht von
+einer „primären Anwendung der Grundrechte des Grundgesetzes", die das
+BVerfG auf die (berechtigte) Annahme stützt, dass das Unionsrecht dort,
+wo es den Mitgliedstaaten fachrechtliche Gestaltungsspielräume einräumt,
+regelmäßig nicht auf eine Einheitlichkeit des Grundrechtsschutzes zielt,
+sondern Grundrechtsvielfalt zulässt.[^24] Eine Prüfung allein am Maßstab
+der deutschen Grundrechte sei aber, so heißt es weiter, dann nicht
+ausreichend, „wenn konkrete und hinreichende Anhaltspunkte vorliegen,
+dass hierdurch das grundrechtliche Schutzniveau des Unionsrechts
+ausnahmsweise nicht gewährleistet ist."[^25] Soweit also der
+Grundrechtsschutz durch die Charta inhaltlich weiter reicht als der
+durch das Grundgesetz, sei zusätzlich eine Prüfung innerstaatlichen
+Rechts, das der Durchführung des Unionsrechts dient, auch *unmittelbar*
+am Maßstab der Grundrechte der Charta geboten.
+
+Auch im Fall der Anwendung unionsrechtlich **vollständig
+vereinheitlichter Regelungen** hält sich das BVerfG selbst für zur
+Prüfung am Maßstab der Unionsgrundrechte berechtigt („**Recht auf
+Vergessen II**"[^26]). Zur Begründung stützt sich das BVerfG auf seine
+Integrationsverantwortung nach Art. 23 I GG[^27] und darauf, dass die
+Unionsgrundrechte heute ein „Funktionsäquivalent" zu den Grundrechten
+des Grundgesetzes bildeten.[^28] Die Einbeziehung der Unionsgrundrechte
+verbiete, so das BVerfG, auch nicht der Wortlaut der Verfassung,
+insbesondere nicht Art. 93 I Nr. 4a GG, der die Zuständigkeit des BVerfG
+für die
+[[Verfassungsbeschwerde]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Zulässigkeit_der_Verfassungsbeschwerde)
+regelt.[^29]
+
+**Weiterführendes Wissen**
+
+Die Auffassung des BVerfG überzeugt nicht. Richtigerweise steht Art. 93
+I Nr. 4a GG in seiner derzeitigen Fassung einer Prüfung von
+Unionsgrundrechten im Verfahren der Verfassungsbeschwerde entgegen. Dem
+BVerfG, das den *Wortlaut* als „offene Formulierung" begreift, ist
+entgegenzuhalten, dass Art. 93 I Nr. 4a GG zu den „grundrechtsgleichen
+Rechten" wie [[Art. 101-103
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Verfahrensgrundrechte_vor_Gericht_-_Art._101-103_GG)
+explizit nur solche des Grundgesetzes zählt, was dann auch für die dort
+genannten „Grundrechte" zu gelten hat. Soweit ersichtlich stellt --
+trotz an sich ebenfalls fehlender Klarstellung im Normtext -- auch
+niemand infrage, dass mit der „öffentlichen Gewalt" ausschließlich die
+deutsche Staatsgewalt gemeint ist. Weiter gilt es zu bedenken, dass Art.
+93 I Nr. 4a GG *systematisch* auf den Abschnitt über die Grundrechte des
+Grundgesetzes (Art. 1-19 GG) Bezug nimmt.[^30] Dazu zählt Art. 23 GG,
+auf den das BVerfG zur Begründung verweist, gerade nicht. Abgesehen
+davon beruft sich der Erste Senat des BVerfG insoweit auf ein
+Verständnis des Begriffs der Integrationsverantwortung, das sein
+„Erfinder" -- der Zweite Senat -- nicht teilt.[^31] Dass die
+*Entstehungsgeschichte* des Art. 93 I Nr. 4a GG seiner Anwendung auf die
+Unionsgrundrechte entgegensteht, muss das BVerfG dabei selbst
+einräumen.[^32] Abhilfe schafft schließlich auch nicht das *Telos*: Der
+Sinn und Zweck der Vorschrift liegt zwar in der Bereitstellung eines
+wirksamen Grundrechtsschutzes, der in der Konzeption der
+Unionsgrundrechte ein „Funktionsäquivalent" finden mag, aber zugleich
+nicht den beschränkten Anwendungsbereich der Grundrechtecharta (Art. 51
+I 1 GRCh) teilt. Dessen ungeachtet trifft das Argument, das BVerfG habe
+einen umfassenden Grundrechtsschutz zu gewährleisten, so nicht zu. Das
+BVerfG ist vielmehr auf die im Grundgesetz eingeräumten -- ganz
+bestimmten -- Zuständigkeiten beschränkt.[^33]
+
+**Klausurtaktik**
+
+Im Rahmen der Prüfung des Beschwerdegegenstandes im Sinne des § 90 I
+BVerfGG gilt es herauszuarbeiten, dass die Anwendung von
+Rechtsvorschriften -- unabhängig davon, wie weit ihre unionsrechtliche
+Determinierung reicht -- durch ein deutsches Fachgericht einen Akt der
+(deutschen) öffentlichen Gewalt darstellt. Bei der Beschwerdebefugnis
+ist dann zwischen dem vereinheitlichten und dem gestaltungsoffenen
+Bereich zu unterscheiden:[^34]
+
+- Im **gestaltungsoffenen** Bereich kommen zunächst die Grundrechte des
+  Grundgesetzes zum Tragen (gegebenenfalls ergänzt um eine zusätzliche
+  Prüfung der Verletzung inhaltlich weitergehender Unionsgrundrechte in
+  der Begründetheit).
+
+- In **unionsrechtlich vollständig vereinheitlichten** Materien bildet
+  die Grundrechtecharta den (alleinigen) Prüfungsmaßstab. Insoweit kann
+  sich die Verfassungsbeschwerde also bereits dann als zulässig
+  erweisen, wenn sie die Geltendmachung einer Verletzung von
+  Unionsgrundrechten zum Inhalt hat.
+
+#### 3. Die verfassungsgerichtlichen Kontrollvorbehalte
+
+Die Nichtanwendung der deutschen Grundrechte als Kontrollmaßstab beruht
+auf der Anerkennung des **Anwendungsvorrangs des Unionsrechts**[^35] und
+lässt die Geltung der Grundrechte des Grundgesetzes als solche
+unberührt. So erklärt sich, dass der Anwendungsvorrang unter dem
+Vorbehalt steht, dass der Schutz des jeweiligen Grundrechts durch die
+stattdessen zur Anwendung kommenden Grundrechte der Union hinreichend
+wirksam ist (sogenannter „Solange II-Vorbehalt").[^36]
+
+Von größerer Bedeutung sind die weiteren Vorbehalte der sogenannten
+**Ultra-vires-Kontrolle** und der Wahrung der **Verfassungsidentität**.
+Bei der Ultra-vires-Kontrolle prüft das BVerfG, ob sich das Handeln von
+EU-Organen im Rahmen des Zustimmungsgesetzes gemäß Art. 23 I 2 GG bewegt
+oder die Maßnahme aus dem vom parlamentarischen Gesetzgeber vorgegebenen
+Rahmen ausbricht und daher am Anwendungsvorrang des Unionsrechts
+(ausnahmsweise) nicht teilhat.[^37] Von einem solchen Fall würde das
+BVerfG wohl dann ausgehen, wenn der EuGH den [[Anwendungsbereich des
+Art. 51 I 1
+GRCh]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:AnwendungsbereichGRCh)
+entgegen dem oben Gesagten über Gebühr weit ausdehnen würde.[^38] Im
+Rahmen der Identitätskontrolle prüft das BVerfG wiederum, ob die durch
+Art. 23 I 3 GG i.V.m. Art. 79 III GG für unantastbar erklärten
+Grundsätze -- darunter die Menschenwürde (Art. 1 I GG) -- bei der
+Übertragung von Hoheitsrechten durch den deutschen Gesetzgeber oder
+durch eine Maßnahme von EU-Organen berührt werden, was im Ergebnis
+ebenfalls dazu führen kann, dass Unionsrecht in Deutschland für
+unanwendbar erklärt wird.[^39] Dieser Fall dürfte in Zukunft aber nur
+noch selten auftreten, da die Grundrechtecharta, zu deren Prüfung sich
+das BVerfG nunmehr berufen fühlt, im Wesentlichen nicht hinter den
+„Mindeststandard" des Grundgesetzes zurückfallen dürfte.[^40]
+
+### III. Verpflichtungsdimensionen der Charta-Rechte
+
+Die GRCh enthält verschiedene Typen von Bestimmungen. Dabei ist auf
+einer ersten Ebene zwischen Rechten und Grundsätzen zu differenzieren.
+Die Rechte lassen sich wiederum in bestimmte Verpflichtungsdimensionen
+einsortieren.
+
+#### 1. Unterscheidung zwischen Rechten und Grundsätzen
+
+Nicht alle Regelungen der GRCh enthalten tatsächlich Grundrechte im
+Sinne von einklagbaren Individualrechten. Deutlich wird die der GRCh
+eigene Unterscheidung in Art. 52 GRCh zwischen „Rechten und Freiheiten"
+(I 1) und „Grundsätzen" (V). Die Unterscheidung findet sich auch in Art.
+51 I 2 GRCh wieder, wo davon die Rede ist, dass die
+Grundrechtsverpflichteten die Rechte zu „achten" und sich an die
+Grundsätze zu „halten" haben. Im Ergebnis sind die **Grundsätze**
+dadurch gekennzeichnet, dass aus ihnen keine unmittelbaren
+Individualrechte folgen. **Rechte** können nur aus den Umsetzungsakten
+folgen, die zur Ausfüllung der Grundsätze notwendig sind (Art. 52 V 1
+GRCh).
+
+#### 2. Verpflichtungsdimensionen der GRCh-Rechte
+
+Die Rechte der GRCh lassen sich wie folgt in die
+[[Verpflichtungsdimensionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Grundrechtsfunktionen)
+der Achtungs-, Schutz- und Leistungspflichten sowie der Verfahrensrechte
+kategorisieren.[^41]
+
+##### a) Achtungspflichten
+
+Die prototypische Form des GRCh-Rechts ist -- wie bei den Grundrechten
+des Grundgesetzes -- das Abwehrrecht, das gegen staatliche
+Interventionen in den geschützten Bereich schützt und daher von den
+Grundrechtsverpflichteten geachtet werden muss.[^42] Es lassen sich
+dabei freiheitsrechtliche und gleichheitsrechtliche (inkl.
+Diskriminierungsverboten) Gewährleistungen unterscheiden, wobei zu
+bedenken ist, dass aus Gleichheitsrechten auch abgeleitete
+Leistungspflichten resultieren können.[^43]
+
+##### b) Schutzpflichten
+
+Die Bestimmungen der GRCh können Schutzpflichten begründen, also eine
+Pflicht der Grundrechtsverpflichteten, die Grundrechtsberechtigten vor
+Gefahren und Zugriffen Dritter zu schützen. Häufig werden solche
+Bestimmungen allerdings als Grundsätze und nicht als Rechte zu
+kategorisieren sein.[^44] Eine unmittelbare Schutzpflicht deutet der
+EuGH etwa bei der Menschenwürdeverpflichtung an.[^45] Dabei ist im
+Unionsrecht auch eine Wirkung der Rechte in
+Privatrechtrechtsverhältnissen ähnlich der mittelbaren Drittwirkung der
+Grundrechte des Grundgesetzes anerkannt.[^46]
+
+##### c) Leistungspflichten
+
+Die GRCh kennt auch Leistungsrechte (und damit verbundene
+Gewährungspflichten). Gleichheitsrechte können abgeleitete
+Leistungsansprüche begründen.[^47] Daneben gibt es originäre
+Leistungsansprüche vor allem in der Form von Teilhaberechten, die sich
+auf bestehende Einrichtungen der Grundrechtsverpflichteten beziehen.
+Bestehen solche Einrichtungen, besteht ein Anspruch auf Zugang.[^48]
+
+> **Beispiele:** Art. 14 I GRCh enthält eine Verpflichtung der
+> Mitgliedsstaaten, Zugang zu Bildungseinrichtungen zu gewähren.[^49]
+
+##### d) Verfahrensrechte
+
+Daneben besteht die Verpflichtung, bestimmte justizielle
+Verfahrensrechte zu gewährleisten. Sie haben eine große praktische
+Bedeutung und gehen teilweise zumindest über die geschriebenen
+Gewährleistungen des GG und der EMRK hinaus.[^50] Nicht alle
+Verfahrensrechte sind im Titel VI („Justizielle Rechte") enthalten. So
+schützt etwa das Recht auf Freiheit und Sicherheit aus Art. 6 GRCh vor
+willkürlichen Verhaftungen.[^51]
+
+### IV. Prüfung der Charta-Rechte
+
+Für die Prüfung von Rechten bietet sich, soweit die „klassische"
+Abwehrpflicht tangiert ist, ein an das [[deutsche
+Recht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+angelehnter **dreistufiger Aufbau** aus Schutzbereich, Eingriff und
+Rechtfertigung an.
+
+#### 1. Schutzbereich
+
+##### a) Persönlicher Schutzbereich
+
+Ein Großteil der Rechte der GRCh ist menschenrechtlich ausgestaltet, es
+können sich in ihrem Anwendungsbereich der GRCh also alle lebenden
+natürlichen Personen auf sie berufen. Ausnahmsweise schützen allerdings
+Art. 15 II, 39, 40,[^52] 45 I, 46 GRCh nur Unionsbürger:innen. Die
+**Unionsbürgerschaft** knüpft gemäß Art. 9 Satz 2 EUV/Art. 20 I 2 AEUV
+an die Staatsangehörigkeit der Mitgliedstaaten an. Dementsprechend kann
+sich auf die soeben benannten Vorschriften berufen, wer die
+Staatsangehörigkeit eines Mitgliedsstaates innehat. Einige wenige Rechte
+der GRCh (Art. 34 II, 42--44) sind zwar Menschenrechte, stehen aber nur
+Personen mit rechtmäßigem Wohnsitz in der EU zu. Man kann sie daher als
+**Einwohner:innenrechte** bezeichnen.
+
+Die Anwendbarkeit der GRCh auf **juristische Personen** ist nicht
+einheitlich geregelt und eine klare Rechtsprechung existiert bislang
+ebenfalls nicht. Das bisweilen vorgebrachte Argument, aus dem Wortlaut
+der einzelnen Bestimmungen der GRCh, in denen manchmal von „Menschen"
+und manchmal von „Personen" die Rede sei, könne darauf geschlossen
+werden, dass die GRCh nur mit letzterer Formulierung eine Öffnung des
+jeweiligen Rechts für juristische Personen bezwecke,[^53] ist nicht
+überzeugend. Grund dafür ist, dass diese sprachliche Unterscheidung nur
+in der deutschen Version der GRCh in dieser Form enthalten ist, aber
+alle Sprachfassungen der GRCh gleichermaßen verbindlich sind.
+
+> **Beispiel**: In Art. 6 und Art. 7 GRCh steht in der deutschen
+> Sprachfassung „Mensch" und „Person". In der englischen Sprachfassung
+> ist hingegen in beiden Vorschriften von „Everyone", in der
+> französischen Sprachfassung von „Toute personne" die Rede.[^54]
+
+**Examenswissen**
+
+Klar ist allerdings, dass nicht alle Rechte der GRCh auf juristische
+Personen anwendbar sind. Es ist überzeugend, insoweit von einem
+**Regel-Ausnahme-Verhältnis** auszugehen: In der Regel sind juristische
+Personen (im grundrechtlichen Sinne, also auch teilrechtsfähige
+Personenvereinigungen) bezüglich der GRCh-Rechte grundrechtsfähig,
+solange in Bezug auf das spezifische Recht im konkreten Fall nichts
+dagegenspricht.[^55] Für Unionsbürger:innenrechte muss die juristische
+Person ihren satzungsmäßigen Sitz in der EU haben.[^56] Angesichts der
+Konvergenzklausel in Art. 52 III 1 GRCh ist es überzeugend, eine
+umfassende Grundrechtsfähigkeit von nicht hoheitlich tätigen
+juristischen Personen anzunehmen.
+
+**Klausurtaktik**
+
+Gedanklich hilfreich ist es, die Rechte der GRCh in drei Gruppen
+einzuteilen:[^57]
+
+- Rechte, die prinzipiell **nicht** auf juristische Personen anwendbar
+  sind, da sie an Eigenschaften anknüpfen, die nur natürliche Personen
+  aufweisen, oder Tätigkeiten betreffen, die nur natürliche Personen
+  ausüben können. Das sind etwa die Menschenwürde (Art. 1 GRCh), das
+  Recht auf Leben (Art. 2 I GRCh) oder das Ehe- und Familienrecht (Art.
+  6 GRCh).
+
+- Rechte, die prinzipiell auf alle (teil-)rechtsfähigen Entitäten
+  **anwendbar** sind, weil sie unterschiedslos juristische und
+  natürliche Personen betreffen. Das betrifft vor allem die justiziellen
+  Rechte des VI. Titels der GRCh.
+
+- Rechte, die **näherer Auslegung** entsprechend der oben ausgeführten
+  Grundsätze bedürfen.
+
+##### b) Sachlicher Schutzbereich
+
+Hier kann nicht auf die einzelnen Schutzgehalte der GRCh eingegangen
+werden. Allerdings sind bei der Ermittlung der Schutzbereiche der
+GRCh-Rechte einige Besonderheiten zu beachten, die sich aus der
+Einfügung der GRCh in das Umfeld grundrechtsgewährleistender
+Bestimmungen der Mitgliedsstaaten und der EMRK ergeben. Im Verhältnis
+der Rechte der GRCh zu denen der EMRK ist Art. 52 III 1 GRCh von
+Bedeutung, der die EMRK-Rechte -- inklusive der Zusatzprotokolle[^58] --
+als Mindeststandard des Grundrechtsschutzes in die GRCh einbindet. Das
+bedeutet, dass einem GRCh-Recht, dem ein EMRK-Recht entspricht, die
+gleiche Bedeutung und Tragweite beizumessen ist wie dem EMRK-Recht in
+seiner Auslegung durch den EGMR.[^59] Da der EuGH diese Bestimmung ernst
+nimmt und in Reaktion auf EGMR-Rechtsprechung in Einzelfällen sogar
+bereits seine Rechtsprechung geändert hat,[^60] kommt es im Ergebnis zu
+einem **Gleichlauf** der sachlichen Schutzbereiche der GRCh und der
+EMRK,[^61] wobei ein weitergehender Schutz durch die GRCh gemäß Art. 52
+III 2 GRCh nicht auf ein eventuell niedrigeres Schutzniveau der EMRK
+abgesenkt wird.
+
+**Weiterführendes Wissen**
+
+Die Erläuterungen zur Charta[^62] gehen davon aus, dass folgende Rechte
+jeweils die gleiche Bedeutung und Tragweite haben:
+
+  ---------------------
+  GRCh        EMRK
+  ----------- ---------
+  Art. 2      Art. 2
+
+  Art. 4      Art. 3
+
+  Art. 5 I,   Art. 4
+  II          
+
+  Art. 6      Art. 5
+
+  Art. 7      Art. 8
+
+  Art. 10 I   Art. 9
+
+  Art. 11     Art. 10
+              (zum
+              Teil)
+
+  Art. 17     Art. 1 1.
+              ZP
+
+  Art. 19 I   Art. 4 4.
+              ZP
+
+  Art. 19 II  Art. 3
+
+  Art. 48     Art. 6
+              II, III
+
+  Art. 49 I   Art. 7
+  1, 2, II    
+  ---------------------
+
+Die Erläuterungen gehen daneben davon aus, dass folgende Bestimmungen
+der GRCh beziehungsweise des AEUV über die Reichweite der parallelen
+EMRK-Rechte hinausgehen:
+
+  ---------------------
+  GRCh/AEUV   EMRK
+  ----------- ---------
+  Art. 9      Art. 12
+
+  Art. 12 I   Art. 11
+
+  Art. 14 I,  Art. 2 1.
+  III         ZP
+
+  Art. 47 II, Art. 6 I
+  III         
+
+  Art. 50     Art. 4 7.
+              ZP
+
+  Art. 18 I   Art. 16
+  AEUV        
+  ---------------------
+
+#### 2. Eingriff
+
+Ein Eingriff im Sinne der GRCh ist eine Einwirkung von
+Grundrechtsverpflichteten, die eine zurechenbare belastende oder
+nachteilige Wirkung bei Grundrechtsträgern hat.[^63] Es handelt sich
+also um einen **materiellen Eingriffsbegriff**. Allerdings müssen
+mittelbar-faktische Auswirkungen eine gewisse Bedeutungsschwelle
+überschreiten,[^64] sodass mittelbare Bagatelleingriffe schon nicht die
+Eingriffsschwelle überschreiten. Auch Ungleichbehandlungen und
+Diskriminierungen können als Eingriff im Sinne des ansonsten eher
+freiheitsrechtlich konstruierten Art. 52 I 1 GRCh behandelt werden.[^65]
+
+#### 3. Rechtfertigung
+
+Die GRCh enthält, anders als das Grundgesetz oder die EMRK, in Art. 52 I
+1 GRCh einen **einheitlichen Einschränkungsvorbehalt**. Demnach muss
+jede Einschränkung der Rechte der GRCh „gesetzlich vorgesehen sein". Es
+handelt sich bei Art. 52 I 1 GRCh daher um einen allgemeinen
+Gesetzesvorbehalt. Dem Wortlaut folgend („Jede Einschränkung") scheint
+der Vorbehalt für alle in der GRCh normierten Rechte zu gelten. Nach der
+Rechtsprechung des EuGH unterliegen allerdings bestimmte Rechte, vor
+allem die Menschenwürde aus Art. 1 I GRCh, keinem
+Einschränkungsvorbehalt, sodass Eingriffe in sie nicht zu rechtfertigen
+sind.[^66] Spezielle Einschränkungsvorbehalte, wie sie in Art. 8 II und
+Art. 17 I 2, 3 GRCh normiert sind, treten neben den einheitlichen
+Einschränkungsvorbehalt, wobei das höhere Schutzniveau maßgeblich
+ist.[^67]
+
+##### a) Einschränkbarkeit (Schranke): „Gesetzlich vorbehalten"
+
+Der Begriff des Gesetzes ist materiell zu verstehen und bezieht sich
+sowohl auf die Unionsrechtsordnung als auch auf die Rechtsordnungen der
+Mitgliedsstaaten, soweit die GRCh auf sie
+[[anwendbar]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:AnwendungsbereichGRCh)
+ist. Dieses materielle Verständnis bedeutet, dass aus dem Unionsrecht
+auch Verordnungen des Rates[^68] oder der Kommission[^69] und nach Art.
+216 II AEUV für die Union und die Mitgliedsstaaten verbindliche
+völkerrechtliche Verträge[^70] im Sinne des Art. 52 I 1 GRCh gesetzliche
+Regelungen darstellen. Der Begriff ist also weiter als der des
+Gesetzgebungsakts aus Art. 289 III AEUV. Aus dem deutschen
+Regelungsinstrumentarium sind Verordnungs- oder Satzungsregelungen
+ausreichend. Alle in Frage kommenden gesetzlichen Regelungen müssen
+außerdem hinreichend „klar und genau"[^71] sein, also dem
+Bestimmtheitsgrundsatz genügen.
+
+##### b) Grenzen der Einschränkbarkeit (Schranken-Schranken)
+
+###### aa) Verhältnismäßigkeit
+
+Die Prüfung des Verhältnismäßigkeitsgrundsatzes ähnelt im Ausgangspunkt
+der aus dem [[deutschen
+Recht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Verhältnismäßigkeit)
+bekannten Prüfungsfolge: „Nach diesem Grundsatz hängt die Rechtmäßigkeit
+\[...\] davon ab, daß die \[Maßnahmen\] zur Erreichung der mit der
+fraglichen Regelung zulässigerweise verfolgten Ziele geeignet und
+erforderlich sind. Dabei ist, wenn mehrere geeignete Maßnahmen zur
+Auswahl stehen, die am wenigsten belastende zu wählen; ferner müssen die
+verursachten Nachteile in angemessenem Verhältnis zu den angestrebten
+Zielen stehen."[^72] Auch hier sind also die Elemente **legitimes Ziel
+-- Geeignetheit -- Erforderlichkeit -- Angemessenheit** vorhanden.
+Allerdings liegt in der Prüfung des EuGH der Schwerpunkt tendenziell in
+der Erforderlichkeitsprüfung, während die Angemessenheitsprüfung häufig
+als ein Teil derselben gesehen wird.[^73] Bei alledem gesteht der EuGH
+gesetzgebenden Organen tendenziell einen weiteren Spielraum zu als das
+BVerfG im deutschen Verfassungsrecht.
+
+**(1) Legitimes Ziel**\
+Als legitimes Ziel kommen ausweislich des Art. 52 I 2 GRCh
+gemeinwohldienliche Zielsetzungen, die von der Union anerkannt sind, und
+kollidierende Rechte anderer in Frage. Dies umfasst die als solche
+benannten Ziele der Union aus Art. 3 EUV, aber auch alle anderen
+primärrechtlich besonders anerkannten Interessen.[^74]
+
+**(2) Geeignetheit**\
+Nach ständiger Rechtsprechung des EuGH ist eine Regelung zur
+Zielerreichung geeignet, soweit sie „tatsächlich dem Anliegen gerecht
+wird, es in kohärenter und systematischer Weise zu erreichen".[^75]
+Damit ist in der Regel kein strengerer Maßstab verbunden als in der
+Geeignetheitsprüfung im deutschen Recht.
+
+**(3) Erforderlichkeit und Angemessenheit**\
+Die Erforderlichkeitsprüfung (im engeren Sinne) erfolgt nicht immer
+einheitlich. Gerade der EuGH greift in einigen Urteilen die aus der
+deutschen Grundrechtsprüfung bekannte Formel, dass zur Erforderlichkeit
+kein gleich geeignetes, milderes Mittel zur Verfügung stehen darf,
+auf.[^76] Es ist sinnvoll, diese Formel in der Prüfung zu übernehmen.
+Die Angemessenheitsprüfung als Teil der Erforderlichkeitsprüfung wird im
+Rahmen der GRCh-Prüfung tendenziell dem nationalen Recht immer ähnlicher
+vorgenommen.[^77] Es kommt also zu einer umfassenden
+Ziel-Mittel-Abwägung, die an die deutsche Angemessenheitsprüfung
+angelehnt werden kann.
+
+###### bb) Wesensgehaltsgarantie
+
+Neben dem Verhältnismäßigkeitsgrundsatz steht die Wesensgehaltsgarantie
+des Art. 52 I 1 GRCh. Ihr zufolge darf ein Recht nicht als solches
+infrage gestellt werden.[^78] Wie beim grundgesetzlichen Wesensgehalt
+ist fraglich, ob der Wesensgehaltsgarantie neben dem
+Verhältnismäßigkeitsgrundsatz ein eigener Anwendungsbereich zukommt. Sie
+wird sich darauf beschränken müssen, einen unantastbaren Kernbereich der
+Rechte vor jeglichem Zugriff zu schützen,[^79] worin dann auch der
+Würdegehalt der Rechte aufgeht.[^80]
+
+### V. Gegenüberstellung der Charta-Rechte und der Grundrechte des Grundgesetzes
+
+Zwischen den Rechten der GRCh und den Grundrechten des Grundgesetzes
+gibt es weitreichende Überschneidungen, was auch daran liegt, dass sich
+die GRCh teilweise, etwa bei der Menschenwürde, erkennbar das GG zum
+Vorbild nimmt. Einige GRCh-Rechte bleiben allerdings hinter denen des
+Grundgesetzes zurück, andere gehen über sie hinaus. Auf Schrankenebene
+ist nochmals daran zu erinnern, dass vorbehaltlos gewährleistete Rechte
+in der GRCh ungewöhnlich sind. Im Folgenden geht es daher nur um einen
+Vergleich der Schutzbereiche.
+
+#### 1. Rechte der Grundrechtecharta, deren Schutzbereich enger ist als im Grundgesetz
+
+Im Gegensatz zum Art. 2 I GG fehlt es in der GRCh an einer Bestimmung
+zur allgemeinen Handlungsfreiheit. Insbesondere lässt sich eine solche
+nicht dem Recht auf Freiheit (und Sicherheit) des Art. 6 GRCh
+entnehmen.[^81] Verschiedene GRCh-Bestimmungen verweisen in erster Linie
+auf die Bestimmungen der Mitgliedsstaaten. In der Regel werden sie als
+Grundsätze zu qualifizieren sein.
+
+#### 2. Rechte der Grundrechtscharta, deren Schutzbereich weiter ist als im Grundgesetz
+
+Einige Rechte der GRCh haben im Ergebnis einen vergleichbaren
+Schutzbereich wie die GG-Grundrechte, gestalten diesen aber präziser
+aus.
+
+> **Beispiele:** Das Recht auf körperliche Unversehrtheit (Art. 3 GRCh)
+> ist insbesondere in Hinblick auf bestimmte bioethische Fragen deutlich
+> gegenüber Art. 2 II 1 GG präzisiert und kann in Einzelfragen über
+> dessen Schutzniveau hinausgehen.[^82]
+>
+> Die durch das BVerfG nur richterrechtlich entwickelten Rechte zum
+> Schutz personenbezogener Daten, das heißt das Recht auf
+> „informationelle Selbstbestimmung"[^83] sowie das Recht auf
+> „Gewährleistung der Vertraulichkeit und Integrität
+> informationstechnischer Systeme"[^84], welche das Gericht aus dem
+> allgemeinen Persönlichkeitsrecht aus Art. 1 I GG i.V.m. Art. 2 I GG
+> ableitet, sind durch Art. 8 GRCh explizit unter Schutz gestellt.
+>
+> Das Eigentumsrecht schützt in Art. 17 II GRCh explizit auch geistiges
+> Eigentum, welches von Art. 14 I 1 GG nur implizit erfasst ist.[^85]
+>
+> Die justiziellen Rechte der Art. 47--50 GRCh sind insgesamt
+> detaillierter ausgestaltet als im Grundgesetz, ohne dass damit der
+> Sache nach ein höheres Schutzniveau verbunden wäre.
+
+Andere Rechte sind ebenfalls präziser ausgestaltet als im Grundgesetz,
+fügen aber zusätzlich neue Schutzdimensionen hinzu.
+
+> **Beispiele:** Detailliert ausgestaltet ist das Recht auf eine gute
+> Verwaltung (Art. 41 GRCh), dass in Deutschland nur in Ansätzen durch
+> das Rechtsstaatsprinzip abgebildet ist.[^86]
+>
+> Da die verbotenen Diskriminierungskategorien des Art. 3 III 1 GG
+> abschließend sind,[^87] geht Art. 21 I GRCh schon deshalb darüber
+> hinaus, da mit der „sozialen Herkunft", dem „Alter" und der „sexuellen
+> Ausrichtung" Diskriminierungskategorien enthalten sind, die in Art. 3
+> III 1 GG nicht vorkommen. Die weiteren in Art. 21 I GRCh enthaltenen
+> Begriffe dürften in den Diskriminierungskategorien des Art. 3 III 1 GG
+> enthalten sein, präzisieren diese aber. Während Art. 3 II 2 GG nur die
+> Bevorzugung von Frauen zugunsten der Beseitigungen struktureller
+> Diskriminierungen erlaubt,[^88] enthält Art. 32 II GRCh eine Ausnahme,
+> die auf das jeweils unterrepräsentierte Geschlecht abstellt. Auch die
+> Regelung des Art. 26 GRCh zu Menschen mit Behinderung geht über die
+> Regelung in Art. 3 III 2 GG hinaus.
+
+Bestimmte Rechte haben keine explizite Entsprechung im Grundgesetz.
+
+> **Beispiele:** Eine Art. 19 GRCh vergleichbare Regelung zum Schutz bei
+> Abschiebung, Ausweisung oder Auslieferung fehlt im GG völlig,
+> wenngleich ihre einzelnen Gehalte durch die Grundrechte ebenfalls
+> gewährleistet sind.
+>
+> Spezifisch auf Kinder zugeschnittene Rechte gibt es im GG praktisch
+> (noch) nicht. Insofern ist Art. 24 GRCh ohne Entsprechung im
+> Grundgesetz. Gleiches gilt für die „Rechte älterer Menschen" des Art.
+> 25 GRCh.
+>
+> Das Recht auf Dokumentenzugang (Art. 42 GRCh) hat ebenso wenig im
+> deutschen Bundesrecht eine Entsprechung wie das Recht auf Zugang zu
+> einem Bürgerbeauftragten (Art. 43 GRCh) oder das Recht auf
+> konsularischen Schutz (Art. 46 GRCh).
+
+Die GRCh hebt zudem verschiedene Rechte, die in Deutschland nur
+einfachgesetzlich gewährleistet sind, auf grundrechtliche Ebene.
+
+> **Beispiele:** Das gilt etwa für die Rechte auf kostenlose
+> Arbeitsvermittlung (Art. 29 GRCh), Urlaub (Art. 31 GRCh), Mutterschutz
+> und Elternzeit (Art. 33 GRCh) und Teilnahme an sozialen
+> Sicherungssystemen (Art. 34 GRCh).
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Anwendbarkeit der Grundrechtecharta bestimmt sich nach der
+  Vorschrift des Art. 51 I 1 GRCh.
+
+- Seit „Recht auf Vergessen" wendet das BVerfG die GRCh-Rechte im
+  Verfassungsbeschwerdeverfahren auch unmittelbar an.
+
+- Der Prüfungsaufbau der Chartagrundrechte entspricht im Wesentlichen
+  jenem der Grundrechte des Grundgesetzes.
+
+## Weiterführende Studienliteratur
+
+- Mathias Honer, Die Grundrechte der EU-Grundrechtecharta, JA 2021, S.
+  219--224
+
+- Walther Michl, Die Neuausrichtung des Bundesverfassungsgerichts in der
+  digitalisierten Grundrechtelandschaft, Jura 2020, S. 479--490
+
+- Lars S. Otto/Johannes Hein, Fortgeschrittenenklausur -- Öffentliches
+  Recht: Europarecht -- Jetzt geht's um die Wurst!, JuS 2014, S.
+  529--535
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+# § 15 Völkerrecht
+
+**Autoren:** [[Alexander
+Brade]{.underline}](https://de.wikibooks.org/wiki/Benutzer:BradeAlexander)/[[Lasse
+Ramson]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Lasse_Ramson)
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[Prüfungsstruktur
+> Freiheitsgrundrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+> und
+> [[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten)
+>
+> **Lernziel:** Zusammenspiel der Grundrechtsordnungen und
+> Prüfungsstruktur der Konventionsgrundrechte verstehen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Auch das Völkerrecht hält in verschiedenen Katalogen und
+gewohnheitsrechtlich menschenrechtliche Gewährleistungen bereit.
+Praktisch besonders bedeutsam für die deutsche Rechtsordnung sind die
+Rechte der Konvention zum Schutze der Menschenrechte und Grundfreiheiten
+(Europäische Menschenrechtskonvention, EMRK) inklusive ihrer
+Zusatzprotokolle.
+
+## A. Konventionsgrundrechte der EMRK
+
+Die EMRK ist ein völkerrechtlicher Vertrag, der zwischen den 47
+Mitgliedsstaaten des Europarats geschlossen wurde. Daneben existieren
+noch diverse Zusatzprotokolle zur EMRK, die weitere Grundrechte oder
+Verfahrensregeln für den EGMR enthalten und nicht alle von allen
+Mitgliedsstaaten ratifiziert wurden. Der Europarat ist eine seit 1949
+existierende internationale Organisation mit Sitz in Strasbourg
+(Frankreich). Neben den Mitgliedsstaaten des Europarats könnte auch die
+Europäische Union der EMRK beitreten, verzichtet allerdings bisher
+darauf. Für die Auslegung und Anwendung der EMRK und die Durchsetzung
+der in ihr enthaltenen Rechte gegenüber den Mitgliedsstaaten ist in
+Strasbourg der Europäische Gerichtshof für Menschenrechte (EGMR) als
+dauerndes Gericht eingerichtet. Gemäß Art. 34 S. 1 EMRK kann sich jede
+Person im Anwendungsbereich der EMRK mit der Individualbeschwerde an den
+EGMR wenden.
+
+### I. Anwendungsbereich
+
+Die EMRK ist in den Staaten (räumlich) anwendbar, die ihr beigetreten
+sind. In zeitlicher Hinsicht wirkt sie nicht zurück, sondern gilt seit
+dem Inkrafttreten für den jeweiligen Mitgliedstaat.
+
+### II. Die Konventionsrechte in der Rechtsprechung des BVerfG und des EuGH
+
+#### 1. Die Berücksichtigung der EMRK auf nationaler Ebene
+
+Völkerrechtliche Verträge werden aufgrund der Regelung des Art. 59 II 1
+GG allgemein in den Rang einfacher Bundesgesetze eingeordnet.[^89]
+
+**Weiterführendes Wissen**
+
+Diese Ansicht ist nicht überzeugend. Es ist mittlerweile allgemein
+anerkennt, dass Normen des Völkerrechts nicht als nationales Recht in
+die deutsche Rechtsordnung implementiert werden, sondern ihren
+völkerrechtlichen Charakter behalten.[^90] Das heißt auch, ihr
+Verhältnis zum deutschen Recht müsste sich nach dem Völkerrecht
+bestimmen. Und dieses bestimmt in Art. 27 S. 1 VCLT[^91]: „A party may
+not invoke the provisions of its internal law as justification for its
+failure to perform a treaty." Damit die hierdurch bezweckte effektive
+Durchsetzung des Völkerrechts möglich ist, ist die pauschale Einordnung
+in den Rang des einfachen Bundesgesetzes nicht ausreichend. Zudem
+enthält Art. 59 II 1 GG auch gar nicht zwingend eine
+Rangbestimmung.[^92]
+
+Bezüglich der EMRK erhält das BVerfG der Sache nach diese
+„Rangbestimmung" aufrecht.[^93] Allerdings kommt es durch die
+weitgehenden Schlüsse in der Görgülü-Entscheidung[^94] effektiv zu einer
+Art Vorrangwirkung der EMRK sogar gegenüber dem deutschen
+Verfassungsrecht.[^95] Demnach folgt aus der
+**Völkerrechtsfreundlichkeit des Grundgesetzes**, die sich aus diversen
+Vorschriften der Verfassung ablesen lässt, ein Gebot, Konflikte mit
+völkerrechtlichen Verpflichtungen durch **völkerrechtskonforme
+Auslegung** auch der Grundrechte zu vermeiden.[^96] Dabei ist auch die
+Rechtsprechung des EGMR zu den entsprechenden Grundrechtspositionen zu
+beachten.[^97] Insofern haben die EMRK-Rechte „verfassungsrechtliche
+Bedeutung"[^98].
+
+#### 2. Einfluss der Konventionsgrundrechte auf das Unionsrecht
+
+Eigentlich sollte auch die Europäische Union der EMRK beitreten, und ein
+entsprechender Auftrag ist weiterhin in Art. 6 II 1 EUV enthalten. Art.
+59 II EMRK enthält seit Inkrafttreten des [[14.
+Zusatzprotokolls]{.underline}](https://www.coe.int/de/web/conventions/full-list/-/conventions/rms/0900001680083738)
+im Jahre 2010 eine explizite Bestimmung, die der EU den Beitritt
+erlaubt. Die weit fortgeschrittenen Beitrittsbemühungen der
+EU-Institutionen sind allerdings seit 2014 erheblich ins Stocken
+geraten, nachdem der EuGH in einem Gutachten über den
+Übereinkunftsentwurf erhebliche Bedenken an dessen Vereinbarkeit mit dem
+Unionsrecht angemeldet hatte.[^99] Sollte die EU in Zukunft der EMRK
+beitreten, würde diese gegenüber den Mitgliedsstaaten am
+Anwendungsvorrang des Unionsrechts teilhaben. Art. 6 III EUV verschafft
+der EMRK derzeit hingegen keinen Anwendungsvorrang gegenüber dem
+nationalen Recht,[^100] da die EMRK vor einem eventuellen Beitritt der
+EU kein „Rechtsinstrument \[darstellt\], dass formell in die
+Unionsrechtsordnung aufgenommen worden ist."[^101] Die praktische
+Bedeutung der EMRK und der EGMR-Rechtsprechung ist für den EuGH dennoch
+hoch, da dieser wegen der Bestimmung in Art. 52 III 1 GRCh die GRCh im
+Sinne der EMRK und der dazu ergangenen Rechtsprechung [[auslegen
+muss]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:VerhältnisEMRK).
+
+Da die EU kein Konventionsmitglied ist, kann Unionsrecht nur
+**mittelbar** vor den EGMR geraten. Insbesondere ist es ausgeschlossen,
+die Union oder ihre Organe als Nicht-Partei der GRCh vor dem EGMR
+anzugreifen.[^102] Allerdings sind umgekehrt Mitgliedsstaaten der EMRK,
+die gleichzeitig Mitgliedsstaaten der EU sind, nicht deshalb von ihren
+Pflichten aus der EMRK befreit, weil sie in Durchführung oder Umsetzung
+von Unionsrecht handeln.[^103] Im Einzelfall kann daher fraglich sein,
+ob ein Hoheitsakt noch im dem Mitgliedsstaat zurechenbaren Bereich
+liegt.
+
+> **Beispiel:** Der EGMR wies ein Verfahren, in dem ein Verstoß gegen
+> Verfahrensrechte in einem Vorabentscheidungsverfahren vor dem EuGH
+> gemäß Art. 267 I AEUV gerügt wurde, nicht als unzulässig ab: Aufgrund
+> der gewillkürten Vorlage durch das vorlegende niederländische Gericht
+> sei das Vorabentscheidungsverfahren durch den Mitgliedsstaat
+> veranlasst gewesen und damit ein Hoheitsakt desselben gegeben.[^104]
+
+Konfliktmöglichkeiten zwischen GRCh und EMRK ergeben sich daher
+hauptsächlich für die Mitgliedsstaaten selbst, für die es zu
+divergierenden Grundrechtsanforderungen aus EMRK und GRCh kommen kann,
+und im konkreten Fall sogar zu abweichender Rechtsprechung der beiden
+Gerichtshöfe. Indes entschärft der EGMR diesen möglichen Konflikt mit
+seiner eigenen „Solange"-Formel: „State action taken in compliance with
+\[international\] legal obligations is justified as long as the relevant
+organisation is considered to protect fundamental rights, as regards
+both the substantive guarantees offered and the mechanisms controlling
+their observance, in a manner which can be considered at least
+equivalent to that for which the Convention provides."[^105] Diesen
+Zustand sieht der EGMR unter dem Grundrechtsregime der EU als gegeben
+an,[^106] sodass eine widerlegliche Vermutung dafür gilt, dass auf das
+Unionsrecht bezogene Durchführungs- und Umsetzungsakte der
+Mitgliedsstaaten und ihnen zurechenbare Unionsakte nicht EMRK-widrig
+sind.
+
+### III. Verpflichtungsdimensionen der Konventionsrechte
+
+Die Konventionsrechte lassen sich nach ihrem Gehalt vier verschiedenen
+Verpflichtungsdimensionen[^107] zuordnen: Achtungspflichten,
+Schutzpflichten, Leistungspflichten sowie den Verfahrensgarantien.
+
+#### 1. Achtungspflichten
+
+Wie die Rechte des Grundgesetzes und der GRCh werden auch die
+Konventionsrechte primär als Abwehrrechte verstanden.[^108] Insoweit
+begründen sie subjektive Rechte, die auf die Unterlassung und -- im Fall
+der Zuwiderhandlung -- auf Beseitigung ungerechtfertigter
+Beeinträchtigungen der Konventionsrechte durch die Mitgliedstaaten
+gerichtet sind. Dabei ist zwischen [[positiven und
+negativen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht#Anker:Schutzbereich)
+Freiheitsgewährleistungen einerseits und den
+[[Diskriminierungsverboten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht#Anker:Diskriminierung)
+andererseits zu unterscheiden.
+
+#### 2. Schutzpflichten
+
+Unter
+[[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten)
+wird die Pflicht der Mitgliedstaaten verstanden, die ihrer Hoheitsgewalt
+unterstehenden Personen vor Grundrechtsbeeinträchtigungen durch Private,
+fremde Hoheitsgewalt oder Naturgewalt zu schützen.[^109] Welche
+Konventionsrechte eine solche Schutzdimension enthalten, ist noch nicht
+abschließend geklärt. Hauptanwendungsfall dürfte aber das Recht auf
+Leben aus Art. 2 EMRK[^110] sein, wobei der EGMR den Mitgliedstaaten
+einen Einschätzungsspielraum bei der Erfüllung der Schutzpflichten
+zubilligt.
+
+> **Beispiel**: Art. 2 EMRK verpflichtet mitgliedstaatliche Behörden,
+> eine Person an einer Selbsttötung zu hindern, wenn sie die
+> Entscheidung dazu nicht frei und in Kenntnis aller Umstände getroffen
+> hat.[^111]
+
+#### 3. Leistungspflichten
+
+Aus den Konventionsrechten lassen sich auch Leistungspflichten ableiten,
+die auf den **Zugang** zu staatlichen Einrichtungen oder Leistungen
+gerichtet sind. Anknüpfungspunkt dafür ist zum einen das
+Diskriminierungsverbot des Art. 14 EMRK, für den Fall, dass Einzelnen
+bereits (in diskriminierender Art und Weise) eine Begünstigung gewährt
+worden ist.[^112] Zum anderen existieren -- vereinzelt -- originäre
+Teilhaberechte, darunter der Anspruch für die Presse auf Zugang zu
+(vorhandenen) Informationen aus Art. 10 EMRK.[^113]
+
+> **Beispiel**: Art. 3 EMRK verpflichtet die Konventionsstaaten zwar
+> grundsätzlich nicht dazu, Flüchtlingen ein Recht auf Unterkunft zu
+> geben oder sie finanziell zu unterstützen. Anders kann sich die
+> Situation aber dann darstellen, wenn diese Personen ansonsten keine
+> Möglichkeit haben, für ihr eigenes menschenwürdiges Überleben in den
+> Konventionsstaaten zu sorgen.[^114]
+
+#### 4. Verfahrensgarantien
+
+Die EMRK enthält eine Reihe expliziter Verfahrensrechte wie Art. 5 EMRK
+(Schutz vor und im Fall von Verhaftungen), Art. 6 EMRK (Recht auf ein
+faires Verfahren), Art. 7 EMRK (Keine Strafe ohne Gesetz) und Art. 13
+EMRK (Recht auf wirksame Beschwerde). Daneben lassen sich dem
+materiellen Konventionsrecht verfahrensrechtliche Anforderungen
+entnehmen, darunter Untersuchungspflichten bei mit Gewaltanwendung
+verbundenen Verstößen gegen Konventionsrechte[^115].
+
+### IV. Prüfung der Konventionsgrundrechte
+
+Soweit die Konventionsrechte anwendbar sind, verläuft ihre Prüfung
+grundsätzlich so wie bei den [[Grundrechten des
+Grundgesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht).[^116]
+Zu unterscheiden ist dabei zwischen den einzelnen
+Verpflichtungsdimensionen; während die Achtungspflichten ausführlich
+behandelt werden, beschränkt sich die folgende Darstellung für die
+übrigen Dimensionen auf die jeweiligen [[Abweichungen in der
+Prüfungsstruktur]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht#Anker:Dimensionen).
+
+#### 1. Achtungspflichten
+
+Soweit die „klassische" abwehrrechtliche Dimension betroffen ist, ist
+zuerst die Beeinträchtigung der Ausübung eines Rechts, also -- der
+deutschen Terminologie folgend -- der Eingriff in den Schutzbereich
+eines (Konventions-)Rechts zu prüfen, und danach die Rechtfertigung des
+Eingriffs.
+
+##### a) Schutzbereich
+
+Als Schutzbereich („scope") bezeichnet man das jeweilige Anwendungsfeld
+der Konventionsrechte. Er weist ein spezifisches Verhalten einer Person
+einem bestimmten Recht, zum Beispiel dem Recht, seine Meinung frei zu
+äußern (Art. 10 I 1 EMRK), zu. Neben einer so verstandenen positiven
+Verhaltensfreiheit kann in Einzelfällen auch die Freiheit, etwas nicht
+zu tun, geschützt sein.
+
+> **Beispiel**: Anerkannt ist etwa die negative Religionsfreiheit bei
+> Art. 9 I EMRK.[^117]
+
+Dagegen erübrigt sich die Unterscheidung zwischen sachlichem und
+persönlichem Schutzbereich in aller Regel. Sämtliche in der Konvention
+selbst (ihre Zusatzprotokolle ausgenommen) niedergelegten Rechte sind --
+im Unterschied zu denen des Grundgesetzes -- sogenannte
+[[Jedermannsrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Jedermannsgrundrechte_und_Deutschengrundrechte).
+
+**Weiterführendes Wissen**
+
+Die **Auslegung** der Konventionsrechte folgt ein Stück weit eigenen
+Gesetzmäßigkeiten, es kommt also nicht allein auf die allgemeinen
+Auslegungsmethoden an, die ihren Niederschlag in Art. 31 ff. VCLT[^118]
+gefunden haben. So versteht der EGMR die EMRK als „living instrument
+which \[\...\] must be interpreted in the light of present-day
+conditions".[^119] Außerdem billigt er den Vertragsparteien in Fällen,
+in denen unter ihnen kein Konsens besteht, oftmals einen
+Einschätzungsspielraum (margin of appreciation) zu und respektiert auf
+diese Weise die souveränen Entscheidungen der Vertragsparteien, die
+Vielfalt der Vertragsstaaten und die Subsidiarität des völkerrechtlichen
+Menschenrechtsschutzes.[^120]
+
+##### b) Eingriff
+
+Im Anschluss ist zu prüfen, ob die Ausübung des tangierten
+Konventionsrechts beeinträchtigt wurde („interference with a right");
+erst der Eingriff löst die „rechtsstaatliche
+Rechtfertigungsprozedur"[^121] aus. Eine solche Beeinträchtigung liegt
+dann vor, wenn ein dem (Mitglieds-)Staat zurechenbares Verhalten ein
+konventionsrechtlich geschütztes Verhalten beschränkt oder unmöglich
+macht.[^122] Diese Definition entspricht im Wesentlichen der des
+[[„modernen"
+Eingriffsbegriffs]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schutzbereich_%26_Eingriff#Anker:Eingriff)
+für die Grundrechte des Grundgesetzes. Es kommt also grundsätzlich nicht
+darauf an, ob die Nachteilszufügung final oder unbeabsichtigt,
+unmittelbar oder mittelbar, rechtlich oder tatsächlich beziehungsweise
+mit oder ohne Befehl erfolgt ist. Um einen wirksamen Schutz der
+Konventionsrechte zu gewährleisten, werden vielmehr auch mittelbare
+Eingriffe erfasst, die sich nicht direkt gegen die geschützte Person
+richten (wie behördliche Warnungen vor Sekten[^123]) oder tatsächliche
+Beeinträchtigungen, wie zum Beispiel das behördliche Sammeln und
+Speichern persönlicher Daten[^124].[^125]
+
+##### c) Rechtfertigung
+
+Auf der dritten Stufe der Prüfung ist die Frage zu beantworten, ob die
+Beeinträchtigung des Schutzbereichs eines Konventionsrechts
+gerechtfertigt werden kann. Dabei ist wie bei den Grundrechten des
+Grundgesetzes zwischen Konventionsrechten mit einer speziellen
+Einschränkungsbefugnis
+([[„Schranke"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schranken))
+und vorbehaltlos gewährleisteten Konventionsrechten zu unterscheiden.
+Beide unterliegen allerdings den allgemeinen Schrankenregelungen der
+Art. 15--17 EMRK; abgesehen davon gelten für sie jeweils weitere
+Rechtfertigungsanforderungen
+([[„Schranken-Schranken"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Schranken-Schranken)).
+
+###### aa) Einschränkbarkeit (Schranken)
+
+**(1) Allgemeine Ausnahmen, Art. 15--17 EMRK**
+
+Nach Art. 15 EMRK kann im Fall des Krieges oder eines anderen
+öffentlichen Notstandes jede Vertragspartei Abweichungen von den
+Konventionsrechten (ausgenommen die in Art. 15 II EMRK genannten wie das
+Folterverbot) vorsehen, soweit es die Lage unbedingt erfordert und wenn
+die Maßnahmen nicht in Widerspruch zu den sonstigen völkerrechtlichen
+Verpflichtungen der Vertragspartei stehen. Unter einem derartigen
+Notstand ist eine außerordentliche und unmittelbar drohende
+Gefahrensituation zu verstehen, welche die Gesamtheit der Bevölkerung
+berührt und das Zusammenleben der Gemeinschaft im Staat bedroht.[^126]
+Insoweit wird den Vertragsparteien ein Beurteilungsspielraum
+eingeräumt;[^127] das Abweichen von den Konventionsverpflichtungen muss
+aber dem Verhältnismäßigkeitsgrundsatz („unbedingt erfordert") genügen,
+woran es in der Praxis häufig fehlen wird[^128].
+
+**Weiterführendes Wissen**
+
+Daneben erlaubt es Art. 16 EMRK den Vertragsstaaten, im
+Anwendungsbereich der Meinungs-, Versammlungs- und Vereinigungsfreiheit
+(Art. 10, 11 EMRK) -- ungeachtet des allgemeinen Diskriminierungsverbots
+(Art. 14 EMRK) -- die politische Tätigkeit ausländischer Personen zu
+beschränken. Diese Vorschrift spielt indes schon deswegen praktisch
+keine Rolle, weil sie wegen Art. 18 ff. AEUV auf EU-Bürger nicht
+anwendbar ist[^129]. Das Missbrauchsverbot des Art. 17 EMRK ist ungleich
+bedeutsamer; es verweigert dem einzelnen Grundrechtsträger die Berufung
+auf die Rechte der Konvention, sofern er diese Freiheiten zerstören
+möchte[^130]. So kann etwa die Leugnung des Holocaust[^131] ebensowenig
+den Schutz der Meinungsfreiheit nach Art. 10 EMRK beanspruchen wie
+antisemitische[^132] oder islamophobische Äußerungen[^133].
+
+**(2) (Implizite) Schranken bei vorbehaltlosen Konventionsrechten**
+
+Vorbehaltlos gewährleistete Konventionsrechte sind -- im Unterschied zu
+den [[Grundrechten des
+Grundgesetzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#Anker:immanenteSchranke)
+-- die Ausnahme.
+
+> **Beispiel**: Während Art. 4 GG nicht ausdrücklich die Möglichkeit der
+> Beschränkung vorsieht und daher nur durch [[kollidierendes
+> Verfassungsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Religion_%26_Familie/_Religions-,_Weltanschauungs-_und_Gewissensfreiheit_-_Art._4_GG#Anker:Ziel1)
+> begrenzt werden kann, enthält Art. 9 II EMRK einen expliziten
+> Schrankenvorbehalt.
+
+Soweit es an einer expliziten Schranke fehlt, stellt sich weiter die
+Frage, ob das betreffende Konventionsrecht überhaupt einer Beschränkung
+zugänglich ist. Für das Verbot der Folter wird man das beispielsweise
+verneinen müssen;[^134] „Bagatellfälle" unterfallen insoweit freilich
+schon nicht dem Schutzbereich des Art. 3 EMRK[^135]. Anerkannt hat der
+EGMR dagegen zum Beispiel die Staatenimmunität als eine implizite
+Schranke des Rechts auf Zugang zu gerichtlichem Rechtsschutz (Art. 6 I
+EMRK)[^136], soweit die Rechtfertigungsvoraussetzungen im Übrigen
+(Schranken-Schranken) vorliegen.
+
+**(3) Explizite Schrankenregelungen**
+
+Regelmäßig gibt es **spezielle Schrankenregelungen**, die jeweils nur
+die Einschränkung des Konventionsrechts erlauben, für das sie formuliert
+sind.[^137] So erlaubt Art. 8 II EMRK die Einschränkung des Rechts auf
+Achtung des Privat- und Familienlebens (Art. 8 I EMRK), soweit die darin
+geregelten (einschränkenden) Voraussetzungen vorliegen.
+
+###### bb) Grenzen der Einschränkbarkeit (Schranken-Schranken)
+
+Die Schrankenziehung ist ihrerseits Beschränkungen unterworfen
+([[„Schranken-Schranken"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken)).[^138]
+Insoweit lassen sich gewisse Gemeinsamkeiten zwischen den einzelnen
+Konventionsrechten ausmachen: Die Beeinträchtigung muss erstens
+gesetzlich vorgesehen sein, zweitens muss sie einem berechtigten Ziel
+dienen und drittens in Ansehung dieses Ziels verhältnismäßig sein.
+
+**(1) Gesetzesvorbehalt**
+
+Alle Abwehrrechte der EMRK verlangen -- wenngleich die Formulierungen
+variieren -- eine gesetzliche Grundlage des Eingriffs. Dafür kommt
+prinzipiell jedes Gesetz im materiellen Sinne, also jede
+abstrakt-generelle Norm mit Außenwirkung (eingeschlossen die
+Rechtsverordnung) in Betracht,[^139] und zwar unabhängig davon, ob sie
+sich auf ein Parlamentsgesetz zurückführen lässt[^140]. Abgesehen davon
+muss die Rechtsgrundlage dem Bürger ausreichend zugänglich[^141] und
+hinreichend bestimmt sein; der EGMR hat zum Beispiel gesetzliche
+Regelungen, die einen Verstoß gegen die „guten Sitten" voraussetzen, für
+zu unbestimmt erachtet[^142].
+
+**(2) Legitimität des Ziels**
+
+Weiter muss die Beeinträchtigung einem legitimen Ziel dienen. Welche
+Ziele damit gemeint sind, lässt sich dem jeweiligen Konventionsrecht
+entnehmen.
+
+> **Beispiel**: Bei Art. 9 II EMRK (Gedanken-, Gewissens- und
+> Religionsfreiheit) sind es die öffentliche Sicherheit, der Schutz der
+> öffentlichen Ordnung, die Gesundheit oder Moral oder der Schutz der
+> Rechte und Freiheiten anderer.
+
+Dahingehend, ob die staatliche Maßnahme wirklich einem der genannten
+Ziele dient, besteht für die Mitgliedstaaten ein erheblicher
+Beurteilungsspielraum. Vor diesem Hintergrund erübrigt sich zumeist eine
+genaue Abgrenzung der einzelnen Eingriffsziele.[^143]
+
+**(3) Verhältnismäßigkeit der Beeinträchtigung**
+
+Neben dem Vorliegen eines legitimen Ziels muss die Beeinträchtigung, um
+mit Art. 8--11 EMRK zu sprechen, „in einer demokratischen Gesellschaft"
+notwendig sein. Dies entspricht der Sache nach dem
+**Verhältnismäßigkeitsprinzip**.[^144] Zu prüfen ist also, ähnlich wie
+im [[deutschen
+Recht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Verhältnismäßigkeit),
+die Geeignetheit der staatlichen Maßnahme (Möglichkeit der
+Zielerreichung), ihre Erforderlichkeit (mildestes gleich geeignetes
+Mittel) sowie die Angemessenheit des eingesetzten Mittels in Relation zu
+den Belangen des Berechtigten. Dabei nimmt sich der EGMR tendenziell
+stärker zurück als das BVerfG[^145]; i.d.R. verzichtet er auch auf eine
+(explizite) Prüfung der Erfordernisse der Geeignetheit und
+Erforderlichkeit[^146].
+
+#### 2. Weitere Verpflichtungsdimensionen
+
+Für sämtliche Verpflichtungsdimensionen ist das soeben für die
+Achtungspflichten entwickelte Prüfungsschema zugrunde zu legen.
+Modifikationen sind nur vereinzelt vonnöten:
+
+So ist bei den **Schutzpflichten** schon im Rahmen der Betroffenheit des
+Schutzbereichs herauszuarbeiten, ob und inwieweit sich aus dem
+jeweiligen Konventionsrecht überhaupt derartige Pflichten ergeben.
+Sodann ist bei der Beeinträchtigung die Nichterfüllung positiver
+Pflichten des Staates zu prüfen, bevor unter dem Stichwort
+„Rechtfertigung" eine Abwägung zwischen den für und gegen die
+Untätigkeit sprechenden Gründen stattfindet.[^147] Dabei dürfen den
+Mitgliedstaaten keine unmöglichen oder unverhältnismäßigen Lasten
+auferlegt werden.[^148]
+
+Auch bei den **Verfahrensgarantien** ist im ersten Schritt die Eröffnung
+des Schutzbereichs zu prüfen; für Art. 6 EMRK muss zum Beispiel
+ermittelt werden, ob eine „zivilrechtliche Streitigkeit" oder eine
+„strafrechtliche Anklage" vorliegt. Daran schließt sich die Prüfung der
+jeweiligen verfahrensrechtlichen Vorgaben an,[^149] wozu -- wie im Fall
+des Zugangs zu Gericht nach Art. 6 EMRK -- auch die Verhältnismäßigkeit
+der Beschränkung gehören kann[^150]. Ähnliche Grundsätze gelten für die
+(originären) Leistungspflichten: Soweit sich eine derartige Pflicht aus
+dem Schutzbereich eines Konventionsrechts ableiten lässt, ist nicht die
+Rechtfertigung einer Beeinträchtigung zu prüfen, sondern vielmehr, ob
+das Verhalten des jeweiligen Mitgliedsstaats mit dem Konventionsrecht
+vereinbar ist.
+
+**Weiterführendes Wissen**
+
+Art. 14 EMRK verbietet (ungerechtfertigte) Diskriminierungen (lediglich)
+im Hinblick auf den Genuss der von der Konvention anerkannten Rechte und
+Freiheiten. Dies rechtfertigt es, das Diskriminierungsverbot zweistufig
+zu prüfen[^151]: Soweit die Konventionsrechte anwendbar sind, ist daher
+zu ermitteln, ob eine ungleiche Behandlung vergleichbarer Sachverhalte
+vorliegt und ob sich diese rechtfertigen lässt.[^152] Der EGMR prüft
+dabei, ob der Zweck der Ungleichbehandlung legitim ist und ob die
+Ungleichbehandlung in einem angemessenen Verhältnis zu diesem Zweck
+steht.[^153]
+
+### V. Gegenüberstellung der Konventionsgrundrechte mit denen des Grundgesetzes
+
+Die Konventionsgrundrechte decken sich zu großen Teilen mit denen des
+Grundgesetzes, wobei der Sinngehalt im Einzelnen variieren kann. Hier
+soll es zunächst nur um die Fälle gehen, bei denen die Gewährleistungen
+der EMRK hinter denen des Grundgesetzes zurückbleiben oder -- umgekehrt
+-- darüber hinausgehen und die Grundrechte des Grundgesetzes so
+ergänzen. Letzteres ist insbesondere dann von Interesse, wenn sich die
+Frage einer [[völkerrechtsfreundlichen
+Auslegung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht#Anker:RangEMRK)
+des Grundgesetzes stellt.
+
+#### 1. Rechte der EMRK, deren Schutzbereich enger ist als im Grundgesetz
+
+Eine [[allgemeine
+Handlungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG),
+wie sie das Grundgesetz in ihrem Art. 2 I vorsieht, kennt die EMRK
+nicht. Das Recht jeder Person auf Achtung des Privat- und Familienlebens
+(Art. 8 EMRK) wird zwar weit ausgelegt [^154], aber doch enger als bei
+Art. 2 I GG. So setzt der EGMR voraus, dass die betreffenden Handlungen
+von gewisser Relevanz für die menschliche Persönlichkeit sind.[^155]
+Keine ausdrückliche Erwähnung in der Konvention findet auch die
+Menschenwürde. Sie spielt aber sowohl für das Folterverbot (Art. 3 EMRK)
+als auch für die Abschaffung der Todesstrafe (13. Zusatzprotokoll zur
+EMRK) eine gewisse Rolle. Der EGMR führt daher aus: „Das Wesentliche der
+Konvention ist die Achtung der Menschenwürde und der menschlichen
+Freiheit."[^156] In diesem Zusammenhang ist noch das [[Grundrecht auf
+Asyl]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Freiheit_%26_Mobilität/_Recht_auf_Asyl_-_Art._16,_16a_GG)
+zu erwähnen, das die Konvention nicht ausdrücklich anerkennt. Gleichwohl
+lassen sich Art. 3 EMRK Abschiebungs- und Auslieferungsverbote
+entnehmen, soweit im Zielstaat die Anwendung von Folter droht[^157].
+
+Abgesehen von den Teilelementen des Verbots der Sklaverei und der
+Zwangsarbeit (Art. 4 II, III EMRK), fehlt in der EMRK außerdem ein
+Schutz der Berufsfreiheit. Dieses Defizit wird aber zumindest teilweise
+dadurch kompensiert, dass berufsbezogene Betätigungen des Einzelnen auch
+als Bestandteil von Art. 8 EMRK angesehen werden[^158]. Ähnliche
+Beobachtungen lassen sich für den [[allgemeinen
+Gleichheitssatz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Gleichheit_%26_Nichtdiskriminierung/_Gleichheit_-_Art._3_I_GG)
+machen. Art. 14 EMRK verbietet -- als lediglich akzessorisches Recht --
+nur Diskriminierungen im Hinblick auf den Genuss der von der Konvention
+anerkannten Rechte und Freiheiten.[^159]
+
+#### 2. Rechte der EMRK, deren Schutzbereich weiter ist als im Grundgesetz
+
+Die Konvention geht einerseits zum Teil materiellrechtlich über die
+Grundrechte des Grundgesetzes hinaus. So enthält zum Beispiel Art. 2 des
+(1.) Zusatzprotokolls zur EMRK ein „Recht auf Bildung", das nur
+teilweise von Art. 2 I GG[^160] beziehungsweise Art. 12 I GG (i.V.m.
+Art. 3 I GG)[^161] abgebildet wird. Was das explizit in Art. 3 EMRK
+normierte Folterverbot angeht, wird man davon ausgehen müssen, dass es
+in Art. 1 I GG und Art. 2 II GG enthalten ist, deren Regelungsgehalte
+insoweit durch die konventionsrechtliche Gewährleistung unterstrichen
+werden[^162].
+
+Besonderes Augenmerk legt die EMRK andererseits auf die Gewährung von
+Verfahrensgarantien, die zum Teil erheblich über diejenigen des
+Grundgesetzes hinausgehen. Art. 5 EMRK korrespondiert zwar mit den
+Garantien des Art. 104 GG, zeigt sich dabei aber deutlich
+„detailverliebter".
+
+> **Beispiel**: Art. 5 V EMRK zählt die Haftgründe abschließend auf und
+> gewährt ferner ein Recht auf Haftentschädigung.
+
+Dasselbe gilt für das Recht auf ein faires Verfahren im Sinne des Art. 6
+EMRK, das unter anderem ein Recht auf Verhandlung in angemessener Frist
+sowie die Unschuldsvermutung einschließt. Sein Pendant im Grundgesetz --
+das BVerfG stützt sich insofern auf Art. 2 I i.V.m. Art. 20 III GG[^163]
+-- enthält im Vergleich zu Art. 6 EMRK keine in allen Einzelheiten
+bestimmten Gebote und Verbote. Weitgehend parallel liegen dagegen Art.
+13 EMRK (Recht auf wirksame Beschwerde) und Art. 19 IV GG.[^164]
+Keinerlei Entsprechung im Grundgesetz haben schließlich eine Reihe der
+in den Zusatzprotokollen zur EMRK normierten Konventionsrechte, darunter
+das (in Deutschland noch keine Geltung beanspruchende) Recht auf
+Entschädigung bei Fehlurteilen (Art. 3 des 7. Zusatzprotokolls zur EMRK)
+sowie das Recht, Strafurteile von einem übergeordneten Gericht
+nachprüfen zu lassen (Art. 2 des 7. Zusatzprotokolls zur EMRK).
+
+## B. Andere Instrumente des Völkerrechts
+
+### I. Völkervertragsrechtliche Regime
+
+Neben der EMRK existieren noch diverse weitere völkervertragsrechtliche
+Instrumente, die Menschenrechte beinhalten, wobei im Gegensatz zur EMRK
+nicht alle dieser Instrumente über ein Individualbeschwerdeinstrument
+verfügen. Völkervertragsrecht lässt sich in regionale und überregionale
+Abkommen unterteilen.
+
+#### 1. Regionales Völkervertragsrecht
+
+Der maßgebliche Rahmen für regionale Verträge, an denen Deutschland
+beteiligt ist, ist der Europarat. Neben der EMRK und ihren
+Zusatzprotokollen existieren darin weitere menschenrechtliche Abkommen,
+die grundrechtliche Bestimmungen enthalten. Viele von ihnen enthalten
+keine unmittelbaren Individualrechte, sondern bedürfen der Umsetzung
+durch Gesetzgebungstätigkeit. Besonders hervorzuhaben ist die
+[[europäische
+Sozialcharta]{.underline}](https://www.coe.int/en/web/conventions/full-list/-/conventions/rms/090000168006b748),
+die Teilhabe- und Leistungsrechte statuiert. Sie ist für Deutschland
+mangels Ratifikation nicht in der 1996 aufgelegten revidierten Fassung
+verbindlich,[^165] sondern in der Ursprungsfassung von 1961. Daneben
+existieren diverse weitere Abkommen, die sich etwa mit der
+Gleichstellung von Männern und Frauen, Kinderrechten sowie
+(Sprach-)Minderheitenschutz beschäftigen.[^166]
+
+#### 2. Regionenübergreifendes Völkervertragsrecht
+
+Auch im regionenübergreifenden Rahmen, vor allem unter der
+Schirmherrschaft der Vereinten Nationen, gibt es eine große Zahl
+menschenrechtlichen Vertragsrechts. Das bekannteste universelle
+menschenrechtliche Dokument, die [[Allgemeine Erklärung der
+Menschenrechte]{.underline}](https://documents-dds-ny.un.org/doc/RESOLUTION/GEN/NR0/043/88/PDF/NR004388.pdf),
+hat zwar eine hohe politische Bedeutung, ist aber als Resolution der
+UN-Generalversammlung rechtlich unverbindlich.[^167] Verbindlich sind
+hingegen die beiden „großen" Menschenrechtspakte: Der [[Pakt über die
+bürgerlichen und politischen Rechte
+(ICCPR)]{.underline}](https://www.ohchr.org/EN/ProfessionalInterest/Pages/CCPR.aspx)
+und der [[Pakt über die wirtschaftlichen, sozialen und kulturellen
+Rechte
+(ICESCR)]{.underline}](https://www.ohchr.org/EN/ProfessionalInterest/Pages/CESCR.aspx).
+Sie bauen auf der Allgemeinen Erklärung auf und präzisieren und
+erweitern die darin enthaltenen Menschenrechte.[^168] Beide Pakte wurden
+im Laufe der Jahre durch Zusatzprotokolle ergänzt. Daneben besteht eine
+Vielzahl von weiteren, bereichsspezifischen menschenrechtlichen
+Verträgen.[^169]
+
+#### 3. Wirkung in der deutschen Rechtsordnung
+
+Völkerrechtliche Verträge, also auch die hier vorgestellten
+menschenrechtlichen Instrumente, teilen innerhalb der deutschen
+Rechtsordnung den Rang des Zustimmungsgesetzes, sind also gemäß Art. 59
+II 1 GG als einfache Bundesgesetze einzustufen.[^170] Angesichts der
+Völkerrechts- und vor allem Menschenrechtsfreundlichkeit (Art. 1 II GG)
+des Grundgesetzes ist es allerdings überzeugend, in Anlehnung an die
+[[Görgülü-Rechtsprechung zur
+EMRK]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Völkerrecht#Anker:RangEMRK)
+die Grundrechte des Grundgesetzes auch mit Blick auf andere
+menschenrechtliche Verträge **völkerrechtskonform auszulegen**.[^171]
+Bezüglich des [[Übereinkommens über die Rechte von Menschen mit
+Behinderungen
+(CRPD)]{.underline}](https://www.ohchr.org/EN/HRBodies/CRPD/Pages/ConventionRightsPersonsWithDisabilities.aspx)
+hat das BVerfG eine solche völkerrechtskonforme Auslegung der
+Grundrechte anerkannt,[^172] zum [[Internationalen Übereinkommen zur
+Beseitigung jeder Form von Rassendiskriminierung
+(ICERD)]{.underline}](https://www.ohchr.org/en/professionalinterest/pages/cerd.aspx)
+und zum [[Übereinkommen zur Beseitigung jeder Form von Diskriminierung
+der Frau
+(CEDAW)]{.underline}](https://www.ohchr.org/EN/ProfessionalInterest/Pages/CEDAW.aspx),
+denen insoweit auch Potenziale zugeschrieben werden, existieren noch
+keine Entscheidungen. Dabei ist allerdings einschränkend zu bedenken,
+dass völkervertragsrechtliche Bestimmungen nur insoweit im Rahmen der
+deutschen Rechtsordnung Geltung beanspruchen, wie sie unmittelbar
+anwendbar (self-executing) sind. Dies ist in jedem Fall durch Auslegung
+zu ermitteln, wobei maßgebliche Kriterien die Frage der
+Subsumtionsfähigkeit und in Bezug auf Grundrechtspositionen die Frage
+ist, ob die maßgebliche Bestimmung ihrem Sinn und Zweck nach unmittelbar
+Individualrechte vermitteln soll. Dabei gelten die völkerrechtlichen
+Auslegungsregeln der Art. 31 ff. VCLT[^173] und die Rechtsprechung
+internationaler Gerichte ist zu respektieren.[^174]
+
+Häufig wird es auch in Fällen der unmittelbaren Anwendbarkeit nicht
+notwendig sein, die betreffende Norm anzuwenden, wenn die entsprechende
+Grundrechtsposition aus dem Grundgesetz einen weiterreichenden Schutz
+gewährt.
+
+> **Beispiel:** Art. 16 Nr. 1
+> [[GFK]{.underline}](https://www.unhcr.org/dach/wp-content/uploads/sites/27/2017/03/GFK_Pocket_2015_RZ_final_ansicht.pdf)
+> gewährt Flüchtlingen unmittelbar freien Zugang zu Gerichten der
+> Unterzeichnerstaaten. Dadurch, dass die Rechtsschutzgarantie des Art.
+> 19 IV GG ohnehin als Menschenrecht ausgestaltet ist, bedarf es wegen
+> des zumindest gleichwertigen Schutzes keiner Erweiterung des
+> Schutzbereichs von Art. 19 IV GG durch Art. 16 Nr. 1 GFK.
+
+### II. Völkergewohnheitsrecht
+
+Völkergewohnheitsrecht ist eine Form ungeschriebenen Völkerrechts, das
+durch allgemeine Übung (consuetudo), getragen von der Überzeugung der
+rechtlichen Verbindlichkeit der Norm (opinio iuris), entsteht. Soweit
+sich im Völkergewohnheitsrecht menschenrechtliche Gewährleistungen
+finden lassen, werden diese durch Art. 25 Satz 1 GG eins zu eins in
+deutsches Recht umgesetzt. Das heißt auch, dass sie nur insoweit echte
+Individualrechte begründen, wie die völkerrechtliche Norm solche Rechte
+enthält.[^175] Die Geltung und Reichweite praktisch aller
+völkergewohnheitsrechtlichen menschenrechtlichen Gewährleistungen ist
+umstritten.[^176] Da meist nur Kernbereiche allgemein anerkannt sind,
+spielen völkergewohnheitsrechtliche Menschenrechte für das deutsche
+Recht, das mit seinen Grundrechten häufig einen umfassenderen Schutz
+gewährt, nur selten eine Rolle. Praktisch bedeutsam sind sie vor allem
+im Bereich der justiziellen Rechte, insbesondere in
+Auslieferungsverfahren.[^177]
+
+> **Beispiel:** Das BVerfG nimmt an, dass es bestimmte Prüfpflichten für
+> deutsche Gerichte gibt, bevor sie die Auslieferung im Ausland
+> verurteilter Straftäter billigen, da Kernbereiche des fairen
+> Verfahrens durch Völkergewohnheitsrecht geschützt und daher über Art.
+> 25 Satz 1, 2 GG zu beachten sind.[^178]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Soweit die EMRK nach ihrem Art. 1 anwendbar ist, orientiert sich die
+  Prüfung der Konventionsrechte weitgehend an der Struktur zu den
+  Grundrechten des Grundgesetzes.
+
+- Die Grundrechte des Grundgesetzes sind mit Blick auf die EMRK und
+  andere menschenrechtliche Verträge völkerrechtskonform auszulegen.
+
+- Inhaltlich unterscheiden sich die Bundesgrundrechte und die
+  Konventionsrechte zum Teil erheblich, insbesondere für den Bereich der
+  Verfahrensgarantien.
+
+## Weiterführende Studienliteratur
+
+- Patrick Braasch, Einführung in die Europäische
+  Menschenrechtskonvention, JuS 2013, S. 602--607
+
+- Dirk Ehlers (Hrsg.), Europäische Grundrechte und Grundfreiheiten, 4.
+  Aufl. 2015, vor allem § 2 (Allgemeine Lehren)
+
+- Christoph Grabenwarter/Katharina Pabel, Europäische
+  Menschenrechtskonvention, 7. Aufl. 2021
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+# § 16 Landesverfassungen in Deutschland 
+
+**Autoren:** [[Alexander
+Brade]{.underline}](https://de.wikibooks.org/wiki/Benutzer:BradeAlexander)/[[Lasse
+Ramson]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Lasse_Ramson)
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> [[Prüfungsstruktur
+> Freiheitsgrundrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)
+> und
+> [[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten)
+>
+> **Lernziel:** Zusammenspiel der Grundrechtsordnungen des Bundes und
+> der Länder verstehen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Landesverfassungen enthalten Grundrechte in unterschiedlichem Umfang:
+Die Verfassung der Freien und Hansestadt Hamburg kommt als einzige ganz
+ohne Grundrechtsgewährleistungen aus,[^179] während andere Länder
+(Baden-Württemberg, Nordrhein-Westfalen, Schleswig-Holstein) die
+Grundrechte des Grundgesetzes insgesamt zum Bestandteil ihrer
+Landesverfassung erklären beziehungsweise zusätzlich eigene Grundrechte
+vorsehen (Mecklenburg-Vorpommern, Niedersachsen)[^180]. Alle übrigen
+Landesverfassungen enthalten gänzlich eigenständige Grundrechtskataloge,
+die zum Teil auch soziale Grundrechte umfassen. Gerade für diese
+Bundesländer stellt sich die Frage, wie sich ihre grundrechtlichen
+Gewährleistungen zu denen des Grundgesetzes verhalten.
+
+## A. Landesgrundrechte
+
+### I. Anwendungsbereich der Landesgrundrechte
+
+Landesgrundrechte kommen unmittelbar nur gegenüber der
+Landesstaatsgewalt zum Tragen, sei es dadurch, dass die Exekutive, die
+Judikative oder -- allen voran -- die Legislative[^181] des jeweiligen
+Bundeslandes durch ihr Tätigwerden in die (Landes-)Grundrechte des oder
+der Einzelnen eingreift. Da Art. 1 III GG nicht nur die Bundes-, sondern
+jegliche Landesstaatsgewalt außerdem an die Grundrechte des
+Grundgesetzes bindet,[^182] kommt es insoweit zu einer **Verdoppelung**
+des Grundrechtsschutzes und damit zu einer „Verdoppelung der
+Nichtigkeitschance" vor den Landesverfassungsgerichten[^183]. Das ist
+für die Betroffenen vor allem dann von Bedeutung, wenn die
+Landesgrundrechte materiellrechtlich ein [[Mehr an
+Schutz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Landesverfassungen#Anker:Gleichlauf)
+gegenüber den Grundrechten des Grundgesetzes gewähren oder die
+prozessualen Hürden dort niedriger ausfallen.
+
+> **Beispiel:** Gegen ein bayerisches Landesgesetz besteht die für
+> jedermann vorgesehene Möglichkeit, Popularklage beim Bayerischen
+> Verfassungsgerichtshof einzulegen (Art. 98 S. 4 Verf. Bayern, § 55
+> BayVfGHG).[^184]
+
+Dagegen sind die Grundrechte der Landesverfassungen für das BVerfG nicht
+unmittelbarer Maßstab.[^185] Es zieht sie allenfalls
+**rechtsvergleichend** heran, um den Inhalt der Grundrechte des
+Grundgesetzes näher zu bestimmen.[^186]
+
+### II. Verhältnis zu den Grundrechten des Grundgesetzes
+
+Für das Verhältnis von Landesgrundrechten und Bundesgrundrechten gelten
+zwei Grundsätze: Soweit Grundrechte eines Landes im Gegensatz zum
+Bundesrecht (einschließlich des Grundgesetzes) stehen, geht das
+Bundesrecht vor, **Art. 31 GG**.[^187]
+
+> **Beispiel:** Bis zu ihrer Reform im Jahr 2018 sah die [[Verfassung
+> des Landes
+> Hessen]{.underline}](http://lawww.de/hlv/Aktuell/hv_text.htm#21) in
+> ihren Art. 21 I 2 und Art. 109 I 2 die Verhängung der Todesstrafe vor,
+> was ersichtlich im Widerspruch zu Art. 102 GG stand.
+
+Soweit die Landesgrundrechte jedoch mit den Grundrechten des
+Grundgesetzes übereinstimmen, sind sie nach **Art. 142 GG** gültig und
+binden die Landesstaatsgewalt uneingeschränkt. Darunter fallen nicht nur
+inhaltsgleiche (Landes-)Grundrechte[^188], sondern (über den Wortlaut
+des Art. 142 GG hinaus) auch solche die -- gegebenenfalls als Ausfluss
+der Rechtsprechung der Landesverfassungsgerichte -- einen
+[[weitergehenden]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Landesverfassungen#Anker:Gleichlauf)
+Schutz gewährleisten. Umstritten ist, was im Fall der [[Unterschreitung
+des grundgesetzlichen
+Schutzniveaus]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Landesverfassungen#Anker:Zurückbleiben)
+geschieht.[^189] Die inzwischen überwiegende Auffassung geht davon aus,
+dass auch dann kein Kollisionsfall gegeben ist, mit der Folge, dass das
+entsprechende Landesgrundrecht fortgilt.[^190]
+
+Es gibt Fälle, in denen die Landesgrundrechte zwar über Art. 142 GG
+weitergelten, sie aber **nicht als Maßstab** für die Überprüfung von
+Landesrechtsakten herangezogen werden können. Das gilt zum einen, soweit
+der entsprechende Akt durch
+[[Unionsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht)
+oder Bundesrecht determiniert, das heißt inhaltlich vorfestgelegt ist
+und dieses keine Gestaltungsspielräume zugunsten der Landesstaatsgewalt
+einräumt.[^191] Zum anderen soll sowohl eine Prüfung des
+bundesrechtlichen materiellen Rechts (BGB, BauGB, StGB, etc.) als auch
+seiner Anwendung im Einzelfall[^192] durch ein Landesgericht[^193]
+anhand der Landesgrundrechte ausscheiden. Für zulässig gehalten wird
+eine solche Kontrolle demgegenüber bezüglich der Anwendung der
+(bundesrechtlichen) Normen des Prozessrechts (ZPO, VwGO, StPO, etc.) im
+Hinblick auf die Einhaltung der
+[[Verfahrensgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Verfahrensgrundrechte_vor_Gericht_-_Art._101-103_GG):
+Soweit Landes- und Bundesverfahrensgrundrechte[^194] inhaltsgleich im
+obigen Sinne sind, könne die Entscheidung des Landesgerichts -- obwohl
+in einem bundesrechtlich geregelten Verfahren ergangen -- demnach durch
+das Landesverfassungsgericht (auch) am Maßstab der Landesverfassung
+überprüft werden.[^195]
+
+## B. Gegenüberstellung der Grundrechte der Länder mit denen des Bundes
+
+Soweit eine Landesverfassung überhaupt keine Grundrechte enthält oder
+die (gesamten) Grundrechte des Grundgesetzes inkorporiert, stellt sich
+die Frage von vornherein nicht, welche grundrechtlichen Besonderheiten
+sie aufweist. Enthält die jeweilige Landesverfassung dagegen einen
+eigenständigen Grundrechtskatalog, offenbart sich eine außerordentliche
+Regelungsvielfalt. Insbesondere die älteren Landesverfassungen weisen
+dabei einzelne Grundrechte auf, deren Normtext vollständig mit denen des
+Grundgesetzes **übereinstimmt**.
+
+> **Beispiel:** Art. 7 I Verf. Rheinland-Pfalz lautet ebenso wie Art. 13
+> I GG: „Die Wohnung ist unverletzlich".
+
+Vor diesem Hintergrund orientieren sich die Landesverfassungsgerichte
+häufig an der Rechtsprechung des BVerfG zu den gleichlautenden
+Grundrechten des Grundgesetzes.[^196] Daneben finden sich wörtliche
+Übernahmen einzelner Grundrechte des Grundgesetzes in neueren
+Landesverfassungen, darunter der Verfassung des Freistaates Sachsen.
+
+> **Beispiel:** Die Sächsische Verfassung hat unter anderem den Schutz
+> der Menschenwürde (Art. 14 I), das Recht auf freie Entfaltung der
+> Persönlichkeit (Art. 15), das Recht auf Leben und Freiheit der Person
+> (Art. 16 I) sowie die Versammlungsfreiheit (Art. 23) wortgleich aus
+> dem Grundgesetz übernommen.
+
+Abweichungen finden sich ebenfalls sowohl in den „alten" als auch in den
+„neuen" Landesverfassungen[^197]. Art. 2 I Verf. Hessen vom 1.12.1946
+lautet zum Beispiel wie folgt: „Der Mensch ist frei. Er darf tun und
+lassen, was die Rechte anderer nicht verletzt oder die verfassungsmäßige
+Ordnung des Gemeinwesens nicht beeinträchtigt." Trotz abweichender
+Formulierung ergeben sich dabei keinerlei Abweichungen vom Schutzbereich
+des Art. 2 I GG -- verstanden als [[allgemeine
+Handlungsfreiheit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG).[^198]
+Dasselbe Phänomen lässt sich bei den Grundrechten beobachten, die die
+neueren Landesverfassungen der Rechtsprechung des BVerfG entnommen und
+diese entsprechend in ihren Grundrechtekatalog aufgenommen haben.
+Prominentes Beispiel ist das Datenschutz-Grundrecht als Äquivalent zum
+[[Grundrecht auf informationelle
+Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung).[^199]
+So heißt es in Art. 33 der Sächsischen Verfassung: „Jeder Mensch hat das
+Recht, über die Erhebung, Verwendung und Weitergabe seiner
+personenbezogenen Daten selbst zu bestimmen."
+
+Anders liegt es, soweit die Landesgrundrechte über das Schutzniveau des
+Grundgesetzes **hinausgehen**. Art. 6 Verf. Hessen macht aus dem
+„Deutschengrundrecht" des Art. 11 GG beispielsweise ein
+„Jedermannsrecht".[^200] Weiterungen gibt es auch für den sachlichen
+Schutzbereich. So hat die Verfassung für den Freistaat Thüringen schon
+weit vor Anerkennung des Rechts auf selbstbestimmtes Sterben durch das
+BVerfG[^201] ausgesprochen, dass die Würde des Menschen „auch im Sterben
+zu achten und zu schützen" ist (Art. 1 I 2)[^202]. Daneben erkennen
+zahlreiche Landesverfassungen sogenannte **soziale Grundrechte** in
+weitaus größerem Umfang als das Grundgesetz an.[^203] Diese
+unterscheiden sich insofern von den „klassischen" Freiheits- und
+Gleichheitsrechten, als sie vom Staat nicht fordern, Eingriffe zu
+unterlassen, sondern ihn umgekehrt zum Handeln zwingen und dabei
+gegebenenfalls auch Eingriffe zulasten Privater vorzunehmen.
+
+> **Beispiel:** Zu diesen Rechten gehören die Pflicht zur Förderung der
+> Erwachsenenweiterbildung (Art. 33 I), der Kunst und Kultur (Art. 34 I,
+> II) sowie des Sports (Art. 35) in der Verfassung des Landes
+> Brandenburg[^204]. Die bremische Verfassung erkennt weiter ein Recht
+> auf Arbeit (Art. 8 I) sowie den Anspruch auf eine angemessene Wohnung
+> (Art. 14 I) an.
+
+**Weiterführendes Wissen**
+
+Das hat für die Betroffenen auch praktische Folgen: Gewährt die
+jeweilige Landesverfassung wie zum Beispiel in Berlin ein Recht auf
+angemessenen Wohnraum (Art. 28 I) ergibt sich daraus eine stärkere
+Rechtsposition vor den Landesverfassungsgerichten als vor dem
+Bundesverfassungsgericht, was selbst dann gilt, wenn man dieses Recht --
+entgegen dem Normtext -- „lediglich" als eine Art Staatszielbestimmung
+deutet[^205].
+
+Eher selten tritt dagegen der Fall auf, dass die Landesgrundrechte
+hinter dem Schutzniveau des Grundgesetzes **zurückbleiben**. Zu nennen
+ist die Berufsfreiheit in Art. 28 I Verf. Sachsen, die im Unterschied zu
+Art. 12 I GG kein Grundrecht auf Schulbildung enthält.[^206] Außerdem
+fällt Art. 15 Verf. Brandenburg ins Auge, der insofern hinter Art. 13 GG
+zurückbleibt, als er den Rechtsstand vor der Grundgesetzänderung aus dem
+Jahr 1998, die zu einer Weiterung des Schutzes vor [[heimlicher
+Wohnraumüberwachung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG#Anker:Geschichte)
+geführt hat, aufrechterhält[^207]. Das ändert indes nichts an der
+Geltung dieses Landesgrundrechts als solchem. Denn Art. 142 GG verlangt
+wie gesagt gerade keine identischen Regelungen, sondern sichert im
+Ergebnis die Geltung der Landesgrundrechte ab.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Bedeutung der Landesgrundrechte nimmt beständig zu (was nicht
+  unbedingt für ihre Klausurrelevanz gilt), wobei sich ihre
+  Regelungssystematik in den einzelnen Bundesländern unterscheidet.
+
+- Inhaltlich gehen die Regelungen zum Teil erheblich über die des Bundes
+  hinaus (Stichwort: soziale Grundrechte).
+
+- Landesgrundrechte binden nur die Länder, können aber in den Grenzen
+  des Art. 142 GG auch für die Überprüfung von Bundesrecht maßgeblich
+  sein.
+
+## Weiterführende Studienliteratur
+
+- Josef Franz Lindner, Landesgrundrechte: Bedeutung, Dogmatik,
+  Klausurrelevanz, JuS 2018, S. 233--238
+
+- Detlef Merten, in: ders./Hans-Jürgen Papier (Hrsg.), Handbuch der
+  Grundrechte in Deutschland und Europa, Bd. 8: Landesgrundrechte in
+  Deutschland, 2017, § 232.
+
+- Franz-Joseph Peine, Verfassungsgebung und Grundrechte -- der
+  Gestaltungsspielraum der Landesverfassungsgeber, LKV 2012, S. 385--390
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+[^1]: Manssen, Staatsrecht II: Grundrechte, 17. Aufl. 2020, § 1 Rn. 27.
+    Siehe zu den Landesgrundrechten Brade/Ramson, § 16, in diesem
+    Lehrbuch sowie zur EMRK Brade/Ramson, § 15 A., in diesem Lehrbuch.
+
+[^2]: Vgl. Manger-Nestler/Noack, JuS 2013, 503 (506 f.). Näher zum
+    Verhältnis zwischen Grundfreiheiten und Grundrechten: Ehlers, in:
+    Ehlers (Hrsg.), Europäische Grundrechte und Grundfreiheiten, 4.
+    Aufl. 2014, § 14 Rn. 22 ff.
+
+[^3]: Siehe zur Grundrechtsprüfung Brade/Ramson, § 14 A.IV., in diesem
+    Lehrbuch.
+
+[^4]: Im Einzelnen zu den Verpflichteten Schwerdtfeger, in:
+    Meyer/Hölscheidt, Charta der Grundrechte der Europäischen Union 5.
+    Aufl. 2019, Art. 51 Rn. 29 f.
+
+[^5]: [[EuGH, Urt. v. 29.5.1997, Rs.
+    C-299/95]{.underline}](http://curia.europa.eu/juris/showPdf.jsf?text=&docid=100556&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3693552),
+    Rn. 15 -- Kremzow; [[EuGH, Urt. v. 26.2.2013, Rs.
+    C-617/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=134202&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3690710),
+    Rn. 20 -- Åkerberg Fransson. Zur Übertragbarkeit der vor dem
+    Inkrafttreten der Charta ergangenen Rechtsprechung auf Art. 51 I 1
+    GRCh: Honer, JuS 2017, 409 (412 f.).
+
+[^6]: S. bereits [[EuGH, Urt. v. 13.7.1989, Rs.
+    C-5/88]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:61988CJ0005&from=DE),
+    Rn. 22 -- Wachauf.
+
+[^7]: [[EuGH, Urt. v. 18.6.1991, Rs.
+    C-260/89]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:61989CJ0260&from=DE),
+    Rn. 42 -- ERT.
+
+[^8]: Vgl. [[EuGH, Urt. v. 10.4.2003, Rs.
+    C-276/01]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:62001CJ0276&from=DE),
+    Rn. 71 -- Steffensen; [[EuGH, Urt. v. 26.2.2013, Rs.
+    C-617/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=134202&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3690710),
+    Rn. 24 ff. -- Åkerberg Fransson (mitgliedstaatliche Verpflichtung
+    einer ordnungsgemäßen Steuererhebung).
+
+[^9]: [[EuGH, Urt. v. 6.3.2014, Rs.
+    C-206/13]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=148741&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3694359),
+    Rn. 24 -- Siragusa; [[Urt. v. 22.1.2010, Rs.
+    C-177/18]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=222503&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3792921),
+    Rn. 58 -- Almudena.
+
+[^10]: [[EuGH, Urt. v. 27.6.2006, Rs.
+    C-540/03]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:62003CJ0540&from=DE),
+    Rn. 104 f.
+
+[^11]: Thym, JZ 2015, 53 (55).
+
+[^12]: [[EuGH, Urt. v. 26.2.2013, Rs.
+    C-617/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=134202&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3690710),
+    Rn. 29 -- Åkerberg Fransson.
+
+[^13]: Einschränkend wegen der verschiedenen Sprachfassungen der Charta
+    und der Schwierigkeit zwischen vollständiger und teilweiser
+    Determination zu unterscheiden: Jarass, in: Jarass, Charta der
+    Grundrechte der EU, 4. Aufl. 2021, Art. 51 Rn. 22, 26.
+
+[^14]: Vgl. Masing, JZ 2015, 477 (483). Mit Nachweisen zur
+    Gegenauffassung Honer, JuS 2017, 409 (411).
+
+[^15]: Maßgeblich darauf abstellend aber [[EuGH, Urt. v. 26.2.2013, Rs.
+    C-617/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=134202&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3690710),
+    Rn. 20 -- Åkerberg Fransson. Allgemein zum Charakter der
+    Erläuterungen zum Text der Charta: Jarass/Kment, EU-Grundrechte, 2.
+    Aufl. 2019, § 2 Rn. 30.
+
+[^16]: [[BVerfG, Urt. v. 24.4.2013, Az.: 1 BvR
+    1215/07]{.underline}](https://www.servat.unibe.ch/dfr/bv133277.html)
+    = BVerfGE 133, 277 (316); im Anschluss daran [[BVerfG, Beschl. v.
+    6.11.2019, Az.: 1 BvR 16/13, Rn.
+    43]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr001613.html).
+
+[^17]: Hierzu für die Grundrechte des Grundgesetzes nur [[BVerfG, Urt.
+    v. 19.5.2020, Az.: 1 BvR
+    2835/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html).
+
+[^18]: Jarass, in: Jarass, Charta der Grundrechte der EU, 4. Aufl. 2021,
+    Art. 51 Rn. 44 mit weiteren Nachweisen.
+
+[^19]: Vgl. nur [[BVerfG, Urt. v. 2.3.2010, Az.: 1 BvR 256
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv125260.html) =
+    BVerfGE 125, 260 (306 f.).
+
+[^20]: Ludwigs/Sikora, JuS 2017, 385 (390).
+
+[^21]: Vgl. Michl, Jura 2020, 479 (480 f.); Thym, NVwZ 2013, 889 (892).
+
+[^22]: Neumann/Eichberger, JuS 2020, 502. Siehe zum Recht auf Vergessen
+    Petras, § 24.5., in diesem Lehrbuch.
+
+[^23]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr001613.html),
+    Rn. 41 ff.
+
+[^24]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr001613.html),
+    Rn. 49 ff.
+
+[^25]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr001613.html),
+    Rn. 63.
+
+[^26]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    276/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html).
+
+[^27]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    276/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html),
+    Rn. 53 ff. (Erster Senat).
+
+[^28]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    276/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html),
+    Rn. 59 (Erster Senat); ebenso [[BVerfG, Beschl. v. 1.12.2020, Az.: 2
+    BvR 1845/18
+    u.a.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/12/rs20201201_2bvr184518.html),
+    Rn. 37 - Europäischer Haftbefehl III (Zweiter Senat), vgl. auch
+    [[BVerfG, Beschl. v. 27.04.2021, Az.: 2 BvR 206/14 -- Ökotox
+    (Zweiter
+    Senat).]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/04/rs20210427_2bvr020614.html)
+
+[^29]: [[BVerfG, Beschl. v. 6.11.2019, Rs. 1 BvR
+    276/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html),
+    Rn. 67. Siehe zur Zulässigkeit der Verfassungsbeschwerde Linke, §
+    10, in diesem Lehrbuch.
+
+[^30]: Edenharter, DÖV 2020, 349 (353).
+
+[^31]: Brade/Gentzsch, DÖV 2021, 327 (329 f.). Vgl. aber [BVerfG,
+    Beschl. v. 27.04.2021, Az.: 2 BvR 206/14 -- Ökotox (Zweiter
+    Senat,]{.underline} Rn. 71.
+
+[^32]: [[BVerfG, Beschl. v. 6.11.2019, Rs. 1 BvR
+    276/17]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html),
+    Rn. 67; instruktiv zur Historie: Michl, Jura 2020, 479 (483 f.).
+
+[^33]: Klein, DÖV 2020, 341 (343 f.).
+
+[^34]: Vgl. auch zum Folgenden Neumann/Eichberger, JuS 2020, 502 (505
+    f.) (mit angehängtem Prüfungsschema).
+
+[^35]: Darüber besteht im Grundsatz Einigkeit, nur die Begründungen
+    variieren: Während der EuGH mit der Einheitlichkeit und Effektivität
+    des Unionsrechts argumentiert (s. bereits [[EuGH, Urt. v. 15.7.1964,
+    Rs. 6/64, Slg. 1964, 1251 (1269 f.) --
+    Costa]{.underline}](http://curia.europa.eu/juris/showPdf.jsf?text=&docid=87399&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3861673);
+    speziell für den Grundrechtsbereich [[EuGH, Urt. v. 26.2.2013, Rs.
+    C-399/11]{.underline}](http://curia.europa.eu/juris/liste.jsf?num=C-399/11〈uage=DE),
+    Rn. 58 ff. -- Melloni.), stellt das BVerfG maßgeblich auf die in
+    Art. 23 I 2 GG enthaltene Ermächtigung ab, Hoheitsrechte auf die
+    Europäische Union zu übertragen, mit der das Grundgesetz die im
+    Zustimmungsgesetz zu den Verträgen enthaltene Einräumung eines
+    Anwendungsvorrangs zugunsten des Unionsrechts billige (vgl. etwa
+    [[BVerfG, Beschl. v. 15.12.2015, Az.: 2 BvR
+    2735/14]{.underline}](https://www.servat.unibe.ch/dfr/bv140317.html)
+    = BVerfGE 140, 317 (335) mit weiteren Nachweisen).
+
+[^36]: [[BVerfG, Beschl. v. 22.10.1986, Az.: 2 BvR
+    197/83]{.underline}](https://www.servat.unibe.ch/dfr/bv073339.html)
+    = BVerfGE 73, 339 (376, 387).
+
+[^37]: [[BVerfG, Urt. v. 21.6.2016, Az.: 2 BvE 13/13
+    u.a.]{.underline}](https://www.servat.unibe.ch/dfr/bv142123.html) =
+    BVerfGE 142, 123 (203) mit weiteren Nachweisen.
+
+[^38]: Vgl. [[BVerfG, Urt. v. 24.4.2013, Az.: 1 BvR
+    1215/07]{.underline}](https://www.servat.unibe.ch/dfr/bv133277.html)
+    = BVerfGE 133, 277 (316).
+
+[^39]: Vgl. nur [[BVerfG, Beschl. v. 15.12.2015, Az.: 2 BvR
+    2735/14]{.underline}](https://www.servat.unibe.ch/dfr/bv140317.html)
+    = BVerfGE 140, 317 (336 f.). Näher Ludwigs/Sikora, JuS 2017, 385
+    (389).
+
+[^40]: Vgl. [[BVerfG, Beschl. v. 1.12.2020, Az.: 2 BvR 1845/18 u.a., Rn.
+    40 -- Europäischer Haftbefehl
+    III]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/12/rs20201201_2bvr184518.html).
+
+[^41]: Siehe zu diesen Dimensionen im Allgemeinen Ruschemeier, § 1 C.,
+    in diesem Lehrbuch.
+
+[^42]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 41.
+
+[^43]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 42.
+
+[^44]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 45.
+
+[^45]: Vgl. [[EuGH, Urt. v. 14.10.2004, Rs.
+    C-36/02]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=49221&pageIndex=0&doclang=DE&mode=req&dir=&occ=first∂=1),
+    Rn. 34 f. -- Omega.
+
+[^46]: Vgl. [[BVerfG, Urt. v. 06.11.2019, Az.: 1 BvR 267/17, Rn. 96
+    f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/11/rs20191106_1bvr027617.html#abs96)
+    -- Recht auf Vergessen II.
+
+[^47]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 42.
+
+[^48]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 44.
+
+[^49]: Thiele, in: Pechstein/Nowak/Häde, Frankfurter Kommentar, 2017,
+    Art. 14 GRCh Rn. 11.
+
+[^50]: Vgl. Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 14 Rn. 47 f.
+
+[^51]: Vgl. Wolff, in: Pechstein/Nowak/Häde, Frankfurter Kommentar,
+    2017, Art. 6 Rn. 23 ff.
+
+[^52]: Siehe dazu auch Art. 28 I 3 GG.
+
+[^53]: Vgl. etwa Ruffert/Schramm, JuS 2020, 1022 (1025).
+
+[^54]: [[Sprachvergleich auf
+    EUR-lex.]{.underline}](https://eur-lex.europa.eu/legal-content/DE-EN-FR/TXT/?uri=CELEX:12007P/TXT)
+
+[^55]: Vgl. Goldhammer/Sieber, JuS 2018, 22 (25).
+
+[^56]: Jarass, in: Jarass, Charta der Grundrechte der EU, 4. Aufl. 2021,
+    Art. 51 Rn. 59.
+
+[^57]: Diese Einteilung folgt Goldhammer/Sieber, JuS 2018, 22 (24).
+
+[^58]: [[Erläuterungen zur
+    GRCh]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007X1214(01)),
+    Art. 52.
+
+[^59]: [[EuGH, Urt. v. 5.10.2010, Rs. C-400/10
+    PPU]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=81398&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3518035),
+    Rn. 53 -- McB.
+
+[^60]: Vgl. nur [[EuGH, Urt. v. 22.10.2002, Rs.
+    C-94/00]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=47800&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3518181),
+    vor allem Rn. 29 -- Roquette Frères.
+
+[^61]: Ludwigs/Sikora, JuS 2017, 385 (392).
+
+[^62]: [[Erläuterungen zur
+    GRCh]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007X1214(01)),
+    Art. 52.
+
+[^63]: Jarass, in: Jarass, Charta der Grundrechte der EU, 4. Aufl. 2021,
+    Art. 52 Rn. 11.
+
+[^64]: Vgl. [[EuGH, Beschl. v. 23.9.2004, Rs. C-435/02
+    u.a.]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=49225&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3519466),
+    Rn. 49 -- Axel Springer.
+
+[^65]: Vgl. Jarass, in: Jarass, Charta der Grundrechte der EU, 4. Aufl.
+    2021, Art. 52 Rn. 10.
+
+[^66]: Vgl. [[EuGH, Urt. v. 16.2.2017, Rs. C-578/16
+    PPU]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=187916&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3519755),
+    Rn. 59 -- C.K. u.a.
+
+[^67]: Schwerdtfeger, in: Meyer/Hölscheidt, GRCh, 5. Aufl. 2019, Art. 52
+    Rn. 28.
+
+[^68]: [[EuGH, Urt. v. 17.10.2013, Rs.
+    C-291/12]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=143189&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3520273),
+    Rn. 35 -- Schwarz.
+
+[^69]: [[EuGH, Urt. v. 9.11.2010, Rs. C‑92/09
+    u.a.]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=79001&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3520469),
+    Rn. 66 -- Schecke/Eifert.
+
+[^70]: [[GA Mengozzi, Schlussanträge v. 8.9.2016, Gutachten
+    1/15]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=183140&pageIndex=0&doclang=DE&mode=req&dir=&occ=first∂=1),
+    Rn. 192 -- Fluggastdatenabkommen (Kanada).
+
+[^71]: [[EuGH, Urt. v. 17.12.2015, Rs.
+    C-419/14]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=173127&pageIndex=0&doclang=DE&mode=req&dir=&occ=first∂=1&cid=3520969),
+    Rn. 81 -- WebMindLicenses.
+
+[^72]: [[EuGH, Urt. v. 13.11.1990,
+    C-331/88]{.underline}](http://curia.europa.eu/juris/showPdf.jsf?text=&docid=96352&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3521195),
+    Rn. 13 -- Fedesa u.a. Siehe zum deutschen Recht Milas, § 7 A.II.6.,
+    in diesem Lehrbuch.
+
+[^73]: Vgl. [[EuGH, Urt. v. 18.3.2010, Rs. C-317/08
+    u.a.]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=79647&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3521306),
+    Rn. 65 -- Alassini u.a.
+
+[^74]: [[Erläuterungen zur
+    GRCh]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007X1214(01)),
+    Art. 52.
+
+[^75]: [[EuGH, Urt. v. 21.7.2011, Rs. C-159/10
+    u.a.]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=107924&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3521473),
+    Rn. 85 -- Fuchs/Köhler mit weiteren Nachweisen.
+
+[^76]: Nur [[EuGH, Urt. v. 27.9.2017, Rs.
+    C-73/16]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=195046&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3521553),
+    Rn. 68 -- Puškár.
+
+[^77]: Pache, in: Pechstein/Nowak/Häde, Frankfurter Kommentar, 2017,
+    Art. 52 GRCh Rn. 29.
+
+[^78]: Nur [[EuGH, Urt. v. 27.9.2017, Rs.
+    C-73/16]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=195046&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=3521553),
+    Rn. 64 -- Puškár.
+
+[^79]: Jarass, in: Jarass, Charta der Grundrechte der EU, 4. Aufl. 2021,
+    Art. 52 Rn. 28.
+
+[^80]: Vgl. zum Würdegehalt der GRCh-Rechte [[Erläuterungen zur
+    GRCh]{.underline}](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007X1214(01)),
+    Art. 1.
+
+[^81]: Ogorek, in: Stern/Sachs, GRCh, Art. 6 Rn. 4. mit weiteren
+    Nachweisen.
+
+[^82]: Heselhaus, in: Pechstein/Nowak/Häde, Frankfurter Kommentar, Art.
+    3 GRCh Rn. 7.
+
+[^83]: [[BVerfG, Urt. v. 15.12.1983, Az.: 1 BvR 209
+    u.a.]{.underline}](https://servat.unibe.ch/dfr/bv065001.html#043) =
+    BVerfGE 65, 1 (43) -- Volkszählung.
+
+[^84]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR
+    370/07]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2008/02/rs20080227_1bvr037007.html),
+    Ls. 1.
+
+[^85]: Vgl. Papier/Shirvani, in: Maunz/Dürig, GG, Werkstand: 83. EL
+    April 2018, Art. 14 Rn. 314.
+
+[^86]: Vgl. Galetta/Grzeszick, in: Stern/Sachs, GRCh, 2016, Art. 41 Rn.
+    6.
+
+[^87]: Kischel, in: Epping/Hillgruber, BeckOK GG, 45. Ed. 15.11.2020,
+    Art. 3 Rn. 231.
+
+[^88]: Vgl. [[BVerfG, Urt. v. 24.1.1995, Az.: 1 BvL
+    18/93]{.underline}](https://www.servat.unibe.ch/dfr/bv092091.html#109)
+    = BVerfGE 92, 91 (109).
+
+[^89]: Pieper, in: Epping/Hillgruber, BeckOK GG, Stand 15.11.2020, Art.
+    59 Rn. 41 mit weiteren Nachweisen.
+
+[^90]: Vgl. Payandeh, Völkerrechtsfreundlichkeit als Verfassungsprinzip,
+    JöR n.F. 2009, 465 (474 f.) mit weiteren Nachweisen.
+
+[^91]: [[Wiener
+    Vertragsrechtskonvention]{.underline}](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf).
+
+[^92]: Nettesheim, in: Maunz/Dürig, GG, Werkstand: 90. EL Februar 2020,
+    Art. 59 Rn. 183.
+
+[^93]: [[BVerfG, Beschl. v. 4.10.2004, Az. 2 BvR
+    1481/04]{.underline}](https://servat.unibe.ch/dfr/bv111307.html#315)
+    = BVerfGE 111, 307 (315) -- Görgülü.
+
+[^94]: [[BVerfG, Beschl. v. 4.10.2004, Az. 2 BvR
+    1481/04]{.underline}](https://servat.unibe.ch/dfr/bv111307.html) =
+    BVerfGE 111, 307 ff. -- Görgülü.
+
+[^95]: Grabenwarter, in: HbGrundR VI/1, 2010, § 169 Rn. 16.
+
+[^96]: [[BVerfG, Beschl. v. 4.10.2004, Az. 2 BvR
+    1481/04]{.underline}](https://servat.unibe.ch/dfr/bv111307.html#317)
+    = BVerfGE 111, 307 (317 f.) -- Görgülü.
+
+[^97]: [[BVerfG, Beschl. v. 4.10.2004, Az. 2 BvR
+    1481/04]{.underline}](https://servat.unibe.ch/dfr/bv111307.html#324)
+    = BVerfGE 111, 307 (324) -- Görgülü.
+
+[^98]: [[BVerfG, Urt. v. 4.5.2011, Az. 2 BvR 2365/09
+    u.a.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/05/rs20110504_2bvr236509.html#abs88),
+    Rn. 88.
+
+[^99]: [[EuGH, Gutachten v. 18.12.2014,
+    2/13]{.underline}](http://curia.europa.eu/juris/document/document.jsf?docid=160882&doclang=DE)
+    -- EMRK nach Lissabon.
+
+[^100]: [[EuGH, Urt. v. 4.4.2012, Rs.
+    C‑571/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=121961&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=4118688),
+    Rn. 63 -- Kamberaj.
+
+[^101]: [[EuGH, Urt. v. 26.2.2013, Rs.
+    C‑617/10]{.underline}](http://curia.europa.eu/juris/document/document.jsf?text=&docid=134202&pageIndex=0&doclang=DE&mode=lst&dir=&occ=first∂=1&cid=4118866),
+    Rn. 44 -- Åkerberg Fransson.
+
+[^102]: Ständige Rechtsprechung, vgl. nur [[EGMR, 10.7.1978, Nr.
+    8030/77, Confédération Française Démocratique du Travail v. The
+    European Communities/Alternatively: Their Member
+    States]{.underline}](http://hudoc.echr.coe.int/eng?i=001-74373), S.
+    235 (französisch)/240 (englisch).
+
+[^103]: Vgl. [[EGMR, 30.6.2005, Nr. 45036/98, Bosphorus v.
+    Ireland]{.underline}](http://hudoc.echr.coe.int/fre?i=001-69564),
+    Rn. 153.
+
+[^104]: [[EGMR, 20.1.2009, Nr. 13645/05, Cooperatieve
+    Producentenorganisatie van de Nederlandse Kokkelvisserij v. The
+    Netherlands]{.underline}](http://hudoc.echr.coe.int/eng?i=001-91278);
+    vgl. dazu Klein, in: HbGrundR VI/1, 2010, § 167 Rn. 50.
+
+[^105]: [[EGMR, 30.6.2005, Nr. 45036/98, Bosphorus v.
+    Ireland]{.underline}](http://hudoc.echr.coe.int/fre?i=001-69564),
+    Rn. 155.
+
+[^106]: Kritisch Klein, in: HbGrundR VI/1, 2010, § 167 Rn. 42 mit
+    weiteren Nachweisen.
+
+[^107]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 25 ff. spricht stattdessen
+    in Anlehnung an das [[deutsche
+    Recht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Grundrechtsfunktionen)
+    von Grundrechtsfunktionen. Siehe zu diesen Funktionen im Allgemeinen
+    Ruschemeier, § 1 C., in diesem Lehrbuch.
+
+[^108]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 26.
+
+[^109]: Peters/Altwicker, EMRK, 2. Aufl. 2012, § 2 Rn. 33; ausführlich
+    dazu Szczekalla, Die sogenannten grundrechtlichen Schutzpflichten im
+    deutschen und europäischen Recht, 2002, S. 712 ff. Siehe zu den
+    Schutzpflichten Ruschemeier/Senders, § 8, in diesem Lehrbuch.
+
+[^110]: Zu Menschenrechtsverletzungen infolge Klimawandels Hänni, EuGRZ
+    2019, 1 ff. Für Deutschland: [[BVerfG, Beschl. v. 24.3.2021, Az.: 1
+    BvR
+    2656/18]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html),
+    Rn. 147.
+
+[^111]: [[EGMR, 20.1.2011, Haas v. Switzerland, Nr.
+    31322/07]{.underline}](http://hudoc.echr.coe.int/eng?i=001-102940),
+    Rn. 54 = NJW 2011, 3773.
+
+[^112]: Vgl. Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 28; ausführlich
+    Peters/König, in: Dörr/Grote/Marauhn, EMRK/GG, 2. Aufl. 2013, Kap.
+    21 Rn. 85 ff.
+
+[^113]: [[EGMR, 14.4.2009, Társaság a Szabadságjogokért v. Hungary, Nr.
+    37374/05]{.underline}](http://hudoc.echr.coe.int/eng?i=001-102940),
+    Rn. 35 ff.
+
+[^114]: [[EGMR, 21.1.2011, M.S.S. v. Belgium and Greece, Nr.
+    30696/09]{.underline}](http://hudoc.echr.coe.int/eng?i=001-103050) =
+    NVwZ 2011, 413.
+
+[^115]: Vgl. zum Beispiel [[EGMR, 9.4.2009, Šilih v. Slovenia, Nr.
+    71463/01]{.underline}](http://hudoc.echr.coe.int/eng?i=001-92142):
+    Verletzung von Art. 2 EMRK in seinem prozessualen Aspekt
+    („procedural limb").
+
+[^116]: Siehe dazu im Allgemeinen Milas/Ruschemeier, Abschnitt 2, in
+    diesem Lehrbuch.
+
+[^117]: [[EGMR, 26.7.2007, Folgerø v. Norway, Nr.
+    15472/02]{.underline}](http://hudoc.echr.coe.int/eng?i=001-81356)
+    Rn. 84 ff.
+
+[^118]: [[Wiener
+    Vertragsrechtskonvention]{.underline}](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf).
+
+[^119]: [[EGMR, 25.4.1978, Tyrer v. United Kingdom, Nr.
+    5856/72]{.underline}](http://hudoc.echr.coe.int/eng?i=001-57587),
+    Rn. 31.
+
+[^120]: Braasch, JuS 2013, 602 (604).
+
+[^121]: Für die deutsche Rechtsordnung: Hillgruber, in: Handbuch des
+    Staatsrechts, Bd. 9, 3. Aufl. 2011, § 200 Rn. 76.
+
+[^122]: Peters/Altwicker, EMRK, 2. Aufl. 2012, § 3 Rn. 3.
+
+[^123]: [[EGMR, 6.11.2008, Leela Förderkreis E.V. v. Germany, Nr.
+    58911/00]{.underline}](http://hudoc.echr.coe.int/eng?i=001-89420),
+    Rn. 83 f. = NVwZ 2010, 177.
+
+[^124]: [[EGMR, 4.12.2008, S. and Marper v. the United Kingdom, Nr.
+    30562/04
+    u.a.]{.underline}](http://hudoc.echr.coe.int/eng?i=001-90051), Rn.
+    67.
+
+[^125]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 70.
+
+[^126]: [[EGMR, 19.2.2009, A. and Others v. the United Kingdom, Nr.
+    3455/05]{.underline}](http://hudoc.echr.coe.int/eng?i=001-91403),
+    Rn. 176.
+
+[^127]: [[EGMR, 25.5.1993, Brannigan and McBride v. the United Kingdom,
+    Nr. 14553/89
+    u.a.]{.underline}](http://hudoc.echr.coe.int/eng?i=001-57819), Rn.
+    43.
+
+[^128]: [[Vgl. zum Beispiel EGMR, 19.2.2009, A. and Others v. the United
+    Kingdom, Nr.
+    3455/05]{.underline}](http://hudoc.echr.coe.int/eng?i=001-91403),
+    Rn. 185 ff.; ausführlich dazu [[Polzin, ZaöRV 78 (2018), 635 (650
+    ff.)]{.underline}](https://www.zaoerv.de/78_2018/78_2018_3_a_635_669.pdf)
+    auch mit Blick auf die türkische Derogationserklärung i.S.v. Art. 15
+    III EMRK.
+
+[^129]: Mensching, in: Karpenstein/Mayer, Konvention zum Schutz der
+    Menschenrechte und Grundfreiheiten: EMRK, 2. Aufl. 2015, Art. 16 Rn.
+    4.
+
+[^130]: [[EGMR, 1.7.1961, Lawless v. Ireland, Nr.
+    332/57]{.underline}](http://hudoc.echr.coe.int/eng?i=001-57518), Rn.
+    7.
+
+[^131]: [[EGMR, 24.6.2003, Garaudy v. France, Nr.
+    65831/01]{.underline}](http://hudoc.echr.coe.int/eng?i=001-23829).
+
+[^132]: [[EGMR, 20.2.2007, Ivanov v. Russia, Nr.
+    35222/04]{.underline}](http://hudoc.echr.coe.int/eng?i=001-79619).
+
+[^133]: [[EGMR, 16.11.2004, Norwood v. United Kingdom, Nr.
+    23131/03]{.underline}](http://hudoc.echr.coe.int/eng?i=001-67632).
+
+[^134]: Sinner, in: Karpenstein/Mayer, Konvention zum Schutz der
+    Menschenrechte und Grundfreiheiten: EMRK, 2. Aufl. 2015, Art. 3 Rn.
+    33.
+
+[^135]: Vgl. Marauhn/Merhof, in: Dörr/Grote/Marauhn, EMRK/GG, 2. Aufl.
+    2013, Kap. 7 Rn. 17, 19.
+
+[^136]: [[EGMR, 23.3.2010, Cudak v. Lithuania, Nr.
+    15869/02]{.underline}](http://hudoc.echr.coe.int/eng?i=001-97879),
+    Rn. 57.
+
+[^137]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 74.
+
+[^138]: Siehe für das deutsche Recht Milas, § 7, in diesem Lehrbuch.
+
+[^139]: Peters/Altwicker, EMRK, 2. Aufl. 2012, § 3 Rn. 8; näher
+    Matscher, Der Gesetzesbegriff der EMRK, FS Loebenstein, 1991, S. 105
+    ff.
+
+[^140]: Strittig, andere Ansicht Marauhn/Merhof, in: Dörr/Grote/Marauhn,
+    EMRK/GG, 2. Aufl. 2013, Kap. 7 Rn. 26. Zur „deutschen"
+    Wesentlichkeitslehre siehe Milas § 7 A.II.1., in diesem Lehrbuch.
+
+[^141]: [[EGMR, 26.4.1979, Sunday Times v. the United Kingdom, Nr.
+    6538/74]{.underline}](http://hudoc.echr.coe.int/eng?i=001-57584),
+    Rn. 49.
+
+[^142]: [[EGMR, 25.11.1999, Hashman and Harrup v. the United Kingdom,
+    Nr.
+    25594/94]{.underline}](http://hudoc.echr.coe.int/eng?i=001-58365),
+    Rn. 36 ff.
+
+[^143]: Vgl. Grabenwarter/Pabel, EMRK, 6. Aufl. 2016, § 18 Rn. 13 (auch
+    zur Eigentumsgarantie des Art. 1 1. ZP, bei der es an einer
+    expliziten Aufzählung legitimer Ziele fehlt).
+
+[^144]: Vgl. nur [[EGMR, 25.2.1993, Funke v. France, Nr.
+    10828/84]{.underline}](http://hudoc.echr.coe.int/eng?i=001-57809),
+    Rn. 57: „proportionate to the legitimate aim pursued".
+
+[^145]: Zum Einschätzungsspielraum der Mitgliedstaaten („margin of
+    appreciation") insbesondere für den Fall, dass es an
+    gemeineuropäischen Wertvorstellungen fehlt: Peters/Altwicker, EMRK,
+    2. Aufl. 2012, § 3 Rn. 18 mit weiteren Nachweisen.
+
+[^146]: Vgl. Grabenwarter/Pabel, EMRK, 6. Aufl. 2016, § 18 Rn. 15.
+
+[^147]: Vgl. Peters/Altwicker, EMRK, 2. Aufl. 2012, § 3 Rn. 2, 5, 15.
+
+[^148]: [[EGMR, 28.10.1998, Osman v. the United Kingdom, Nr.
+    23452/94]{.underline}](http://hudoc.echr.coe.int/eng?i=001-58257),
+    Rn. 116.
+
+[^149]: Grabenwarter/Pabel, EMRK, 6. Aufl. 2016, § 18 Rn. 1, 28 ff.
+    wollen deswegen von vornherein zwischen Abwehrrechten und
+    Verfahrensrechten unterscheiden.
+
+[^150]: Vgl. etwa [[EGMR, 15.11.2007, Khamidov v. Russia, Nr.
+    72118/01]{.underline}](http://hudoc.echr.coe.int/eng?i=001-83273),
+    Rn. 155.
+
+[^151]: Alternativ ist wie bei den
+    [[Unionsgrundrechten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:PrüfungGRCh)
+    auch ein dreistufiger Aufbau vertretbar.
+
+[^152]: Peters/Altwicker, EMRK, 2. Aufl. 2012, § 3 Rn. 17.
+
+[^153]: Vgl. Sauer, in: Karpenstein/Mayer, Konvention zum Schutz der
+    Menschenrechte und Grundfreiheiten: EMRK, 2. Aufl. 2015, Art. 14 Rn.
+    35 ff. m.N. zur Rspr.
+
+[^154]: [[EGMR, 22.1.2008, E.B. v. France, Nr.
+    43546/02]{.underline}](http://hudoc.echr.coe.int/eng?i=001-84571),
+    Rn. 43 = NJW 2009, 3637.
+
+[^155]: [[EGMR, 24.11.2009, Friend and Others v. the United Kingdom, Nr.
+    16072/06
+    u.a.]{.underline}](http://hudoc.echr.coe.int/eng?i=001-96372), Rn.
+    40 ff.; zur „Persönlichkeitskerntheorie" bei [[Art. 2 I
+    GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG#Anker:Reichweite).
+
+[^156]: [[EGMR, 29.4.2002, Pretty v. the United Kingdom, Nr.
+    2346/02]{.underline}](http://hudoc.echr.coe.int/eng?i=001-60448),
+    Rn. 65 = NJW 2002, 2851 (2854).
+
+[^157]: [[EGMR, 13.12.2016, Paposhvili v. Belgium, Nr.
+    41738/10]{.underline}](http://hudoc.echr.coe.int/eng?i=001-169662),
+    Rn. 172 ff.
+
+[^158]: [[EGMR, 27.7.2004, Sidabras and Džiautas v. Lithuania, Nr.
+    55480/00]{.underline}](http://hudoc.echr.coe.int/eng?i=001-61942),
+    Rn. 47 ff.
+
+[^159]: Ehlers, in: Ehlers (Hrsg.), Europäische Grundrechte und
+    Grundfreiheiten, 4. Aufl. 2014, § 2 Rn. 27; m.N. zur durchaus
+    großzügigen Rechtsprechung des EGMR, vgl. nur Sauer, in:
+    Karpenstein/Mayer, Konvention zum Schutz der Menschenrechte und
+    Grundfreiheiten: EMRK, 2. Aufl. 2015, Art. 14 Rn. 9. Zum allgemeinen
+    Diskriminierungsverbot durch das 12. Zusatzprotokoll zur EMRK:
+    Peters/König, in: Dörr/Grote/Marauhn, EMRK/GG, 2. Aufl. 2013, Kap.
+    21 Rn. 45 ff.
+
+[^160]: Zum „Recht auf Ausbildung": [[BVerfG, Beschl. v. 8.10.1997, Az.:
+    1 BvR
+    9/97]{.underline}](https://www.servat.unibe.ch/dfr/bv096288.html) =
+    BVerfGE 96, 288 (306).
+
+[^161]: Vgl. nur [[BVerfG, Beschl. v. 8.5.2013, Az.: 1 BvL
+    1/08]{.underline}](https://www.servat.unibe.ch/dfr/bv134001.html) =
+    BVerfGE 134, 1 ff. zur Verfassungsmäßigkeit der Studiengebühren.
+
+[^162]: Vgl. Sinner, in: Karpenstein/Mayer, Konvention zum Schutz der
+    Menschenrechte und Grundfreiheiten: EMRK, 2. Aufl. 2015, Art. 3 Rn.
+    4 (auch zum Fall „Gäfgen").
+
+[^163]: Vgl. zum Beispiel [[BVerfG, Beschl. v. 8.6.2010, Az. 2 BvR
+    432/07 Rn. 39]{.underline}](https://openjur.de/u/375980.html) = NJW
+    2011, 591.
+
+[^164]: Zu den Unterschieden im Einzelnen: Richter, in:
+    Dörr/Grote/Marauhn, EMRK/GG, 2. Aufl. 2013, Kap. 20 Rn. 12 ff.
+
+[^165]: [[Liste der Unterzeichnerstaaten der revidierten Sozialcharta,
+    die keine Ratifizierung vorgenommen haben auf der Website des
+    Europarats.]{.underline}](https://www.coe.int/de/web/conventions/search-on-states/-/conventions/treaty/163/signatures)
+
+[^166]: Eine Übersicht über die von Deutschland ratifizierten (nicht nur
+    menschenrechtlichen) Verträge im Rahmen des Europarats findet sich
+    auf der Website des Europarats
+    ([[hier](https://www.coe.int/de/web/conventions/search-on-states/-/conventions/treaty/country/GER/RATIFIED))]{.underline};
+    unterzeichnete, aber nicht ratifizierte Verträge finden sich
+    ebenfalls dort
+    ([[hier).]{.underline}](https://www.coe.int/de/web/conventions/search-on-states/-/conventions/treaty/country/GER/SIGNED)
+
+[^167]: Nettesheim, in: HbGrundR VI/2, 2010, § 173 Rn. 11.
+
+[^168]: Nettesheim, in: HbGrundR VI/2, 2010, § 173 Rn. 12.
+
+[^169]: Siehe nur die Auswahl des Büros des UN-Hochkommissars für
+    Menschenrechte auf der Website des Office of the United Nations High
+    Commissioner for Human Rights
+    ([[hier]{.underline}](https://www.ohchr.org/EN/ProfessionalInterest/Pages/CoreInstruments.aspx)
+    und
+    [[hier]{.underline}](https://www.ohchr.org/EN/ProfessionalInterest/Pages/UniversalHumanRightsInstruments.aspx)).
+
+[^170]: Vedder, in: HbGrundR VI/2, 2010, § 174 Rn. 163.
+
+[^171]: Vedder, in: HbGrundR VI/2, 2010, § 174 Rn. 163.
+
+[^172]: [[BVerfG (K), Beschl. v. 30.01.2020, Az.: 2 BvR 1005/18, Rn. 39
+    f.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/01/rk20200130_2bvr100518.html#abs39)
+
+[^173]: [[Wiener
+    Vertragsrechtskonvention]{.underline}](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf).
+
+[^174]: [[BVerfG, Beschl. v. 7.9.2019, Az. 2 BvE
+    2/16]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2019/09/es20190917_2bve000216.html#abs51),
+    Rn. 51.
+
+[^175]: Vgl. [[BVerfG, Beschl. v. 3.12.1969, Az. 1 BvR
+    624/56]{.underline}](https://www.servat.unibe.ch/dfr/bv027253.html#274)
+    = BVerfGE 27, 253 (274) -- Kriegsfolgeschäden.
+
+[^176]: Oeter, in: HbGrundR VI/2, 2010, § 180 Rn. 5.
+
+[^177]: Siehe die Liste bei Herdegen, in: Maunz/Dürig, GG, Werkstand:
+    77. EL Mai 2016, Art. 25 Rn. 62 ff.
+
+[^178]: [[BVerfG, Beschl. v. 4.7.2005, Az. 2 BvR
+    283/05]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/07/rk20050704_2bvr028305.html#abs24),
+    Rn. 24.
+
+[^179]: Zur (im Ergebnis zu verneinenden) Frage, ob die Länder zur
+    Einführung eines eigenstaatlichen Grundrechtstatbestandes
+    verpflichtet sind etwa Dietlein, AöR 120 (1995), 1 (2) mit weiteren
+    Nachweisen. Allgemein zu den Grenzen der Verfassungsautonomie der
+    Länder: Lindner, AöR 143 (2018), 437 (442 ff.).
+
+[^180]: Zur rechtlichen Problematik dieser Übernahmeklauseln
+    („Rezeption") ausführlich Dietlein, AöR 120 (1995), 1 (4 ff.);
+    Grawert, in: Merten/Papier (Hrsg.), Handbuch der Grundrechte in
+    Deutschland und Europa, Bd. 3, 2009, § 84 Rn. 21 ff.
+
+[^181]: Vgl. Classen, Staatsrecht II: Grundrechte, 2018, § 2 Rn. 36.
+
+[^182]: Dietlein, AöR 120 (1995), 1 (2); Uerpmann, Der Staat 35 (1996),
+    428 (439).
+
+[^183]: Lindner, JuS 2018, 233 (234).
+
+[^184]: Ausführlich zur Popularklage in Bayern: Sodan, in: Merten/Papier
+    (Hrsg.), Handbuch der Grundrechte in Deutschland und Europa, Bd. 3,
+    2009, § 84 Rn. 34 ff.
+
+[^185]: Manssen, Staatsrecht II: Grundrechte, 17. Aufl. 2020, § 1 Rn.
+    20.
+
+[^186]: Vgl. etwa [[BVerfG, Beschl. v. 24.4.1953, Az.: 1 BvR
+    102/51]{.underline}](https://www.servat.unibe.ch/dfr/bv002237.html)
+    = BVerfGE 2, 237 (262) für das Verständnis des allgemeinen
+    Gleichheitssatzes. Zur wechselwirksamen Grundrechtsauslegung im
+    Einzelnen Grawert, in: Merten/Papier (Hrsg.), Handbuch der
+    Grundrechte in Deutschland und Europa, Bd. 3, 2009, § 84 Rn. 43 ff.
+
+[^187]: Hufen, Staatsrecht II: Grundrechte, 7. Aufl. 2018, § 4 Rn. 8.
+
+[^188]: Inhaltsgleich -- und damit zulässiger Prüfungsmaßstab für das
+    Landesverfassungsgericht -- ist das entsprechende Landesgrundrecht
+    nur, wenn es in dem zu entscheidenden Fall zu demselben Ergebnis wie
+    das Grundgesetz führt ([[BVerfG, Beschl. v. 15.10.1997, Az.: 2 BvN
+    1/95]{.underline}](https://www.servat.unibe.ch/dfr/bv096345.html) =
+    BVerfGE 96, 345 (345 f.); dem folgend zum Beispiel [[HessStGH, Urt.
+    v. 10.5.2017 -- P.St.
+    2545]{.underline}](https://www.doev.de/wp-content/uploads/2017/Leitsaetze/16/E_0445.pdf)
+    = NVwZ 2017, 1136. Eingehend zu den Entwicklungsstationen der
+    Rechtsprechung des BVerfG: Grawert, in: Merten/Papier (Hrsg.),
+    Handbuch der Grundrechte in Deutschland und Europa, Bd. 3, 2009, §
+    84 Rn. 76 ff. mit weiteren Nachweisen.
+
+[^189]: Ausführlich zum Merkmal der „Übereinstimmung" Unruh, in: von
+    Mangoldt/Klein/Starck, GG, 7. Aufl. 2018, Art. 142 Rn. 9 ff. und
+    Maurer, in: Merten/Papier (Hrsg.), Handbuch der Grundrechte in
+    Deutschland und Europa, Bd. 3, 2009, § 82 Rn. 62 ff.
+
+[^190]: [[Beschl. v. 15.10.1997, Az.: 2 BvN
+    1/95]{.underline}](https://www.servat.unibe.ch/dfr/bv096345.html) =
+    BVerfGE 96, 345 (365): „Übereinstimmung" im Sinne des Art. 142 GG =
+    Widerspruchsfreiheit. Vgl. etwa Dreier, in: Dreier, GG, 3. Aufl.
+    2015, Art. 31 Rn. 51; näher Lindner, JuS 2018, 233 (235 f.) am
+    Beispiel der Art. 103, 159 Verf. Bayern, die an sich hinter Art. 14
+    III GG zurückbleiben, weil sie im Fall der Legislativenteignung
+    keine im Gesetz geregelte Entschädigung einfordern, dafür aber
+    generell in Kraft bleiben.
+
+[^191]: Vgl. nur Möstl, AöR 130 (2005), 350 (383).
+
+[^192]: Eine Kontrolle am Maßstab des Willkürverbots für möglich
+    haltend: BayVerfGHE 57, 16 (20) = BeckRS 2004, 147569. Noch
+    weitergehender [[VerfGH Berlin, Beschl. v. 12.1.1993 - 55/92 Rn.
+    22]{.underline}](https://openjur.de/u/270455.html) (zu diesem
+    sogenannten Honecker-Beschluss zum Beispiel Brocker, DÖV 2021, 1 (5
+    ff.)) sowie der VerfGH Sachsen, s. zum Beispiel [[Beschl. v.
+    29.1.2004 - Vf.
+    22-IV-03]{.underline}](https://www.justiz.sachsen.de/esaver/internet/2003_022_IV/2003_022_IV.pdf)
+    sowie kürzlich [[Beschl. v. 30.8.2018 -- Vf.
+    73-IV-18]{.underline}](https://www.justiz.sachsen.de/esaver/internet/2018_073_IV/2018_073_IV.pdf)
+    (kritisch zu letzterem [[Gmeiner, ZIS 2019, 451 (454
+    f.))]{.underline}](http://www.zis-online.com/dat/artikel/2019_9_1315.pdf).
+    Ausführlich zur (divergenten) Rechtsprechung der
+    Landesverfassungsgerichte: Rozek, in: Merten/Papier (Hrsg.),
+    Handbuch der Grundrechte in Deutschland und Europa, Bd. 3, 2009, §
+    85 Rn. 12 ff., 39 ff.
+
+[^193]: Ist die landesgerichtliche Entscheidung bereits durch ein
+    Bundesgericht bestätigt worden, kommt eine Überprüfung durch das
+    Landesverfassungsgericht jedenfalls dann nicht mehr in Betracht,
+    wenn sich das Bundesgericht inhaltlich mit der landesgerichtlichen
+    Entscheidung auseinandergesetzt hat. Dazu Sodan, in: Merten/Papier
+    (Hrsg.), Handbuch der Grundrechte in Deutschland und Europa, Bd. 3,
+    2009, § 84 Rn. 55.
+
+[^194]: Achtung: Entgegen seinem Wortlaut wird Art. 142 GG auch auf die
+    in Art. 101, 103 und 104 GG geregelten grundrechtsgleichen Rechte
+    angewendet, Grawert, in: Merten/Papier (Hrsg.), Handbuch der
+    Grundrechte in Deutschland und Europa, Bd. 3, 2009, § 84 Rn. 95;
+    andere Ansicht Hain, JZ 1998, 620 (622).
+
+[^195]: Vgl. [[Beschl. v. 15.10.1997, Az.: 2 BvN
+    1/95]{.underline}](https://www.servat.unibe.ch/dfr/bv096345.html) =
+    BVerfGE 96, 345 (346). Dazu zum Beispiel [[Gmeiner, ZIS 2019, 451
+    f.,
+    453]{.underline}](http://www.zis-online.com/dat/artikel/2019_9_1315.pdf).
+
+[^196]: Vgl. Lange, in: Merten/Papier (Hrsg.), Handbuch der Grundrechte
+    in Deutschland und Europa, Bd. 3, 2009, § 83 Rn. 9 (am Beispiel von
+    Art. 14 GG und Art. 103 I Verf. Bayern).
+
+[^197]: Ausführlich zur Entwicklung vor- und nachgrundgesetzlicher
+    Landesgrundrechte sowie den Grundrechten der neuen Länder: Maurer,
+    in: Merten/Papier (Hrsg.), Handbuch der Grundrechte in Deutschland
+    und Europa, Bd. 3, 2009, § 82 Rn. 37 ff. und Peine, LKV 2012, 385
+    (386).
+
+[^198]: Siehe zu diesem Grundrecht Würkert, § 17, in diesem Lehrbuch.
+
+[^199]: Siehe dazu Ruschemeier, § 24.3., in diesem Lehrbuch.
+
+[^200]: Durner, in: Merten/Papier (Hrsg.), Handbuch der Grundrechte in
+    Deutschland und Europa, Bd. 8, 2017, § 234 Rn. 21. Weiterführend
+    Lange, in: Merten/Papier (Hrsg.), Handbuch der Grundrechte in
+    Deutschland und Europa, Bd. 3, 2009, § 83 Rn. 36.
+
+[^201]: [[BVerfG, Urt. v. 26.2.2020 - 2 BvR 2347/15
+    u.a.]{.underline}](https://openjur.de/u/2196819.html) = NJW 2020,
+    905.
+
+[^202]: Näher dazu Hillgruber, in: Merten/Papier (Hrsg.), Handbuch der
+    Grundrechte in Deutschland und Europa, Bd. 8, 2017, § 233 Rn. 35.
+
+[^203]: Ausführlich Shirvani, in: Merten/Papier (Hrsg.), Handbuch der
+    Grundrechte in Deutschland und Europa, Bd. 8, 2017, § 242.
+
+[^204]: Näher zum „einmaligen" Brandenburger Grundrechtskatalog: Peine,
+    LKV 2012, 385 (387).
+
+[^205]: Vgl. für Bayern Kment, NJW 2018, 3692 (3694) mit weiteren
+    Nachweisen; zur Debatte über die Sozialisierung von Wohnraum in
+    Berlin und der dort fehlenden Entsprechung zu Art. 15 GG siehe
+    [[Eisentraut,](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG#Anker:Sozialisierung)
+    § 21.1. A.II.2.C), in diesem Lehrbuch]{.underline}.
+
+[^206]: Vgl. Peine, LKV 2012, 385 (389); [[VerfGH Sachsen, Beschl. v.
+    10.12.2004 - Vf.
+    11-IV-04]{.underline}](https://www.justiz.sachsen.de/esaver/internet/2004_011_IV/2004_011_IV.pdf).
+
+[^207]: Vgl. [[VerfG Brandenburg, Urt. v. 30.6.1999 - VfGBbg
+    3/98]{.underline}](https://verfassungsgericht.brandenburg.de/verfgbbg/de/entscheidungen/entscheidungssuche/detail-entscheidung/~30-06-1999-vfgbbg-398_213).
+    Ausführlich zu dem dahinterstehenden Problemkreis: Guckelberger, in:
+    Merten/Papier (Hrsg.), Handbuch der Grundrechte in Deutschland und
+    Europa, Bd. 8, 2017, § 235 Rn. 24 ff.

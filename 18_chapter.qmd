@@ -1,0 +1,572 @@
+# § 20.4 Vereinigungsfreiheit -- Art. 9 GG
+
+**Autor:** Luca Knuth
+
+> **Notwendiges Vorwissen:** [[Grundrechtsberechtigung juristischer
+> Personen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen);
+> [[allgemeine](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Handlungsfreiheit_-_Art._2_I_GG)
+> Handlungsfreiheit]{.underline}
+>
+> **Lernziel:** Vereinigungsfreiheit als Teil der
+> Kommunikationsgrundrechte verstehen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Art. 9 I GG schützt das Recht, Vereine und Gesellschaften zu bilden. Als
+allgemeines Grundrecht der Vereinigungsfreiheit ist es in doppelter
+Hinsicht bedeutsam: Für Individuen ist es Ausdruck einer freien
+Persönlichkeitsentfaltung, gesamtgesellschaftlich ist es als „Prinzip
+freier sozialer Gruppenbildung" essenziell für ein demokratisch und
+rechtsstaatlich verfasstes Gemeinwesen.[^1]
+
+### A. Schutzbereich
+
+#### I. Sachlicher Schutzbereich
+
+##### 1. Vereinigung
+
+Die Begriffe Verein und Gesellschaft lassen sich unter dem Oberbegriff
+der Vereinigungen zusammenfassen. Was eine solche Vereinigung ist,
+definiert Art. 9 I GG nicht. Allgemein wird darunter jede Assoziation
+einer Mehrheit von natürlichen oder juristischen Personen ohne Rücksicht
+auf deren Rechtsform gefasst, die sich für eine gewisse zeitliche
+Dauerhaftigkeit auf freiwilliger Basis zur Verfolgung eines gemeinsamen
+Zweckes zusammenschließt und einer organisierten Willensbildung
+unterwirft.[^2]
+
+**Klausurtaktik**
+
+Die Definition des Vereinigungsbegriffs entspricht inhaltlich der
+einfachgesetzlichen Definition des Vereins in [§ 2
+VereinsG](https://www.gesetze-im-internet.de/vereinsg/__2.html).[^3]
+Freilich kann das einfache Recht nicht den Inhalt verfassungsrechtlicher
+Normen bestimmen, weshalb § 2 I VereinsG in der Klausur nur als
+Erinnerungsstütze genutzt werden sollte.[^4]
+
+Zunächst muss eine **Personenmehrheit** vorliegen. Unerheblich ist, ob
+es natürliche oder juristische Personen sind; auch ein Zusammenschluss
+juristischer Personen ist eine Vereinigung.
+
+> **Beispiel:** Keine Vereinigung ist daher eine Stiftung: eine Stiftung
+> ist vielmehr rechtlich verselbständigtes Vermögen und weist damit
+> keine Personenmehrheit auf.[^5]
+
+Welchen **gemeinsamen Zweck** der Zusammenschluss verfolgt, ist durch
+Art. 9 I GG nicht vorgegeben. Schließlich ist entscheidend, ob der
+Zusammenschluss eine hinreichende organisatorische und zeitliche
+**Stabilität** aufweist. Dies setzt einerseits eine gewisse
+Dauerhaftigkeit und andererseits eine organisierte Willensbildung
+voraus. Die zeitliche Dauerhaftigkeit des Zusammenschlusses grenzt die
+Vereinigung von einer Versammlung im Sinne des [[Art. 8
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Kommunikation_%26_Meinung/_Versammlungsfreiheit_-_Art._8_GG)
+ab.[^6]
+
+**Examenswissen**
+
+Die Regelung des Vereinsverbotes in Art. 9 II GG enthält entgegen der
+Formulierung „sind verboten" keine Schutzbereichseinschränkung, wie es
+bei der Versammlungsfreiheit nach Art. 8 GG der Fall ist. Art. 9 II GG
+ist vielmehr eine Regelung der verfassungsrechtlichen Rechtfertigung für
+den Eingriff in Form eines Vereinsverbotes. Dem Exekutivakt des Verbots
+kommt insofern konstitutive Bedeutung zu; es ist seinerseits an Art. 9
+II GG zu messen. Damit fallen Vereinigungen unabhängig von ihrer
+konkreten Zwecksetzung auch dann grundsätzlich in den Schutzbereich des
+Art. 9 I GG, wenn sie die Tatbestände des Vereinigungsverbotes
+erfüllen.[^7]
+
+##### 2. Individuelle Vereinigungsfreiheit
+
+Aus der Perspektive des Individuums umfasst Art. 9 I GG in positiver
+Wendung die Freiheit, eine Vereinigung zu **gründen** und bestehenden
+Vereinigungen **beizutreten**. Geschützt sind auch die
+vereinigungsspezifischen Handlungen des Individuums im Rahmen der
+**Partizipation** an den inneren und äußeren Vereinstätigkeiten.[^8] In
+negativer Schutzrichtung gewährleistet Art. 9 I GG auch die Freiheit des
+**Fernbleibens** und die Möglichkeit des **Austritts**.[^9] Keinen
+Schutz vermittelt die negative Vereinigungsfreiheit nach Auffassung des
+BVerfG jedoch vor **Pflichtmitgliedschaften in Körperschaften des
+öffentlichen Rechts**.[^10]
+
+> **Beispiel:** Pflichtmitgliedschaften in der Industrie- und
+> Handelskammern (vgl. § 2 IHKG); Pflichtmitgliedschaft in der
+> sogenannten selbstverfassten Studierendenschaft
+>
+> **Examenswissen**
+>
+> Das BVerfG begründet die Ablehnung der Eröffnung des Schutzbereichs
+> der Vereinigungsfreiheit neben einer historischen Auslegung auch mit
+> einem Umkehrschluss aus der Begrenzung des Schutzbereichs auf den
+> Schutz privater Vereinigungen: Weil Art. 9 I GG in positiver Hinsicht
+> bereits auf Gründungen privatrechtlicher Vereinigungen beschränkt sei,
+> müsse das Gleiche auch für ihre negative Dimension gelten (sogenannte
+> Spiegelbildtheorie). Derartige Pflichtmitgliedschaften seien daher am
+> Maßstab des Art. 2 I GG zu messen.[^11] Diese Rechtsprechung stößt in
+> der Literatur auf verbreitete Kritik: Insbesondere könne der vom
+> BVerfG angeführte Umkehrschluss nicht überzeugen. Betroffen sei
+> vielmehr die klassische abwehrrechtliche Funktion des Art. 9 I GG,
+> weshalb dessen Schutzbereich eröffnet sei.[^12]
+
+##### 3. Kollektive Vereinigungsfreiheit
+
+Beruft sich eine Vereinigung selbst auf Art. 9 I GG, ist vorrangig ihr
+**Bestand** geschützt. Der Schutz von **Tätigkeiten** der Vereinigungen
+selbst leitet sich aus diesem Bestandsschutz ab, ist also durch den
+Schutzbereich des Art. 9 I GG umfasst, wenn die Tätigkeit zur Entstehung
+und Aufrechterhaltung ihres Bestands dient und damit
+vereinigungsspezifisch ist. Umfasst sind nach der Rechtsprechung etwa
+der Schutz des Namens[^13], der werbewirksamen Selbstdarstellung[^14]
+und der autonomen Entscheidung über Mitgliederaufnahme und
+-ausschluss.[^15]
+
+#### II. Personeller Schutzbereich
+
+In personeller Hinsicht ist die Vereinigungsfreiheit ein
+„Doppelgrundrecht": Es schützt sowohl **Individuen** als auch die
+**Vereinigungen** selbst. Die kollektivrechtliche Dimension entnimmt das
+BVerfG unmittelbar aus Art. 9 I GG und leitet sie nicht -- wie im
+Regelfall -- aus Art. 19 III GG her.[^16] Dem Wortlaut nach ist Art. 9 I
+GG ein Bürger:innenrecht („alle Deutschen"). Somit stellt sich bei
+**(EU-)ausländischen** Individuen und Kollektiven die Frage nach ihrer
+Grundrechtsberechtigung.
+
+**Weiterführendes Wissen**
+
+Während bei EU-Ausländer:innen ein vergleichbarer Grundrechtsschutz aus
+dem Anwendungsvorrang des Unionsrechts folgt, bleibt für
+Nicht-EU-Ausländer:innen nur der Rückgriff auf Art. 2 I GG. Allgemein
+zur Problematik des Grundrechtsberechtigung von EU-Ausländer:innen siehe
+bereits das Kapitel zur
+[[Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung).[^17]
+
+### B. Eingriff
+
+Der schwerwiegendste Eingriff in die Vereinigungsfreiheit ist das
+Vereinsverbot (Art. 9 II GG). Aber auch unterhalb dieser Schwelle kommen
+eine Vielzahl von Beeinträchtigungen in Betracht.
+
+> **Beispiel:** So kann zum Beispiel präventiv die Gründung von
+> Vereinigungen durch Genehmigungsvorbehalte[^18] beeinträchtigt, der
+> Beitritt oder Verbleib in einem Verein verhindert oder die
+> Mitgliedswerbung oder Außendarstellung eines Vereins untersagt
+> werden.[^19]
+
+Darüber hinaus sind auch Eingriffe möglich, die nur mittelbar oder
+faktisch die Vereinigungsfreiheit beeinträchtigen.
+
+> **Beispiel:** nachrichtendienstliche Überwachung von
+> Vereinsaktivitäten[^20]
+
+Die Vereinigungsfreiheit bedarf der Ausgestaltung durch die
+Gesetzgebung.[^21] Insofern ist das Grundrecht vergleichbar mit [[Art.
+14 I
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Wirtschaft_%26_Gemeinwohl/_Eigentum_und_Erbrecht_-_Art._14,_15_GG)
+und Art. 19 IV 1 GG.
+
+**Examenswissen**
+
+Für die Ausgestaltung gelten die folgenden Maßstäbe: Bloße
+**Ausgestaltungen** der privatrechtlichen Rechtsformen von Vereinigungen
+sind keine Eingriffe. So greift beispielsweise die Eintragungspflicht in
+das Vereins- oder Handelsregister nicht in die Vereinigungsfreiheit ein,
+sondern ermöglicht überhaupt erst die Nutzung der spezifischen
+Rechtsform zur Realisierung der Vereinigungsfreiheit.[^22] Gleichwohl
+sind auch einfachgesetzliche Ausgestaltungen der Vereinigungsfreiheit
+nicht unbegrenzt möglich. Ausgestaltungen müssen sich an den speziellen
+Schutzgehalten von Art. 9 I GG orientieren und im Hinblick hierauf
+verhältnismäßig sein.[^23]
+
+**Klausurtaktik**
+
+In der Klausurlösung sollten bloße Ausgestaltungen aus klausurtaktischen
+Gründen nur zurückhaltend angenommen werden, um nicht vorzeitig aus der
+Prüfung auszuscheiden. In jedem Falle ist eine Rechtfertigungsprüfung
+anhand der dargestellten Maßstäbe vorzunehmen.
+
+### C. Rechtfertigung
+
+Eingriffe in die Vereinigungsfreiheit bedürfen der
+verfassungsrechtlichen Rechtfertigung.
+
+#### I. Einschränkbarkeit
+
+Für das Vereinigungsverbot sieht **Art. 9 II GG** eine spezifische
+Schrankenregelung vor. Das in Art. 9 II GG geregelte Verbot von
+Vereinigungen wird als „Ausdruck einer pluralistischen aber wehrhaften
+verfassungsstaatlichen Demokratie" gelesen und als Instrument
+„präventiven Verfassungsschutzes" charakterisiert.[^24] Entgegen seinem
+Wortlaut („sind verboten") führt Art. 9 II GG nicht
+verfassungsunmittelbar zum Eintritt der Verbotswirkung, sondern bedarf
+eines konstituierenden Verbotsaktes.[^25]
+
+**Examenswissen**
+
+Das Verbot und sein Verfahren sind einfachgesetzlich in den [§§ 3 ff.
+VereinsG](https://www.gesetze-im-internet.de/vereinsg/__3.html)
+ausgestaltet. Die Kompetenz für den Erlass von Verbotsverfügungen kommt
+bei bundesweit tätigen Vereinen dem Bundesinnenminister und bei
+sonstigen Vereinen der jeweiligen Landesinnenministerin zu, vgl. § 3 II
+VereinsG.[^26]
+
+Darüber hinaus enthält Art. 9 I GG zwar keinen ausdrücklichen
+Schrankenvorbehalt. Neben die verfassungsunmittelbare Schranke des Art.
+9 II GG treten aber verfassungsimmanente Schranken.
+
+**Weiterführendes Wissen**
+
+Dies folgt -- im Einklang mit der allgemeinen Schrankendogmatik -- aus
+der Systematik von Art. 9 I und II GG sowie dem Übermaßverbot: Wenn
+sogar der schwerwiegendste Eingriff in die Vereinigungsfreiheit -- ein
+Vereinigungsverbot -- ausdrücklich vorgesehen ist, müssen auch weniger
+intensiv in die Vereinigungsfreiheit eingreifende Maßnahmen möglich
+sein, wenn sie den Zweck gleich gut fördern. Wären Einschränkungen nicht
+möglich, hätten Vereinigungen nach Art. 9 I GG mehr Freiheiten als
+natürliche Personen, was nicht intendiert sein kann.[^27]
+
+> **Beispiel:** Nimmt man an, dass die Pflichtmitgliedschaft in
+> öffentlich-rechtlichen Körperschaften einen Eingriff in die negative
+> Vereinigungsfreiheit darstellt, misst sich die verfassungsrechtliche
+> Rechtfertigung daran, ob eine solche Pflichtmitgliedschaft
+> Grundrechten Dritter oder sonstigen Rechtsgütern von Verfassungsrang
+> dient und im Hinblick auf diesen Zweck verhältnismäßig ist. Ob in
+> diesen Konstellationen ein kollidierendes Verfassungsgut in Betracht
+> kommt, wird jedoch oftmals fraglich sein. Zu denken wäre insofern etwa
+> an das Sozialstaatsprinzip.[^28] Geht man hingegen mit der
+> Rechtsprechung davon aus, dass Art. 9 I GG nicht berührt und damit die
+> allgemeine Handlungsfreiheit (Art. 2 I GG) einschlägig ist, greift
+> zugleich deren weite Schrankentrias. Hiernach muss die zur
+> Mitgliedschaft verpflichtende Norm lediglich einem legitimen Zweck
+> dienen und im Hinblick auf diesen dem Verhältnismäßigkeitsprinzip
+> genügen. Im Ergebnis fällt damit die Annahme einer
+> verfassungsrechtlichen Rechtfertigung der Pflichtmitgliedschaft in
+> aller Regel leichter.
+
+#### II. Grenzen der Einschränkbarkeit
+
+Sowohl Vereinigungsverbote nach Art. 9 II GG als auch alle weiteren
+Einschränkungen der allgemeinen Vereinigungsfreiheit unterliegen
+ihrerseits Grenzen.
+
+##### 1. Vereinigungsverbot (Art. 9 II GG)
+
+Das Verbot einer Vereinigung ist durch Art. 9 II GG an das Vorliegen
+abschließender[^29], also durch den einfachen Gesetzgeber nicht
+erweiterbare, **Verbotsgründe** geknüpft. Namentlich müssen Zwecke oder
+Tätigkeiten der Vereinigung den Strafgesetzen zuwiderlaufen oder sich
+gegen die verfassungsmäßige Ordnung oder den Gedanken der
+Völkerverständigung richten. Nur wenn zumindest einer dieser
+Verbotsgründe vorliegt, ist das Verbot einer Vereinigung
+verfassungsrechtlich gerechtfertigt. Erfüllt eine Vereinigung zumindest
+einen dieser Verbotsgründe, ist der Erlass des Verbots nicht in das
+Ermessen der Exekutive gestellt. Auch das Vereinigungsverbot unterliegt
+dabei dem Grundsatz der Verhältnismäßigkeit, was sich insbesondere in
+einer restriktiven Auslegung der Verbotsgründe realisiert.[^30]
+
+**Weiterführendes Wissen**
+
+Um eine einfach-gesetzliche Verengung des Schutzbereichs zu vermeiden,
+kann **Strafgesetz** im Sinne des Art. 9 II GG nur eine solches sein,
+dass dergestalt **allgemein** ist, dass es sich nicht spezifisch gegen
+Vereinigungen richtet.[^31] Die Vereinigungen selbst können freilich
+keine Strafgesetze verletzen, weshalb es darauf ankommt, ob der
+Vereinigung Verstöße ihrer Organe, Mitglieder oder sonstiger Dritter
+zurechenbar sind. Kriterien für die **Zurechnung** sind die Nähe der
+handelnden Personen zu der Vereinigung und ob die handelnden Personen
+nach außen erkennbar für die Vereinigung auftreten und diese das
+Auftreten billigt oder sogar fördert. Eine zurechenbare Verletzung
+genügt aber noch nicht, wenn sie nur vereinzelt auftritt. Die
+zuzurechnende Verletzung muss vielmehr **„prägend"** für die Vereinigung
+sein, wie es das BVerfG aus dem Grundsatz der Verhältnismäßigkeit und
+aus dem präventiven Charakter des Vereinigungsverbotes herleitet.[^32]
+
+Die **verfassungsmäßige Ordnung** als zweites Schutzgut des Art. 9 II GG
+erfasst nur elementare Verfassungsgrundsätze. Dies sind die
+Menschenwürde (Art. 1 I GG), das Demokratie- und das
+Rechtsstaatsprinzip.[^33] Das Schutzgut des **Gedankens der
+Völkerverständigung** ist hingegen dann betroffen, wenn eine Vereinigung
+oder Dritte in einer der Vereinigung zurechenbaren Weise „in den
+internationalen Beziehungen Gewalt oder vergleichbar schwerwiegende
+völkerrechtswidrige Handlungen aktiv propagier\[en\] oder
+förder\[n\]."[^34] Das hinsichtlich der beiden letztgenannten
+Verbotsgründe erforderliche „**Sich-Richten"** meint eine nach außen
+tretende „kämpferisch-aggressive Haltung" der Vereinigung. Einerseits
+ist damit die bloß ablehnende Haltung gegenüber den Schutzgütern nicht
+hinreichend, andererseits bedarf es im Gegensatz zum Parteiverbot (Art.
+21 II GG) auch keiner tatsächlichen Gefährdungslage für die
+Schutzgüter.[^35]
+
+**Weiterführendes Wissen**
+
+Wegen ihrer herausragenden Bedeutung ist ein Parteiverbot an strengere
+Voraussetzungen geknüpft als das Vereinigungsverbot. Nach Art. 21 II GG
+kann ein Parteiverbot nur bei Vorliegen der dortigen, enger gefassten
+Verbotsgründe ergehen, also wenn die Partei nach ihren Zielen oder dem
+Verhalten ihrer Anhänger:innen darauf ausgerichtet ist, die
+freiheitlich-demokratische Grundordnung zu beeinträchtigen, zu
+beseitigen oder den Bestand der Bundesrepublik Deutschland zu gefährden.
+Auch kompetenziell unterscheiden sich die Verbote: Vereine können durch
+die Exekutive (Bundes- bzw. Landesminister) verboten werden, wohingegen
+es bei Parteien einer Entscheidung des Bundesverfassungsgerichts bedarf.
+Aus diesen Unterschieden folgt zugleich, dass Art. 21 II GG lex
+specialis gegenüber Art. 9 II GG ist. [^36]
+
+##### 2. Sonstige Einschränkungen
+
+Sonstige Einschränkungen der Vereinigungsfreiheit unterliegen den
+allgemeinen Grenzen: Maßgebliche Bedeutung kommt dabei regelmäßig dem
+Grundsatz der Verhältnismäßigkeit zu.
+
+### D. Konkurrenzen
+
+Schwierigkeiten bereiten insbesondere bei der kollektiven Dimension von
+Art. 9 I GG die [**[Konkurrenzverhältnisse]{.underline}** [zu anderen
+Grundrechten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen).[^37]
+Als „'lex generalis' der kollektiven Grundrechtsausübung"[^38] tritt
+Art. 9 I GG regelmäßig hinter speziellen Normen kollektiven
+Grundrechtsschutzes zurück. Dies gilt hinsichtlich des Art. 9 III GG,
+der ein spezifisches Grundrecht der Koalitionen enthält, sowie
+hinsichtlich Art. 21 GG (Parteien) und Art. 140 GG in Verbindung mit
+Art. 137 V WRV (Religionsgemeinschaften).
+
+Dort, wo kollektive Handlungen jenseits der vereinigungsspezifischen
+Tätigkeiten betroffen sind, intendiert Art. 9 I GG jedoch keine
+Erweiterung des Grundrechtsschutzes gegenüber den natürlichen
+Personen.[^39] Wird etwa im Rahmen von Ermittlungen die Post einer
+Vereinigung abgefangen, so bleibt es grundsätzlich bei der Eröffnung des
+Schutzbereichs des Art. 10 GG.[^40] Eine Besonderheit ergibt sich jedoch
+dort, wo Grundrechte kollektive Elemente beinhalten und in den
+vereinigungsspezifischen Gewährleistungsgehalt, beispielsweise durch ein
+Vereinsverbot, eingegriffen wird. Etwa bei Art. 5 I 1 GG und Art. 3 GG
+ist grundsätzlich Art. 9 I GG einschlägig, jedoch sind die speziellen
+Wertungen der Grundrechte in die Prüfung zu integrieren.[^41]
+
+### E. Europäische und internationale Bezüge
+
+Parallelvorschriften zu Art. 9 I GG finden sich in Art. 11 EMRK und Art.
+12 GRCh. In den beiden Normen ist neben einer allgemeinen
+Vereinigungsfreiheit auch die Koalitions- und die Versammlungsfreiheit
+gewährleistet.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die Vereinigungsfreiheit schützt als Doppelgrundrecht sowohl die
+  Individuen als auch die Vereinigungen selbst.
+
+- Der Vereinigungsbegriff erfasst jede Assoziation einer Mehrheit von
+  natürlichen oder juristischen Personen ohne Rücksicht auf deren
+  Rechtsform, die sich für eine gewisse zeitliche Dauerhaftigkeit auf
+  freiwilliger Basis zur Verfolgung eines gemeinsamen Zweckes
+  zusammenschließt und einer organisierten Willensbildung unterwirft.
+
+- Die Vereinigungsfreiheit ist ausgestaltungsbedürftig.
+
+- Art. 9 II GG enthält mit dem Vereinigungsverbot eine
+  verfassungsunmittelbare Schranke; daneben können Eingriffe durch
+  Grundrechte Dritter und sonstige Verfassungsgüter gerechtfertigt sein.
+
+- Die Vereinigungsfreiheit ist „lex generalis" kollektiver
+  Grundrechtsausübung.
+
+## Weiterführende Studienliteratur
+
+- Christian Baudewin, Das Vereinsverbot, NVwZ 2013, S. 1049--1054
+
+- Winfried Kluth, Die Vereinigungs- und Koalitionsfreiheit gem. Art. 9
+  GG, Jura 2019, S. 719--726
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF-Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+<https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/>
+
+[^1]: [[BVerfG, Urt. v. 1.3.1979, Az.: 1 BvR 532/77 u.a., Rn.
+    176]{.underline}](https://www.servat.unibe.ch/dfr/bv050290.html) =
+    BVerfGE 50, 290 (320) -- Mitbestimmung.
+
+[^2]: Scholz, in: Maunz/Dürig (Hrsg.), Grundgesetz-Kommentar,
+    Werkstand: 94. EL Januar 2021, Art. 9 Rn 57 m.w.N.
+
+[^3]: Kingreen/Poscher, Grundrechte, 34. Aufl. 2018, Rn. 841.
+
+[^4]: Vgl. von Coelln, in: ders./Windthorst/von Coelln (Hrsg.),
+    Studienkommentar GG, 4. Aufl. 2020, Art. 9 Rn. 7 f.
+
+[^5]: BVerwGE 106, 177 (181) -- Franz-Schönhuber-Stiftung.
+
+[^6]: Siehe zur Versammlungsfreiheit, Goldberg/Háuck, § 20.3, in diesem
+    Lehrbuch.
+
+[^7]: So nunmehr ausdrücklich [[BVerfG Beschl. v. 13.7.2018, Az.: 1 BvR
+    1474/12, Rn.
+    100]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (193). Das BVerfG hat damit die in der Literatur
+    bereits herrschende Auffassung bestätigt, vgl. statt vieler Höfling,
+    in: Sachs (Hrsg), GG, 9. Aufl. 2021, Art. 9 Rn. 40 f. mwN; ablehnend
+    Epping, Grundrecht, 8. Aufl. 2019, Rn. 873.
+
+[^8]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474/12, Rn.
+    97]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (192).
+
+[^9]: [[BVerfG, Urt. v. 1.3.1979, Az.: 1 BvR 532/77 u.a., Rn.
+    177]{.underline}](https://openjur.de/u/177323.html#rdnr159) =
+    BVerfGE 50, 290 (354) -- Mitbestimmung; [[BVerfG, Urt. v. 10.6.2009,
+    Az.: 1 BvR 706/08, Rn.
+    158]{.underline}](http://www.bverfg.de/e/rs20090610_1bvr070608.html)
+    = BVerfGE 123, 186 (237).
+
+[^10]: [[BVerfG, Beschl. v. 12.7.2017, Az.: 1 BvR 2222/12, Rn.
+    79]{.underline}](http://www.bverfg.de/e/rs20170712_1bvr222212.html)
+    = BVerfGE 146, 164 (193 ff.) -- Pflichtmitgliedschaft IHK.
+
+[^11]: [[BVerfG, Beschl. v. 12.7.2017, Az.: 1 BvR 2222/12, Rn.
+    79]{.underline}](http://www.bverfg.de/e/rs20170712_1bvr222212.html)
+    = BVerfGE 146, 164 (193 ff.) -- Pflichtmitgliedschaft IHK.
+
+[^12]: Statt vieler und mwN zum Meinungsstand Bauer, in: Dreier (Hrsg.),
+    Grundgesetz-Kommentar 3. Aufl. 2013, Art. 9 Rn. 48; ausführlich zu
+    der Problematik auch Hatje/Terhechte, NJW 2002, 1849 (1850).
+
+[^13]: [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 438, 456 u.a., Rn.
+    50]{.underline}](https://www.servat.unibe.ch/dfr/bv030227.html) =
+    BVerfGE 30, 227 (241 f.) -- Vereinsname.
+
+[^14]: [[BVerfG, 9.10.1991, Az.: 1 BvR 397/87, Rn.
+    16]{.underline}](https://www.servat.unibe.ch/dfr/bv084372.html) =
+    BVerfGE 84, 372 (377 f.) -- Lohnsteuerhilfeverein.
+
+[^15]: [[BVerfG, Beschl. v. 10.6.2009, Az.: 1 BvR 825/08, Rn.
+    42]{.underline}](http://www.bverfg.de/e/rs20090610_1bvr082508.html)
+    = BVerfGE 124, 25 (34).
+
+[^16]: St. Rspr. vgl. [[BVerfG, Beschl. v. 24.2.1971, Az.: 1 BvR 438/68
+    u.a., Rn.
+    49]{.underline}](https://www.servat.unibe.ch/dfr/bv030227.html) =
+    BVerfGE 30, 227 (241) -- Vereinsname; [[BVerfG, Urt. v. 01.3.1979,
+    Az.: 1 BvR 532/77 u.a., Rn.
+    177]{.underline}](https://www.servat.unibe.ch/dfr/bv050290.html) =
+    BVerfGE 50, 290 (353 f.) -- Mitbestimmungsgesetz; [[BVerfG, Beschl.
+    v. 9.10.1991, Az.: 1 BvR 397/87, Rn.
+    16]{.underline}](https://www.servat.unibe.ch/dfr/bv084372.html) =
+    BVerfGE 84, 372 (378) -- Lohnsteuerhilfeverein; [[BVerfG, Urt. v.
+    10.6.2009, Az.: 1 BvR 706/08 u.a., Rn.
+    158]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/06/rs20090610_1bvr070608.html)
+    = 123, 186 (237); [[BVerfG, Beschl. v. 10.06.2009, Az.: 1 BvR 825/08
+    u.a., Rn.
+    37]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/06/rs20090610_1bvr082508.html)
+    = BVerfGE 124, 25 (34); demgegenüber für eine Herleitung der
+    Grundrechtsberechtigung juristischer Personen über Art. 19 Abs. 3 GG
+    Höfling, in Sachs (Hrsg.), GG-Kommentar, 9. Aufl. 2021, Art. 9 Rn.
+    26 f.
+
+[^17]: Ausführlich hierzu auch Bauer, in: Dreier, GG-Kommentar, 3. Aufl.
+    2013, Art. 9 Rn. 15 ff.; allgemein zur Grundrechtsberechtigung von
+    (EU-)Ausländer:innen Háuck, § 2, in diesem Lehrbuch.
+
+[^18]: BVerfG, NVwZ 2003, 556.
+
+[^19]: [[BVerfG, 9.10.1991, Az.: 1 BvR 397/87, Rn.
+    16]{.underline}](https://www.servat.unibe.ch/dfr/bv084372.html) =
+    BVerfGE 84, 372 (377 f.) -- Lohnsteuerhilfeverein.
+
+[^20]: Hierzu Höfling, in: Sachs, GG, 9. Aufl. 2021, Art. 9 Rn. 36 m. w.
+    N.
+
+[^21]: [[BVerfG, Urt. v. 1.3.1979, Az.: 1 BvR 532/77 u.a., Rn. 160
+    f.]{.underline}](https://openjur.de/u/177323.html) = BVerfGE 50, 290
+    (354 f.) -- Mitbestimmung.
+
+[^22]: Höfling, in: Sachs (Hrsg.), GG-Kommentar, 9. Aufl. 2021, Art. 9
+    Rn. 38 m. w. N.
+
+[^23]: Vgl. [[BVerfG, 9.10.1991, Az.: 1 BvR 397/87, Rn.
+    17]{.underline}](https://www.servat.unibe.ch/dfr/bv084372.html) =
+    BVerfGE 84, 372 (378 f.) - Lohnsteuerhilfeverein; zur Prüfung einer
+    als Ausgestaltung qualifizierten Regelung anhand des Grundsatzes der
+    Verhältnismäßigkeit: BVerfG NJW 2001, 2617 (2617 ff.).
+
+[^24]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    101]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (194).
+
+[^25]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    100]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (194).
+
+[^26]: Ausführlich hierzu Baudewin, NVwZ 2013, 1049.
+
+[^27]: Statt vieler Bauer, in: Dreier (Hrsg.), Grundgesetz-Kommentar, 3.
+    Aufl. 2013, Art. 9 Rn. 59.
+
+[^28]: So hat das BVerfG etwa in einer Kammerentscheidung die
+    Pflichtmitgliedschaft in einem genossenschaftlichen Prüfungsverband
+    bei hypothetischer Annahme einer Betroffenheit in Art. 9 III GG als
+    durch das Sozialstaatsgebot gerechtfertigt angesehen, BVerfG, NJW
+    2001, 2617 (2618).
+
+[^29]: [[BVerfG, Beschl. v. 15.6.1989, Az.: 2 BvL 4/87, Rn.
+    36]{.underline}](https://www.servat.unibe.ch/dfr/bv080244.html) =
+    BVerfGE 80, 244 (254) -- Vereinsverbot.
+
+[^30]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474/12 u. a., Rn. 102
+    f.]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (194 f.).
+
+[^31]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    105]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (196).
+
+[^32]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    106]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (196); [[BVerfG Beschl. v. 02.08.2019, Az.: 1 BvR
+    1099/16, Rn.
+    23.]{.underline}](http://www.bverfg.de/e/rk20190702_1bvr109916.html)
+
+[^33]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    107]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (197). Damit ist der Begriff, der gleichlautend
+    auch in Art. 2 I 1 GG verwendet wird, anders als dort nicht als
+    „Gesamtheit der Normen, die formell und materiell der Verfassung
+    gemäß sind" ([[BVerfGE 16.01.1957, Az.: 1 BvR 253/56, Rn. 26
+    ff.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1957/01/rs19570116_1bvr025356.html)
+    = BVerfGE 6, 32 (37 ff.). zu verstehen, sondern so wie der Begriff
+    der „freiheitlich demokratischen Grundordnung" in Art. 18 S. 1 GG
+    und Art. 21 II 1 GG.
+
+[^34]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn.
+    112]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (200).
+
+[^35]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474 u.a., Rn. 109
+    f.]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (198 f.).
+
+[^36]: Hierzu knapp Baudewin, NVwZ 2013, 1049 (1051); umfassend zum
+    Parteiverbot Shirvani, JZ 2014, 1074 m.w.N.
+
+[^37]: Vgl. zu den Grundrechtskonkurrenzen Brade, § 12, in diesem
+    Lehrbuch.
+
+[^38]: Schiffbauer, JZ 2019, 130 (131).
+
+[^39]: BVerfGE 54, 237 (251); [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR
+    1474/12 u.a., Rn.
+    98]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (192).
+
+[^40]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474/12 u.a., Rn.
+    88]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (189)
+
+[^41]: [[BVerfG, Beschl. v. 13.7.2018, Az.: 1 BvR 1474/12 u.a., Rn.
+    94]{.underline}](http://www.bverfg.de/e/rs20180713_1bvr147412.html)
+    = BVerfGE 149, 160 (191); ausführlich zu den Konkurrenzen auch
+    Schiffbauer, JZ 2019, 130 (132).

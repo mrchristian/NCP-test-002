@@ -1,0 +1,311 @@
+# § 4 Grundrechtsbindung
+
+**Autorin:** Sué González Hauck
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsfunktionen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung),
+> Grundrechtsberechtigung
+> [[natürlicher]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung)
+> und
+> [[juristischer]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen)
+> Personen
+>
+> **Lernziel:** Struktur und Hintergründe der Grundrechtsbindung der
+> deutschen Staatsgewalt verstehen
+
+Grundrechte gelten in dem Verhältnis zwischen Staat und Bürger:in und
+verleihen den Einzelnen gegenüber dem Staat subjektive Rechte.
+[[Grundrechtsberechtigt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung)
+sind daher zunächst natürliche Personen, in bestimmten Fällen auch
+[juristische
+Personen](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen)
+-- jedenfalls aber Private.[^1] Auf der anderen Seite dieser
+Rechtsbeziehung steht der Staat als Adressat der Grundrechte. Nur
+Hoheitsträger können direkt an die Grundrechte gebunden sein.
+
+**Klausurtaktik**
+
+In der Klausur wird die Grundrechtsbindung im Prüfungspunkt
+[[Grundrechtseingriff](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht)]{.underline}
+relevant.
+
+## A. Umfassende Grundrechtsbindung der Staatsgewalt
+
+Den Ausgangspunkt für die Grundrechtsbindung des Staates bildet **Art. 1
+III GG**: „Die nachfolgenden Grundrechte binden Gesetzgebung,
+vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht".
+Immer wenn sich eine Tätigkeit eindeutig einer der drei klassischen
+Gewalten zuordnen lässt, liegt hoheitliches Handeln vor und die
+Grundrechte sind zu beachten. Die Grundrechtsbindung des Staates ist
+aber noch umfassender und nicht auf die in Art. 1 III GG genannten,
+klassischen Formen der Ausübung von Hoheitsgewalt beschränkt. Deren
+explizite Aufzählung soll vielmehr deutlich machen, dass der
+Grundrechtsschutz gegenüber **allen Ausprägungen staatlichen Handelns**
+gilt. Insbesondere sollte die Grundrechtsbindung der gesetzgebenden
+Gewalt hervorgehoben werden, was zum Zeitpunkt der Entstehung des
+Grundgesetzes noch nicht selbstverständlich war.[^2]
+
+Auch **teleologische** und **systematische** Argumente sprechen für eine
+umfassende Grundrechtsbindung der Staatsgewalt. Die Grundrechtsbindung
+ist die Kehrseite des Umstands, dass staatliche Organe und
+Organisationen den Anspruch erheben können, dem Gemeinwohl zu dienen und
+damit im Namen aller Bürger:innen zu handeln. Deshalb ist staatliche
+Gewalt im Sinne des Art. 1 III GG jedes Handeln staatlicher Organe oder
+Organisationen.[^3]
+
+Nach der Rechtsprechung des BVerfG gelten die Grundrechte daher „nicht
+nur für bestimmte Bereiche, Funktionen oder Handlungsformen staatlicher
+Aufgabenwahrnehmung, sondern binden die staatliche Gewalt umfassend und
+insgesamt"[^4]. Der Staat ist also nicht nur dann an die Grundrechte
+gebunden, wenn er in Form eines Gesetzes, Verwaltungsaktes, einer
+Gerichtsentscheidung oder in einer anderen klar rechtsförmigen und einer
+der drei Staatsgewalten zuzuordnenden Handlungsform tätig wird. Auch bei
+**rein tatsächlichem Handeln** wie etwa Informationshandeln (zum
+Beispiel staatliche Warnungen) müssen Träger:innen öffentlicher Gewalt
+die Grundrechte beachten.[^5]
+
+## B. Grundrechtsbindung des Staates im Privatrecht
+
+Art. 1 III GG ist Ausdruck einer grundlegenden Unterscheidung zwischen
+dem Staat auf der einen und den Bürger:innen auf der anderen Seite.
+Private müssen sich grundsätzlich für ihr Handeln nicht rechtfertigen.
+Werden ihnen durch die Rechtsordnung Pflichten auferlegt, so bedarf das
+wiederum der Rechtfertigung. Nur mittelbar sind Private an die
+Grundrechte gebunden, da die Grundrechte sich auf die Auslegung und
+Anwendung privatrechtlicher Vorschriften auswirken (sogenannte
+[mittelbare
+Drittwirkung](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung)
+der Grundrechte).[^6] Der Staat dagegen handelt in treuhänderischer
+Aufgabenwahrnehmung für die Bürger:innen.
+
+### I. Private Organisations- und Handlungsformen
+
+Sobald der Staat eine Aufgabe an sich zieht und wahrnimmt, ist er dabei
+an die Grundrechte gebunden. Dies gilt unabhängig davon, in welcher
+Handlungs- und Rechtsform die Aufgabe wahrgenommen wird. Insbesondere
+kann sich der Staat nicht durch eine **Flucht ins Privatrecht** seiner
+Grundrechtsbindung entziehen. Der Staat kann private Organisations- und
+Handlungsformen zur Aufgabenwahrnehmung nutzen, bleibt dabei aber an die
+Grundrechte gebunden.[^7]
+
+### II. Öffentliche und gemischt-wirtschaftliche Unternehmen
+
+Steht ein Unternehmen vollständig im Eigentum der öffentlichen Hand, so
+ist sowohl das Unternehmen selbst als auch der öffentliche Träger, der
+die Anteile hält, unmittelbar an die Grundrechte gebunden. Dadurch wird
+eine effektive Grundrechtsbindung gewährleistet, die nicht durch die
+konkrete Ausgestaltung der gesellschaftsrechtlichen
+Einflussmöglichkeiten beeinträchtigt wird.[^8]
+
+Mit dem einflussreichen **Fraport-Urteil** hat das BVerfG eine
+unmittelbare Grundrechtsbindung auch für sogenannte
+gemischt-wirtschaftliche Unternehmen bejaht, wenn diese von der
+öffentlichen Hand beherrscht werden.[^9] Gemischt-wirtschaftliche
+Unternehmen sind solche, die sowohl öffentliche als auch private
+Anteilseigner:innen haben. Von der öffentlichen Hand „beherrscht" wird
+ein gemischt-wirtschaftliches Unternehmen in der Regel dann, wenn mehr
+als die Hälfte der Anteile im Eigentum der öffentlichen Hand
+stehen.[^10]
+
+**Examenswissen**
+
+Vor dem Fraport-Urteil war nicht geklärt, ob auch bei
+gemischt-wirtschaftlichen Unternehmen sowohl das Unternehmen selbst als
+auch der öffentliche Anteilseigner an die Grundrechte gebunden sind. Als
+Alternative wurde diskutiert, die Grundrechtsbindung allein der
+öffentlichen Anteilseigner:innen zu bejahen und die Bürger:innen damit
+auf die gesellschaftsrechtlichen Einflussmöglichkeiten zu verweisen.
+Dieser Option erteilte das BVerfG jedoch mit folgender Argumentation
+eine Absage: Die Frage nach der Grundrechtsbindung könne auch bei
+gemischt-wirtschaftlichen Unternehmen nur einheitlich bejaht werden.
+Eine Grundrechtsbindung könne nicht quotenweise realisiert werden.
+Plakativ gesagt kann also ein Unternehmen nicht etwa zu 60 % an die
+Grundrechte gebunden sein, wenn der Staat 60 % der Anteile hält. Auch
+sei es nicht ausreichend, eine Grundrechtsbindung allein der
+öffentlichen Anteilseigner:innen zu bejahen, da deren Einwirkungsrechte
+auf das Unternehmen oft selbst dann beschränkt sind, wenn eine Person
+die Mehrheit der Anteile hält. Schließlich sei zu bedenken, dass auch
+mehrere öffentliche Anteilseigner:innen an einem Unternehmen beteiligt
+sein können, sodass es äußerst mühsam und schwerfällig wäre, die eigenen
+Grundrechte gegenüber jede:r einzelnen Anteilseigner:in geltend zu
+machen.[^11]
+
+## C. Extraterritoriale Grundrechtsbindung
+
+Wie das BVerfG jüngst im **BND-Urteil** festgestellt hat, lässt sich
+Art. 1 III GG keine Einschränkung entnehmen, wonach die
+Grundrechtsbindung etwa von einem territorialen Bezug zum Bundesgebiet
+oder von der Ausübung spezifischer hoheitlicher Befugnisse abhängig
+wäre.[^12] Das Urteil betraf die sogenannte
+Ausland-Ausland-Fernmeldeaufklärung durch den Bundesnachrichtendienst
+(BND), also die Überwachung von Kommunikationsvorgängen zwischen
+Ausländer:innen im Ausland. Es waren also weder deutsche
+Staatsbürger:innen betroffen noch ging es um Tätigkeiten auf deutschem
+Hoheitsgebiet. Das BND-Urteil stellte klar, dass auch in diesen
+Konstellationen die deutsche Staatsgewalt an die Grundrechte des
+Grundgesetzes gebunden ist.
+
+**Weiterführendes Wissen zu anderen Ansichten zur extraterritorialen
+Grundrechtsbindung**
+
+Da sich für eine Einschränkung der Grundrechtsbindung auf das
+Hoheitsgebiet keine Anhaltspunkte im Wortlaut des Art. 1 III GG finden,
+mag es überraschen, dass die im BND-Urteil erfolgte Klarstellung erst im
+Jahr 2020 erfolgte und derart große Wellen schlug. Vor diesem Urteil
+wurden verschiedene Theorien vertreten, mit denen argumentiert wurde,
+dass insbesondere die Geheimdiensttätigkeit im Ausland, speziell die
+Ausland-Ausland-Fernmeldeaufklärung, nicht von der Bindung der deutschen
+Staatsgewalt an die Grundrechte umfasst sei. Die Geltung des
+Grundgesetzes sei auf das deutsche Territorium begrenzt. Weiterhin wurde
+gegen eine Grundrechtsbindung argumentiert, BND-Agent:innen handelten im
+Ausland als Private, da sie in einem anderen Staat dessen Hoheitsgewalt
+unterlägen und nicht selbst Hoheitsgewalt ausübten.[^13]
+
+**Examenswissen**
+
+Das BVerfG stützt das im BND-Urteil gewonnene Ergebnis im Wesentlichen
+auf folgende Argumente[^14]: Das Grundgesetz enthalte in Art. 1 II GG
+ein klares Bekenntnis zu der **Universalität der Menschenrechte** und
+stelle dieses Bekenntnis in den Zusammenhang mit internationalen
+Menschenrechtsgewährleistungen. Diesem Prinzip widerspräche es, wenn
+Grundrechte außerhalb des Staatsgebiets der Bundesrepublik nicht
+gälten.[^15]
+
+Eine territoriale Einschränkung des Grundrechtsschutzes lehnte das
+BVerfG auch vor dem Hintergrund der **Missbrauchsgefahren** ab, die sich
+daraus ergeben, dass durch staatliche Kooperation -- gerade und
+insbesondere auf dem Gebiet der Geheimdienstkooperation --
+grundrechtliche Bindungen unterlaufen werden können.[^16]
+
+Ergänzend zieht das BVerfG die Entstehungsgeschichte des Grundgesetzes
+heran. Zwar sei eine extraterritoriale Geltung nicht explizit Gestand
+der Beratungen gewesen; jedoch spreche der in Abkehr von der
+**nationalsozialistischen Gewalt- und Willkürherrschaft** formulierte
+Anspruch eines umfassenden Grundrechtsschutzes dafür, dass die
+Grundrechte immer dann schützen sollen, wenn der deutsche Staat handelt
+und damit potenziell Schutzbedarf auslösen könne -- unabhängig davon, an
+welchem Ort und gegenüber wem.[^17]
+
+Mit dem BND-Urteil ist also entschieden, dass die Grundrechte zumindest
+in ihrer Abwehrfunktion keiner territorialen Einschränkung unterliegen.
+Konsequenzen hat das nicht nur für die Tätigkeit des BND, sondern vor
+allem auch für Auslandseinsätze der Bundeswehr.
+
+> **Beispiel:** Für Auslandseinsätze der Bundeswehr folgt daraus, dass
+> deutsche Soldat:innen am Horn von Afrika Pirat:innen nur mit einer
+> Rechtsgrundlage festnehmen dürfen, die den Anforderungen der Art. 2 II
+> 2, 104 GG genügt.[^18]
+
+Offen gelassen hat das BVerfG bisher, ob die extraterritoriale
+Grundrechtsbindung nur in abwehrrechtlichen Konstellationen gilt oder
+auch bei anderen
+[[Grundrechtsfunktionen](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung)
+greift.]{.underline}[^19] Nach wie vor ungeklärt und umstritten ist dies
+insbesondere für
+[[Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten).[^20]
+Einige Überlegungen sprechen gegen [[extraterritoriale
+Schutzpflichten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Schutzpflichten#Anker:Extraterritoriale_Schutzpflichten).
+Zum einen begründen Schutzpflichten -- anders als Abwehrrechte -- eine
+Handlungspflicht des Staates. Diese stünde in Konflikt mit dem
+völkerrechtlichen Verbot der Einmischung in die inneren Angelegenheiten
+eines anderen Staates. Zum anderen sind Schutzpflichten eng mit dem auf
+das Staatsgebiet bezogenen und begrenzten staatlichen Gewaltmonopol
+verknüpft.
+
+> **Beispiel:** Eine verwaltungsgerichtliche Entscheidung bejahte jüngst
+> eine über die deutsche Staatsgrenze hinauswirkende Schutzpflicht für
+> das Leben und die körperliche Unversehrheit der Familienmitglieder
+> eines IS-Kämpfers.[^21] Allerdings in einer Sonderkonstellation: die
+> Antragsteller:innen waren deutsche Staatsbürger:innen -- anders als
+> die meisten der Beschwerdeführenden in dem BND-Urteil des BVerfG.
+> Gegenüber deutschen Staatsbürger:innen ist der Staat
+> grundrechtsgebunden -- im In- wie im Ausland.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Die deutsche Staatsgewalt in all ihren Ausprägungen ist umfassend an
+  die Grundrechte gebunden.
+
+- Nicht an die Grundrechte gebunden sind grundsätzlich Private.
+
+- Die Staatsgewalt bleibt auch dann an die Grundrechte gebunden, wenn
+  sie sich der Formen des Privatrechts bedient.
+
+- Auch im Ausland sind deutsche Hoheitsträger, insbesondere der
+  Bundesnachrichtendienst und die Bundeswehr, an die Grundrechte
+  gebunden.
+
+## Weiterführende Studienliteratur
+
+- Elke Gurlit, Grundrechtsbindung von Unternehmen, NZG 2012, S. 249--255
+
+- Robert Uerpmann-Wittzack, Der offene Rechtsstaat und seine Freunde,
+  Jura 2020, S. 953--961
+
+[^1]: Siehe hierzu die Kapitel Grundrechtsberechtigung Allgemein
+    González Hauck, § 2 und Grundrechtsberechtigung Juristischer
+    Personen Ramson, § 3, in diesem Lehrbuch.
+
+[^2]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    90]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html#abs90).
+
+[^3]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    47]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs47).
+
+[^4]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    47]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs47).
+
+[^5]: [[BVerfG, Beschl. v. 26.6.2002, Az.: 1 BvR 558, 1428/91, Rn. 40
+    ff]{.underline}](https://www.servat.unibe.ch/dfr/bv105252.html#Rn040).
+
+[^6]: Siehe zur mittelbaren Drittwirkung Wienfort, § 9, in diesem
+    Lehrbuch.
+
+[^7]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    48]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs48).
+
+[^8]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    50]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs50).
+
+[^9]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    49](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs49).]{.underline}
+
+[^10]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    53](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs53).]{.underline}
+
+[^11]: [[BVerfG, Urt. v. 22.2.2011, Az.: 1 BvR 699/06, Rn.
+    52](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2011/02/rs20110222_1bvr069906.html#abs52).]{.underline}
+
+[^12]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    88.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html#abs88)
+
+[^13]: Für einen Überblick über die vertretenen Theorien und
+    vorgebrachten Argumente m.w.N. siehe Hölscheidt, Jura 2017, 148, 150
+    f.
+
+[^14]: Eine ausführliche Darstellung der Argumentation des BVerfG und
+    des Kontexts des BND-Urteils findet sich bei Uerpmann-Wittzack, Jura
+    2020, 953 (953 ff.).
+
+[^15]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    94--96.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html#abs94)
+
+[^16]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    96.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html#abs96)
+
+[^17]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    89.]{.underline}](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/05/rs20200519_1bvr283517.html#abs89)
+
+[^18]: Uerpmann-Wittzack, Jura 2020, 953 (956).
+
+[^19]: Siehe zu den Grundrechtsfunktionen Ruschemeier, § 1, in diesem
+    Lehrbuch.
+
+[^20]: Siehe zu extraterritorialen Schutzpflichten Ruschemeier/Senders,
+    § 8 A.III., in diesem Lehrbuch. Eingehend und instruktiv dazu auch
+    Uerpmann-Wittzack, Jura 2020, 953 (956 f.).
+
+[^21]: [[VG Berlin, Beschl. v. 10.7.2019, Az.: 34 L
+    245.19]{.underline}](https://gesetze.berlin.de/bsbe/document/JURE190009142);
+    [[OVG Berlin-Brandenburg, Beschl. v. 6.11.2019, Az.: OVG 10 S
+    43.19.]{.underline}](https://gesetze.berlin.de/bsbe/document/MWRE190003800)

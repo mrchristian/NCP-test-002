@@ -1,0 +1,1356 @@
+# § 24 Digitalität & Privatsphäre
+
+Die **Privatsphäre** wird aus dem allgemeinen Persönlichkeitsrecht
+[[abgeleitet]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Privatsphäre)
+und schützt einen Raum der Privatheit, des Höchstpersönlichen, des
+Eigenen, der anderen nicht zugänglich ist. Hieraus haben sich
+unterschiedliche Grundrechte entwickelt, die den privaten Bereich auf
+unterschiedliche Weise spezifizieren. Das [[Grundrecht aus Art. 13
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG)
+schützt den konkreten **physischen** Rückzugsraum (insbesondere die
+Wohnung). Hingegen werden alle Arten der **Kommunikation** vom Brief bis
+zur digitalen Nachricht über [[Art. 10
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_der_Kommunikation_-_Art._10_GG)
+geschützt.
+
+Der Schutz der Privatsphäre wird schwieriger, je mehr Daten es gibt, aus
+denen sich Informationen über Personen gewinnen lassen. Diese
+Informationen können sich aus dem Inhalt der Kommunikation mit anderen,
+der Ausgestaltung und Nutzung des eigenen räumlichen Rückzugsortes,
+gespeicherten Daten auf digitalen Endgeräten oder aus Internetquellen
+ergeben. Aufgrund der **„Digitalität"**[^1] von Staat und Gesellschaft
+sind elektronisch gespeicherte Informationen schneller und in größerer
+Anzahl verfügbar. Durch technische Entwicklungen kann sich auch die
+Intensität von Grundrechtseingriffen erhöhen, zum Beispiel durch die
+vollautomatisierte Auswertung großer Datenmengen. Dabei ist die
+Privatsphäre sowohl durch zunehmende staatliche Ermittlungs- und
+Überwachungstätigkeit aus abwehrrechtlicher Perspektive als auch durch
+die Datensammlung großer Digitalkonzerne nach objektiven
+Grundrechtsmaßstäben gefährdet.
+
+In den letzten Jahrzehnten hat das BVerfG verschiedene Grundrechte
+gestärkt und **ausdifferenziert**, um auf besondere Bedrohungsszenarien
+der Datenverarbeitung durch Großcomputer zu reagieren. Bereits in seinem
+Urteil zur Volkszählung aus dem Jahr 1983 begründete das Gericht das
+[[Grundrecht auf informationelle
+Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung).
+Der passive Schutz der Privatsphäre wird ergänzt durch die aktive
+Gestaltung personenbezogener Daten. Auch das vom EuGH übernommene
+[[Recht auf
+Vergessenwerden]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Recht_auf_Vergessen)
+gibt den Betroffenen das Recht, Daten über die eigene Person zu
+beeinflussen. Hingegen steht das [[Recht auf Vertraulichkeit und
+Integrität informationstechnischer
+Systeme]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme)
+eher in der Tradition eines abgeschirmten Privatsphärenschutzes; es
+schützt lediglich persönliche digitale Systeme.
+
+Die **Sicherheitsgesetzgebung** der letzten Jahre verfolgte oft das
+Ziel, die Kompetenzen von Polizei und Geheimdiensten auszuweiten, um so
+immer tiefer in die Privatsphäre der Bürger:innen eingreifen zu können.
+Die Änderung des Bundeskriminalamtgesetzes (BKAG), zur Antiterrordatei,
+zu den Befugnissen des Bundesnachrichtendienstes (BND) oder die
+erweiterte Nutzung von Bestandsdaten wurden vom BVerfG für
+verfassungswidrig erklärt. Eingriffe in die Privatsphäre liegen im
+Spannungsfeld der Argumentationslinien nach mehr Sicherheit einerseits
+und der Erhaltung von Freiheitsrechten andererseits und sind deshalb oft
+Gegenstand politischer Debatten.
+
+# § 24.1 Vertraulichkeit der Kommunikation -- Art. 10 GG
+
+**Autor:** [[Maximilian
+Petras]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Maximilian.Petras)
+
+> **Notwendiges Vorwissen:**
+> [[Grundrechtsberechtigung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung),
+> [[Grundrechtsbindung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung),
+> [[Freiheitsgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Konkurrenzen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen),
+> [[Grundrecht auf informationelle
+> Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung),
+> [[IT-Grundrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme)
+>
+> **Lernziel:** Brief-, Post- und Fernmeldegeheimnis verstehen und
+> voneinander abgrenzen können
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+[[Art. 10
+GG]{.underline}](https://www.gesetze-im-internet.de/gg/art_10.html)
+gewährleistet die Privatheit der individuellen Kommunikation auf
+Distanz.[^2] Hierbei soll verhindert werden, dass der freie Fluss des
+Informationsaustausches zwischen den Bürger:innen durch die Sorge um die
+Möglichkeit einer staatlichen Überwachung gehemmt wird.[^3] Gerade wenn
+Telekommunikationseinrichtungen genutzt werden, ist die Kommunikation
+einer besonderen Gefährdung der Kenntnisnahme durch Dritte ausgesetzt
+und erfordert einen besonderen Schutz.[^4]
+
+## A. Schutzbereich
+
+### I. Sachlicher Schutzbereich
+
+Art. 10 GG schützt drei unterschiedliche Kommunikationsformen: das
+Postgeheimnis, das Briefgeheimnis und das Fernmeldegeheimnis.
+
+#### 1. Brief- und Postgeheimnis
+
+Das **Briefgeheimnis** spezifiziert den Schutz der Privatheit der
+Sendung selbst. Geschützt wird jede individuelle Mitteilung, unabhängig
+ob es sich um einen Brief, ein Paket oder eine Postkarte handelt.[^5]
+Der Schutz gilt unabhängig von der befördernden Organisation.[^6]
+
+Das **Postgeheimnis** begründet eine [[Schutzpflicht des
+Staates]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Einführung#Anker:Schutzpflichten)
+gegenüber den Kommunikationsteilnehmer:innen.[^7] Der Staat muss
+gewährleisten, dass die Privatheit der Kommunikation auch bei privaten
+Unternehmen gewahrt wird. Eine einfachgesetzliche Konkretisierung des
+Postgeheimnisses findet sich in [[§ 39
+Postgesetz]{.underline}](https://www.gesetze-im-internet.de/postg_1998/__39.html).
+
+**Weiterführendes Wissen**
+
+Früher war die komplette Postbeförderung staatlich organisiert. Weil die
+Exekutive hier das Monopol besaß, wurde das Grundrecht des
+Postgeheimnisses geschaffen. In den letzten Jahren ist die Bundespost
+privatisiert worden. Außerdem sind mehrere private Anbieter auf den
+Markt gekommen. Was daraus für das Postgeheimnis in Art. 10 GG folgt,
+ist umstritten.[^8] Zumindest [Art. 87f I
+GG](https://www.gesetze-im-internet.de/gg/art_87f.html) deutet darauf
+hin, dass es sich bei dem Markt der Telekommunikation um eine besondere
+Konstellation handelt und der Staat diese über entsprechende
+Schutzpflichten garantieren muss.[^9]
+
+**Klausurtaktik**
+
+Zwischen Post- und Briefgeheimnis kann es zu **Überschneidungen**
+kommen, wobei kein Vorrangverhältnis, sondern
+[[Idealkonkurrenz]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen#Anker:Idealkonkurrenz)
+besteht.[^10] Für die Klausur wird das eher [[weniger
+Auswirkungen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen#Anker:Fallbearbeitung)
+haben und die Grundrechte sollten hintereinander geprüft werden.
+
+#### 2. Fernmeldegeheimnis
+
+Aufgrund der zunehmenden Digitalisierung der Kommunikation ist das
+Fernmeldegeheimnis inzwischen wichtiger als Brief und Post. Gerade hier
+sind Informationen besonders leicht durch externe Personen zu erlangen
+und auszuwerten.[^11] Das Fernmeldegeheimnis schützt die Kommunikation
+über Telekommunikationseinrichtungen (Telefon, Internet) unabhängig von
+dessen Inhalt.[^12] Die kommunizierenden Personen sind durch Art. 10 GG
+so zu stellen als wären sie anwesend.[^13] Nicht geschützt ist
+Massenkommunikation (an eine beliebig große Öffentlichkeit).
+
+Gleichzeitig sind auch die **Umstände** der Kommunikation geschützt.
+Dazu gehört insbesondere, ob, wann und wie oft zwischen welchen Personen
+Nachrichten ausgetauscht worden sind.[^14] Auch aus diesen Daten lassen
+sich wesentliche Informationen über eine Person gewinnen, selbst wenn
+die Inhalte der Kommunikation nicht bekannt sind.
+
+> **Beispiel:** A ruft bei seiner Psychotherapeutin an, um einen Termin
+> zu vereinbaren. Die konkreten Gesprächsinhalte sind den überwachenden
+> Behörden nicht bekannt. Aber die Tatsache, dass psychische Hilfe in
+> Anspruch genommen werden muss, ist eine weitreichende Information.
+
+Der Schutz des Art. 10 GG reicht nur solange, wie der **Vorgang der
+Kommunikation** andauert, da mit Ankunft bei dem:der Empfänger:in die
+typischen Gefahren des nicht beherrschbaren Kommunikationsvorgangs
+entfallen.[^15]
+
+**Weiterführendes Wissen**
+
+Speziell bei E-Mails geht das BVerfG davon aus, dass der
+Kommunikationsvorgang andauert, solange die Mails noch auf dem
+Mailserver des Providers gespeichert sind.[^16] Überhaupt ist die
+Abgrenzung, wann der Vorgang noch andauert und wann er schon vorbei ist,
+in der Praxis häufig schwierig.[^17]
+
+> **Beispiel:** Die Polizei überwacht die Telefongespräche und
+> Bewegungsdaten eines Verdächtigen, die jener über sein Mobiltelefon
+> vornimmt. In diesem Fall ist Art. 10 GG einschlägig. Sobald die
+> Polizei aber die Wohnung durchsucht und das Handy mitnimmt, um die
+> Daten auszulesen, wäre Art. 10 GG nicht mehr einschlägig.
+
+Der Schutz von Art. 10 GG gilt in **örtlicher Hinsicht** auch für
+Ausländer:innen im Ausland. Die deutsche Staatsgewalt ist hier schon
+wegen Art. 1 III GG [[umfassend
+gebunden]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsbindung#Anker:Extraterritorial).[^18]
+
+Den Staat trifft gegenüber privaten Telekommunikationsanbietern eine
+Schutzpflicht. Diese wird primär über einfachgesetzliche Normen, wie [§
+88 TKG](https://www.gesetze-im-internet.de/tkg_2004/__88.html), [§§ 201
+ff. StGB](https://dejure.org/gesetze/StGB/201.html) oder [§ 39
+PostG](https://www.gesetze-im-internet.de/postg_1998/__39.html) erfüllt.
+Gleichzeitig entfaltet Art. 10 GG gegenüber privaten Anbietern von
+Telekommunikation eine [mittelbare
+Drittwirkung](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung).[^19]
+
+### 
+
+### II. Persönlicher Schutzbereich
+
+Bei Art. 10 GG handelt es sich nicht um ein sogenanntes
+[[„Deutschengrundrecht"]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung#Anker:Jedermann).[^20]
+Deshalb sind auch Ausländer:innen geschützt. Inländische juristische
+Personen sind gemäß Art. 19 III GG [[ebenfalls
+geschützt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtsberechtigung_Juristischer_Personen),
+was auch für juristische Personen aus der EU gilt.[^21]
+
+## B. Eingriff
+
+Ein Eingriff ist jede „Kenntnisnahme, Aufzeichnung und Verwertung von
+kommunikativen Daten"[^22] durch staatliche Stellen.
+
+**Examenswissen**
+
+Ein solcher Eingriff kann ausnahmsweise entfallen, wenn die Daten
+technisch bedingt miterfasst, aber sofort danach **spurenlos
+ausgesondert** werden.[^23]. Für den staatlichen Eingriff reicht es
+auch, wenn private Telekommunikationsanbieter:innen verpflichtet werden,
+die Daten für eine potentielle staatliche Durchsuchung zu speichern, wie
+dies bei der sogenannten **Vorratsdatenspeicherung** der Fall ist.[^24]
+
+Typischerweise bleibt der Eingriff selbst aufgrund der Heimlichkeit der
+Maßnahme von den Betroffenen unbemerkt.
+
+**Klausurtaktik**
+
+In der Zulässigkeit der Verfassungsbeschwerde wird dieser Punkt bei der
+Betroffenheit (selbst und gegenwärtig) der Maßnahme relevant. Gerade
+wenn sich die Verfassungsbeschwerde gegen ein Gesetz wendet, dass
+lediglich die Kompetenz für Überwachungsmaßnahmen enthält, ist wegen der
+Heimlichkeit nicht klar, ob überhaupt überwacht worden ist. Deshalb
+fordert das BVerfG nur, dass die Beschwerdeführer:in mit einiger
+Wahrscheinlichkeit geltend machen kann, durch die Überwachungsmaßnahme
+betroffen zu sein.[^25]
+
+Gerade nicht geschützt ist das **Vertrauen der
+Kommunikationspartner:innen** untereinander. Sofern eine beteiligte
+Person eine andere Person heimlich mithören lässt, fällt dies nicht
+unter den Schutz des Art. 10 GG, da hier die
+Telekommunikationseinrichtung selbst intakt ist.[^26] Die Betroffenen
+sind hier durch das [[Grundrecht auf informationelle
+Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung)
+geschützt.[^27]
+
+## C. Rechtfertigung
+
+### I. Einschränkbarkeit
+
+Gemäß Art. 10 II 1 GG bedürfen Eingriffe in das Grundrecht einer
+gesetzlichen Grundlage, die ausreichend **bestimmt** sein muss.[^28] Die
+Voraussetzungen an eine solche Norm hat das BVerfG aus dem
+Volkszählungsurteil mit dem dort geschaffenen [[Grundrecht auf
+informationelle
+Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung)
+übertragen. Voraussetzungen und Umfang der Eingriffsermächtigungen
+müssen sich klar und für einzelne Personen erkennbar aus dem Gesetz
+ergeben, wobei insbesondere der Zweck der Maßnahme aufgeführt werden
+muss.[^29] Auch die Befugnisse der Geheimdienste müssen sich hinreichend
+klar aus dem Gesetz ergeben, weil diese verdeckt und somit besonders
+intransparent arbeiten.[^30] Zweckänderungen bedürfen wiederum der
+gesetzlichen Grundlage.
+
+**Examenswissen**
+
+In den zugrundeliegenden Normen der Sicherheitsbehörden müssen zum
+Beispiel Gesamthaushalt, Personalstärke, konkrete Befugnisse zur
+Überwachung sowie die interne Verteilung der Verantwortlichkeiten
+enthalten sein. Speziell für die Überwachung bestimmter Personen müssen
+konkrete Eingriffsschwellen definiert werden.[^31] In Bezug auf die
+**Übermittlung von Geheimdienstdaten** an ausländische Geheimdienste
+muss zum Beispiel ein hinreichend gewichtiges Rechtsgut kombiniert mit
+einer konkretisierten Gefahrenlage oder einem hinreichend
+konkretisierten Tatverdacht vorliegen.[^32]
+
+### II. Grenzen der Einschränkbarkeit
+
+Zunächst muss bei der Prüfung der Angemessenheit eines Eingriffs auf den
+Sinn und Zweck des Art. 10 GG abgestellt werden. Geschützt wird der
+freie Informationsfluss zwischen den Bürger:innen. Gerade auf der Ebene
+der Verhältnismäßigkeit ergeben sich nach dem BVerfG verschiedene
+konkrete Vorkehrungen für die **Rechtfertigung** der jeweiligen
+Maßnahmen.
+
+**Klausurtaktik**
+
+In der Klausur sind die folgenden Kriterien zu berücksichtigen: die
+Gewichtung des durch eine Überwachungsmaßnahme geschützten Rechtsgutes,
+Sicherungen durch Verfahren (vor allem Kontrolle durch Gericht), Wahrung
+der Intimsphäre, Löschpflichten und Grundsätze der Zweckbindung.[^33]
+
+Bei der Angemessenheitsprüfung muss die **Schwere** der individuellen
+Überwachungsmaßnahme bestimmt werden. Der Eingriff ist intensiver,
+sofern eine Person gezielt überwacht wird, als wenn Kommunikationsströme
+im Rahmen der strategischen Überwachung im Ausland ganz allgemein auf
+bestimmte Schlagwörter gescannt werden.[^34] Gleichzeitig können mehrere
+Überwachungsmaßnahmen (zum Beispiel durch unterschiedliche Behörden)
+zusammentreffen, wodurch die Eingriffsintensität insgesamt erhöht wird
+(additiver Grundrechtseingriff, Überwachungsgesamtrechnung).[^35] Gerade
+im Zuge jüngst ausgeweiteter Überwachungsbefugnisse wird eine
+Überwachungs-Gesamtbilanz [[wieder
+diskutiert]{.underline}](https://netzpolitik.org/2021/ueberwachungsgesamtrechnung-das-geflecht-aus-gesetzen-bleibt-undurchsichtig).[^36]
+
+Betroffene Personen haben aufgrund von Art. 10 GG einen Anspruch auf
+Kenntnis von Maßnahmen der Fernmeldeüberwachung. Daraufhin folgen Rechte
+auf Löschung und Berichtigung.[^37]
+
+**Examenswissen**
+
+In Art. 10 II 2 GG findet sich ein qualifizierter Gesetzesvorbehalt, der
+heimliche Eingriffe in die Telekommunikation durch die **Geheimdienste**
+möglich macht und gleichzeitig das [[Grundrecht aus Art. 19 IV
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Justiz_%26_Verfahren/_Rechtsschutz_-_Art._19_IV_GG)
+einschränkt.[^38] Behördliche Überwachung muss einer kontinuierlichen,
+unabhängigen Rechtskontrolle unterliegen, da hier individueller
+Rechtsschutz schwer zu erlangen ist.[^39]
+
+Ein **Richtervorbehalt** wie in [[Art. 13
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG)
+ist in Art. 10 GG gerade nicht enthalten.[^40] Ausnahmsweise kann sich
+ein solcher jedoch aus der Schwere des Eingriffs ergeben.[^41]
+
+Speziell bei anlassloser Massenüberwachung im Ausland ergeben sich
+einige besondere Anforderungen. Zwar ist bei der Prüfung der
+Verhältnismäßigkeit zu berücksichtigen, dass die Überwachung im Ausland
+weniger schwer wiegt als im Inland, da die überwachten Personen nicht
+gleichzeitig der deutschen Staatsgewalt ausgesetzt sind.[^42] Allerdings
+ist die anlasslose Massenüberwachung gleichzeitig sehr weitreichend,
+weil viele Bereiche des Alltages digitalisiert sind und die Menge der
+kommunizierten Daten beständig wächst. Mag die Überwachung zunächst
+anlasslos erfolgen, können die Daten mittels Sprach- und Bilderkennung
+automatisch individualisiert werden.[^43] Gleichzeitig müsse die
+Auslandsüberwachung möglichst breit erfolgen, um die für die
+Handlungsfähigkeit der Bundesrepublik notwendigen Informationen zu
+erlangen.[^44] All das bedeutet nicht, dass die Überwachung rechtlich
+nicht eingehegt wird. Im Gegenteil hat das Bundesverfassungsgericht hier
+zahlreiche Kriterien wie zum Beispiel Filtertechniken, spezifische
+Zwecke der Maßnahmen, geographische Begrenzungen oder Vorgaben für
+Löschpflichten festgelegt.[^45]
+
+## 
+
+## D. Konkurrenzen
+
+Die informationelle Selbstbestimmung wird wegen des spezielleren
+Anwendungsbereiches von Art. 10 GG durch diesen verdrängt.[^46]
+
+Das [[Recht auf Integrität und Vertraulichkeit informationstechnischer
+Systeme]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Vertraulichkeit_und_Integrität_informationstechnischer_Systeme)
+oder der Schutz aus [[Art. 13
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG)
+ist gegenüber Art. 10 GG vorrangig einschlägig, wenn die Nachricht im
+Herrschaftsbereich der Empfänger:in angekommen ist.[^47]
+
+> **Beispiel:** Der Brief ist in der Wohnung oder die Nachricht auf dem
+> Smartphone angekommen und wird dort gespeichert.
+
+Gegebenenfalls kann zusätzlich das über das Recht auf freie Entfaltung
+der Persönlichkeit geschützte Recht am eigenen Wort oder Bild (je nach
+Kommunikation) einschlägig sein.
+
+> **Beispiel:** Der Schutz aus Art. 10 GG entfällt, weil eine der
+> Kommunikationsteilnehmer:innen die Polizei mithören lässt.
+
+## E. Europäische und internationale Bezüge
+
+In der europäischen Grundrechte-Charta schützt Art. 7 GRCh die
+Privatsphäre und explizit auch die Privatheit der „Kommunikation". Genau
+wie in Art. 10 GG wird hier die Kommunikation unter Abwesenden
+geschützt, allerdings unabhängig von dem verwendeten Medium.[^48]
+
+Gleiches gilt für Art. 8 EMRK, der von „Korrespondenz" spricht.[^49]
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Art. 10 GG schützt die Privatheit der individuellen Kommunikation per
+  Brief oder digitaler Endgeräte.
+
+- Art. 10 GG gilt nur während des Kommunikationsvorganges selbst.
+
+- Zur Rechtfertigung eines Eingriffs (Schranken-Schranken) muss der
+  Gesetzgeber zahlreiche Verfahrensvorgaben einhalten.
+
+## Weiterführende Studienliteratur
+
+- Franziska Bantlin, Grundrechtsschutz bei Telekommunikationsüberwachung
+  und Online-Durchsuchung, JuS 2019, S. 669--673
+
+- Friedrich Schoch, Der verfassungsrechtliche Schutz des
+  Fernmeldegeheimnisses (Art. 10 GG), Jura 2011, S. 194--204
+
+- Robert Uerpmann-Wittzack, Der offene Rechtsstaat und seine Freunde,
+  Jura 2020, S. 953--961
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+# § 24.4 Vertraulichkeit und Integrität informationstechnischer Systeme
+
+**Autor:** [[Maximilian
+Petras]{.underline}](https://de.wikibooks.org/wiki/Benutzer:Maximilian.Petras)
+
+> **Notwendiges Vorwissen:** [[Prüfung eines
+> Freiheitsgrundrechts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Recht auf freie Entfaltung der
+> Persönlichkeit]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG),
+> [[Grundrecht auf informationelle
+> Selbstbestimmung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Informationelle_Selbstbestimmung)
+>
+> **Lernziel:** Grundrecht auf Vertraulichkeit und Integrität
+> informationstechnischer Systeme verstehen und von anderen
+> Gewährleistungen abgrenzen können
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Das Grundrecht auf Vertraulichkeit und Integrität
+informationstechnischer Systeme (teilweise etwas unpräzise als
+„Computergrundrecht" bezeichnet) wurde vom BVerfG als Ausformung des
+Persönlichkeitsrechts vor dem Hintergrund neuer Persönlichkeitsgefahren
+formuliert.[^50] Es schützt davor, dass digitale Endgeräte heimlich
+überwacht werden. Das BVerfG hielt den Schutz bestehender Grundrechte
+nicht für ausreichend, da so viele private Aspekte unserer
+Persönlichkeit auf Smartphone oder Computer zu finden sind, dass eine
+Überwachung sehr viel über die betroffene Person aussagt.
+
+**Weiterführendes Wissen**
+
+Das BVerfG hielt es für notwendig, die Dogmatik weiter zu entwickeln,
+weil digitale Endgeräte omnipräsent sind. Faktisch ist ein großer
+Bereich gesellschaftlicher Teilhabe nur über digitale Kommunikation
+möglich. Gusy spricht hier anschaulich von einer „Informations- und
+Kommunikationsgesellschaft"[^51]. Dass ein erhöhter Schutzbedarf
+besteht, war auch in der Literatur unumstritten, allerdings war unklar,
+ob hierfür tatsächlich ein neues Grundrecht notwendig war. Teilweise
+wurde die informationelle Selbstbestimmung als ausreichend empfunden, da
+es letztendlich auch um den Schutz (einer größeren Menge) Daten
+gehe.[^52] Wegen der ebenfalls bestehenden Schwächen der
+informationellen Selbstbestimmung wurde auch eine Anknüpfung an das
+Persönlichkeitsrecht unter Einbeziehung von Art. 8 EMRK
+vorgeschlagen.[^53] Andererseits könnte das neue Grundrecht auch so
+gelesen werden, dass eine rein abwehrrechtliche Perspektive der
+sonstigen digitalen Grundrechte nicht ausreicht und es auch darum gehen
+muss, die Vertraulichkeit und Integrität der Systeme einer privaten
+Kommunikationsinfrastruktur freiheitsfördernd zu gestalten.[^54] Gerade
+die informationelle Selbstbestimmung ist -- trotz Ansätzen zu einem
+Systemdatenschutz -- auf die selbstbestimmte Kontrolle einzelner
+Datenverarbeitungen gerichtet.[^55] Wenn auf ein informationstechnisches
+System zugegriffen wird, ist nicht nur eine Vielzahl unterschiedlicher
+Datenbestände einsehbar, sondern gleichzeitig (z.B. durch den Zugriff
+auf Passwörter) der Zugriff auf externe Datenspeicher möglich.[^56]
+Dieses Gefährdungspotential lässt ich nur mit dem Grundrecht auf
+informationelle Selbstbestimmung nicht abbilden.
+
+## A. Schutzbereich
+
+### I. Sachlicher Schutzbereich
+
+Das Grundrecht bezieht sich auf **Systeme**, die so viele
+personenbezogene Daten der betroffenen Person enthalten, dass ein
+Zugriff auf das System einen Einblick in wesentliche Teile der
+Lebensgestaltung oder sogar ein aussagekräftiges Bild der Persönlichkeit
+der Person ermöglicht.[^57] Hierbei muss das System als eigenes genutzt
+werden, sodass eine gewisse Vertraulichkeits- und Integritätserwartung
+der Nutzer:in besteht.[^58] Geschützt wird also nicht nur das System
+selbst, sondern vor allem das **Vertrauen** darauf, dass ein
+eingesetztes System so funktioniert, wie es von der Nutzer:in erwartet
+werden kann.[^59] In den Schutz einbezogen sind auch Daten, die zwar auf
+externen Servern („Cloud") gespeichert werden, aber nur über das Gerät
+zugänglich sind.
+
+> **Beispiel:** Geschützt sind der eigene Laptop, das eigene Tablet oder
+> das persönliche Smartphone. Nicht geschützt wären öffentlich
+> zugängliche Computer in der Universität. Auch Smart-Home Geräte können
+> darunter fallen, wenn sie im WLAN hängen.
+
+Wichtig für die Eröffnung des Schutzbereiches ist der Eingriff auf das
+System über das Internet (zum Beispiel durch einen „Staatstrojaner" als
+verwendete Spähsoftware). Wenn die staatlichen Sicherheitsbehörden
+manuell in die Wohnung eindringen würden, um händisch Spähsoftware auf
+dem Computer der Zielperson zu installieren, wären eher das
+Persönlichkeitsrecht in der Dimension des Privatsphärenschutzes und der
+[[Schutz der Wohnung aus Art. 13
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG)
+relevant.[^60]
+
+**Weiterführendes Wissen**
+
+Weitgehend ungeklärt ist die Reichweite des Schutzes gegenüber
+Privaten.[^61] Die Frage wird umso drängender im Angesicht einer Netz-,
+Soft- und Hardwareinfrastruktur, die weitgehend von global agierenden,
+durch Geschäftsgeheimnisse notorisch intransparenten Konzernen zur
+Verfügung gestellt wird.
+
+### II. Persönlicher Schutzbereich
+
+Das Grundrecht findet auf alle natürlichen Personen Anwendung, da es aus
+dem Recht auf freie Entfaltung der Persönlichkeit hergeleitet wird.
+
+## B. Eingriff
+
+Ein Eingriff in den Schutzbereich liegt schon dann vor, wenn eine
+entsprechende Spähsoftware („Trojaner") auf dem Gerät installiert ist
+und noch keine Daten abgegriffen worden sind. Bereits jetzt ist die
+**Integrität** des Gerätes betroffen, da schon zu diesem Zeitpunkt
+beliebige Daten ausgelesen oder sogar verändert/gelöscht werden
+können.[^62] Im Gegensatz zu anderen Beeinträchtigungen digitaler
+Grundrechte ist der **heimliche** Eingriff hier der Normalfall. Das
+führt unter anderem zu den besonders hohen Anforderungen an die
+Rechtfertigung.
+
+## C. Rechtfertigung
+
+### I. Einschränkbarkeit
+
+Das Grundrecht auf Vertraulichkeit und Integrität
+informationstechnischer Systeme kann wegen der Herleitung aus Art. 2 I
+GG durch ein Gesetz beschränkt werden. Es handelt sich lediglich um
+einen [[einfachen
+Gesetzesvorbehalt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Einschränkbarkeit_des_Grundrechts_-_Schranken#Anker:EinfGesetzesvorbehalt).[^63]
+
+### II. Grenzen der Einschränkbarkeit
+
+Ein Eingriff in das Grundrecht auf Vertraulichkeit und Integrität
+informationstechnischer Systeme kann gerechtfertigt werden, solange die
+gesetzliche Grundlage bestimmte Anforderungen erfüllt. Auch hier steht
+das Gericht in seiner Tradition, gegenüber staatlicher Überwachung
+formelle Anforderungen und äußere Grenzen zu definieren.[^64]
+
+Die gesetzliche Grundlage muss dem
+[**[Bestimmtheitsgebot]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht/_Grenzen_der_Einschränkbarkeit_-_Schranken-Schranken#Anker:Bestimmtheit)
+entsprechen.[^65] Insbesondere müssen die tatbestandlichen
+Voraussetzungen der Eingriffsgrundlage klar herausgestellt werden.[^66]
+Gerade hier ist eine sorgfältige Beachtung des Bestimmtheitsgebotes
+besonders wichtig, da die Eingriffe heimlich erfolgen und wenigstens die
+Möglichkeit des Eingriffs bekannt sein soll. Ein Eingriff in das
+Grundrecht auf Vertraulichkeit und Integrität informationstechnischer
+Systeme ist nur zum Schutz **besonders hochwertiger Rechtsgüter**
+möglich, für deren Gefährdung tatsächliche Anhaltspunkte bestehen.[^67]
+
+> **Beispiel:** Hochwertige Rechtsgüter, die den Eingriff in ein
+> informationstechnisches System rechtfertigen würden, wären zum
+> Beispiel Leib, Leben, Freiheit der Person oder solche Güter der
+> Allgemeinheit, die staatliche Existenzgrundlagen sichern (kritische
+> Infrastruktur).
+
+Ein **heimlicher** Zugriff auf private Endgeräte ist nicht nur besonders
+**umfangreich** hinsichtlich der erlangten Daten, er gefährdet auch die
+Integrität des Rechners, da bestehende Sicherheitslücken ausgeweitet und
+die Dateien selbst durch den Staat verändert werden könnten.[^68]
+Deshalb steht der Eingriff unter **Richtervorbehalt**.[^69] Der
+Richtervorbehalt wird hier vor allem mit der Hochwertigkeit des
+betroffenen Rechtsguts, der Heimlichkeit der Maßnahme sowie mit der
+Schaffung vollendeter Tatsachen, wofür Rechtsschutz typischerweise nicht
+rechtzeitig möglich ist, begründet.[^70]
+
+Ein Eingriff in den Kernbereich der Lebensgestaltung
+([**[Intimsphäre]{.underline}**](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Sphären))
+muss durch den Staat von Anfang an vermieden werden.[^71] Sofern diese
+Daten unabsichtlich erhoben werden, muss durch geeignete Verfahren
+garantiert werden, dass sie anschließend wieder gelöscht werden.[^72]
+
+**Weiterführendes Wissen**
+
+Hier besteht folglich das Dilemma, dass die Daten erst sicher der
+Intimsphäre zugeordnet werden können, wenn sie durch die Behörden
+ausgewertet werden und somit bereits erhoben sind. Allerdings bleibt es
+laut BVerfG bei dem Vorrang der Nichterhebung. Deshalb muss im Sinne des
+„zweistufigen Schutzkonzeptes"[^73] gezielt nach Anhaltspunkten gesucht
+werden, ob die Intimsphäre berührt sein könnte.
+
+## D. Konkurrenzen
+
+**Art. 10 GG** ist immer dann einschlägig, wenn der Staat den
+Kommunikations**vorgang** selbst überwacht. Der Schutz reicht jedoch
+nicht so weit, dass auch die auf dem Endgerät gespeicherten Daten
+erfasst würden.[^74]
+
+**Weiterführendes Wissen**
+
+Ein Sonderproblem besteht hier bei der sogenannten
+„Quellen-Telekommunikationsüberwachung". Hier wird in das zur
+Kommunikation benutzte Geräte eingedrungen, weil die über das Internet
+verschickten Datenpakete verschlüsselt sind und von den
+Sicherheitsbehörden nicht gelesen werden können. In diesem Fall müsste
+auch das Grundrecht auf Vertraulichkeit und Integrität
+informationstechnischer Systeme greifen.[^75]
+
+Das Grundrecht auf Vertraulichkeit und Integrität
+informationstechnischer Systeme ist gegenüber dem [[Schutz der Wohnung
+aus Art. 13
+GG]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Digitalität_%26_Privatsphäre/_Wohnung_-_Art._13_GG)
+spezieller, sofern nicht die komplette Wohnung sondern lediglich der in
+der Wohnung stehende Computer überwacht wird. Darüber hinaus werden
+gerade kleine Geräte wie Laptops oder Smartphones nicht ständig in der
+Wohnung gelagert, sodass sie grundlegend geschützt werden müssen.[^76]
+Wenn allerdings über das Gerät eine Überwachung der Wohnung erfolgt
+(Kamera oder Mikrofon werden eingeschaltet), stellt das einen
+eigenständigen Eingriff in Art. 13 GG dar, der auch hieran gemessen
+werden muss.[^77]
+
+Das Recht auf freie Entfaltung der Persönlichkeit in Ausformung des
+Schutzes der **Privatsphäre** hilft ebenfalls nicht weiter, da die auf
+einem Endgerät gespeicherten Daten allen möglichen Sphären zugerechnet
+werden können.[^78]
+
+Ebenfalls ist das **Grundrecht auf informationelle Selbstbestimmung**
+wegen der besonders großen Menge betroffener Daten nicht
+einschlägig.[^79]
+
+## E. Europäische und internationale Bezüge
+
+Ein den Gehalt dieses Grundrechts erfassendes ähnliches Grundrecht auf
+GRCh- oder EMRK-Ebene gibt es nicht. Am ehesten würde der Schutz durch
+Art. 7, 8 GRCh garantiert werden. Sowohl in Bezug auf die gespeicherten
+Daten als auch ihren Privatsphärebezug. Gleiches gilt für Art. 8 EMRK.
+
+## Zusammenfassung: Die wichtigsten Punkte
+
+- Das „Grundrecht auf Vertraulichkeit und Integrität
+  informationstechnischer Systeme" schützt persönliche digitale
+  Endgeräte.
+
+- Für die Rechtfertigung eines Eingriffes müssen zahlreiche
+  Verfahrensvorkehrungen eingehalten werden.
+
+## Weiterführende Studienliteratur
+
+- Bernhard Wegener/Sven Muth, Das „neue Grundrecht" auf Gewährleistung
+  der Vertraulichkeit und Integrität informationstechnischer Systeme,
+  Jura 2010, S. 847--852
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+# § 24.5 Recht auf Vergessen
+
+**Autor:** Maximilian Petras
+
+> **Notwendiges Vorwissen:**
+> [[Freiheitsgrundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Prüfung_Freiheitsgrundrecht),
+> [[Europarechtliche Dimension der
+> Grundrechte]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht),
+> [[Konkurrenzen zwischen
+> Grundrechten]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Grundrechtskonkurrenzen),
+> [[allgemeines
+> Persönlichkeitsrecht]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG)
+>
+> **Lernziel:** das neue „Recht auf Vergessen" verstehen und in Kontext
+> zu anderen digitalen Grundrechten setzen
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+Für dieses Kapitel gibt es frei zugängliche interaktive Übungen. Halte
+einfach deine Smartphone-Kamera vor den Kasten mit den Punkten
+(QR-Code).
+
+Das Recht auf Vergessen ist eines der „jüngsten" Grundrechte. Es wurde
+vom BVerfG ausdrücklich formuliert, um auf neuartige Probleme öffentlich
+abrufbarer Informationen von Personen zu reagieren. In den
+Entscheidungen wird besonders deutlich, dass die Vorschriften des
+Grundgesetzes eng mit der Grundrechte-Charta der Europäischen Union
+(GRCh) verwoben sind.[^80] Das BVerfG hat anhand des Rechts auf
+Vergessen am selben Tag ähnliche Sachverhalte einmal anhand der
+europäischen Grundrechte-Charta[^81] und einmal anhand des
+Grundgesetzes[^82] beurteilt. Sofern das Recht auf Vergessen nur auf das
+Grundgesetz bezogen wird, handelt es sich um eine Fallgruppe des
+[[allgemeinen
+Persönlichkeitsrechts]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Selbstdarstellung)
+in dessen Ausformung des Rechts auf Selbstdarstellung.
+
+**Examenswissen**: Was wann einschlägig ist, bestimmt sich danach, ob
+reines EU-Recht (dann GRCh) oder vom deutschen Gesetzgeber mit eigenem
+Gestaltungsspielraum umgesetztes EU-Recht (dann Grundrechte) einschlägig
+ist. Zu den Hintergründen und der Einordnung in der Prüfung vgl. das
+[[Kapitel zur europarechtlichen Dimension des
+Grundrechtsschutzes]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:AnwendungGRCh).
+Vgl. dort auch die konkrete [[Behandlung in der
+Klausur]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Klausurtaktik).[^83]
+Dabei erfolgt die Prüfung der Charta-Grundrechte ähnlich zu den
+Freiheitsgrundrechten des Grundgesetzes, weicht jedoch [[an einigen
+Stellen]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:PrüfungGRCh)
+von dieser ab.
+
+**Weiterführendes Wissen**
+
+Der konkrete Hintergrund dieser Differenzierung liegt in der behandelten
+Materie. Bei den Entscheidungen zum Recht auf Vergessen II war vor allem
+das europäische Datenschutzrecht einschlägig. Mit der
+Datenschutz-Grundverordnung liegt die Zuständigkeit hier alleine bei der
+Europäischen Union. Hiervon gibt es in der Datenschutz-Grundverordnung
+(DSGVO) wiederum eine Gegenausnahme in Form der Öffnungsklausel des Art.
+85 DSGVO, die speziell für den Bereich von Presse und Medien den
+Mitgliedsstaaten die Möglichkeit eröffnet, eigenes Recht zu schaffen. In
+der Entscheidung Recht auf Vergessen I ging es um einen Anspruch
+gegenüber dem Magazin Spiegel.[^84] Deshalb konnte das BVerfG den Fall
+am Grundgesetz messen.
+
+## A. Schutzbereich
+
+Reichweite und Bezugspunkt des Schutzes können entweder in den
+äußerungsrechtlichen Schutzgehalten des allgemeinen
+Persönlichkeitsrechts[^85] oder in den Art. 7 und 8 GRCh[^86] liegen.
+Letztere garantieren das Recht auf Achtung des Privat- und
+Familienlebens sowie den Schutz personenbezogener Daten. Beide
+Grundrechte sind eng aufeinander bezogen und bilden eine „einheitliche
+Schutzverbürgung"[^87] insbesondere für den Schutz betroffener Personen
+gegenüber Suchmaschinen.
+
+**Klausurtaktik**
+
+Das Recht auf Vergessen wird typischerweise in einer Konstellation
+zwischen Privaten relevant. Ein Prüfungsaufbau
+Schutzbereich-Eingriff-Rechtfertigung ist hier zwar möglich, es muss
+aber im Prüfungsschema auf die jeweiligen Besonderheiten der mittelbaren
+Drittwirkung eingegangen werden. Die in Frage kommenden Grundrechte sind
+im Wege praktischer Konkordanz zu einem Ausgleich zu bringen, nachdem
+ihre allgemeine Ausstrahlungswirkung auf das Privatrecht festgestellt
+worden ist (mittelbare Drittwirkung). Auch auf der Ebene der GRCh gelten
+die Grundrechte gegenüber Privaten.[^88] Zu den daraus resultierenden
+Aufbaufragen vgl. [[das Kapitel zur mittelbaren
+Drittwirkung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung).[^89]
+Hier wird aus Gründen der Übersichtlichkeit der klassische Aufbau
+(Schutzbereich-Eingriff-Rechtfertigung) gewählt, aber **an den
+jeweiligen Stellen auf die korrekte Verwendung in der Klausur**
+hingewiesen.
+
+### I. Sachlicher Schutzbereich
+
+Geschützt wird die Möglichkeit eines gesellschaftlichen Neuanfangs.
+Unangenehme eigene Handlungen aus der Vergangenheit sind über
+Suchmaschinen auffindbar, sofern es darüber im Internet festgehaltene
+Informationen gibt. Dadurch wird die Bildung strukturierter persönlicher
+Profile über den Inhalt einer einzelnen Homepage hinaus möglich.[^90]
+Die Macht der intermediär tätigen Suchmaschinen ist hier häufig größer
+als der Einfluss einzelner Webseiten, welche die Inhalte zur Verfügung
+stellen.[^91] Gerade mit zunehmendem Zeitablauf wächst die
+Notwendigkeit, nicht jedes Mal erneut mit vergangenem Fehlverhalten
+konfrontiert zu werden. Deshalb wird grundrechtlich garantiert, dass
+solche Informationen nicht mehr auffindbar gemacht werden können. Das
+ist nicht nur für die Persönlichkeitsentfaltung der betroffenen Personen
+wichtig, sondern auch eine Grundbedingung eines demokratischen
+Gemeinwesens, das von der Eigeninitiative seiner Individuen abhängig
+ist.[^92]
+
+> **Beispiel:** Eine Person wird „gegoogelt" und als erstes Suchergebnis
+> kommt stets eine Jahrzehnte zurückliegende schwere Straftat. Hierüber
+> gab es umfangreiche Berichterstattung in weit verbreiteten
+> Presseorganen, die über das Archiv des Magazins frei abgerufen werden
+> können und deshalb in den oberen Suchergebnissen der Suchmaschinen
+> auftauchen.
+
+**Weiterführendes Wissen**
+
+Der EuGH sprach in seinem ersten Urteil von einem „Recht auf
+Auslistung", hat diese Terminologie jedoch später im Anschluss an die
+Überschrift in Art. 17 der Datenschutzgrundverordnung in „Recht auf
+Vergessen" geändert.[^93]
+
+### II. Persönlicher Schutzbereich
+
+Das Recht auf Vergessen als Ausformung des allgemeinen
+Persönlichkeitsrechts ist auf alle natürlichen Personen anwendbar.[^94]
+Im Rahmen der Grundrechtecharta ist das Recht auf Vergessen laut dem
+BVerfG zusätzlich auf juristische Personen anwendbar.[^95]
+
+**Weiterführendes Wissen zur Anwendung der Grundrechtecharta auf
+juristische Personen**
+
+Selbstverständlich ist die Anwendung der Art. 7, 8 GRCh auf juristische
+Personen nicht. Eine Vorschrift wie Art. 19 III GG fehlt auf
+europäischer Ebene. Allerdings spricht die starke wirtschaftliche
+Ausrichtung der EU für eine [[grundsätzliche
+Anwendung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Schranke)
+der Charta auf juristische Personen.[^96] Darüber hinaus schützt Art. 7
+GRCh im Anschluss an die EGMR Rechtsprechung zu Art. 8 EMRK auch
+berufliche Tätigkeiten juristischer Personen.[^97]
+
+## B. Eingriff
+
+Von einem Eingriff im klassischen Sinne lässt sich hier **nicht**
+sprechen, da in den bis jetzt behandelten Konstellationen Beziehungen
+zwischen Privaten vorliegen und kein Staat dazu kommt, der in
+Grundrechte eingreift. Die Beeinträchtigung von Privatpersonen oder
+Unternehmen erfolgt meistens durch Presseorgane oder Suchmaschinen.
+
+**Klausurtaktik**
+
+In der Klausur ist ein Eingriff in Form des modernen Eingriffsbegriffes
+möglich, allerdings müssen [[die Besonderheiten der mittelbaren
+Drittwirkung]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mittelbare_Drittwirkung#Anker:Dreischritt)
+beachtet werden.[^98] Für die beispielhafte Umsetzung in einem Fall vgl.
+die Lösung bei [[Fall 7 im OpenRewi
+Fallbuch](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Fallbuch/_Fall_7_Lösung#Anker:Eingriff)
+zu den Grundrechten]{.underline}.
+
+## C. Rechtfertigung
+
+### I. Einschränkbarkeit des Grundrechts
+
+Durch die Verankerung im allgemeinen Persönlichkeitsrecht oder in den
+Grundrechten auf Achtung der Privatsphäre und der persönlichen Daten aus
+Art. 7, 8 GRCh ist das Recht auf Vergessen durch Gesetze einschränkbar,
+an die keine weiteren speziellen Anforderungen gestellt werden.
+
+Für das allgemeine Persönlichkeitsrecht gilt der [[einfache
+Gesetzesvorbehalt]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Körper_%26_Persönlichkeit/_Freie_Entfaltung_der_Persönlichkeit_-_Art._2_I_iVm_Art._1_I_GG#Anker:Schranke)
+aus der Schrankentrias.[^99] Für Art. 7, 8 GRCh folgt die
+Einschränkbarkeit aus [[Art. 52 I 1
+GRCh]{.underline}](https://de.wikibooks.org/wiki/OpenRewi/_Grundrechte-Lehrbuch/_Mehrebenensystem_Europarecht#Anker:Schranke).
+
+**Klausurtaktik**
+
+In der Klausur wird es an dieser Stelle bei den zugrundeliegenden
+Normen, die häufig aus dem Zivil- oder Medienrecht stammen, keine
+weiteren Probleme geben, sodass im Regelfall nur kurz ihre
+Verfassungsmäßigkeit festgestellt werden sollte. Etwas anderes gilt
+natürlich, wenn die Klausur neu geschaffene Normen enthält und sich die
+Verfassungsbeschwerde direkt gegen diese richtet.
+
+### II. Grenzen der Einschränkbarkeit
+
+Das Recht auf Vergessen kann nicht unbegrenzt garantiert werden, da
+Individuen kein unbegrenztes Verfügungsrecht darüber haben, was andere
+über sie öffentlich kommunizieren.[^100]
+
+Sofern hier das **Grundgesetz** einschlägig ist, steht dem Recht auf
+Vergessen das Grundrecht auf Meinungsfreiheit und das Grundrecht auf
+Pressefreiheit aus Art. 5 GG entgegen.[^101] Gerade das Grundrecht auf
+Pressefreiheit schützt ebenfalls die Zugänglichmachung von alten
+Berichten in einem digitalen Archiv. Sofern die **Grundrechtecharta**
+einschlägig ist, können sich v.a. private Suchmaschinenbetreiber auf
+Art. 16 GRCh berufen. Die damit gewährleistete **unternehmerische
+Freiheit** beinhaltet die Verfolgung wirtschaftlicher Interessen durch
+das Angebot von Waren und Dienstleistungen.[^102]
+
+Die unternehmerische Freiheit wird **verstärkt** durch die Rechte
+betroffener Medien aus Art. 11 GRCh, deren Inhalte durch die Einwirkung
+auf die Suchmaschinen beeinträchtigt werden.[^103] Zugleich können sich
+die Suchmaschinen jedoch nicht direkt auf Art. 11 GRCh berufen, sondern
+der Schutz tritt ergänzend hinzu. Gleiches gilt für das ebenfalls in
+Art. 11 GRCh verankerte Informationsinteresse der Nutzer:innen, welches
+durch die Einwirkung auf Suchmaschinen beeinträchtigt wird.
+
+**Weiterführendes Wissen**
+
+Diese klare Berufung auf Medienfreiheiten wird vom EuGH nicht so
+vertreten, wie vom BVerfG behauptet.[^104] Vielmehr geht der EuGH primär
+auf das Informationsinteresse der Internetnutzer:innen ein und behauptet
+gar, dass diese gegenüber dem Interesse an der Löschung der Inhalte
+**grundsätzlich zurücktreten**.[^105] Das BVerfG urteilt hier ebenfalls
+anders als der EuGH, da es keinen prinzipiellen Vorrang des
+Persönlichkeitsrechts annimmt.[^106]
+
+Bei der **Abwägung** der gegenüberstehenden Rechtspositionen, die in
+einen Ausgleich zu bringen sind (praktische Konkordanz), müssen
+verschiedene Kriterien berücksichtigt werden. Diese lassen sich sowohl
+auf die europarechtliche als auch die grundgesetzliche Rechtslage
+anwenden.
+
+Entscheidend ist zunächst die **Auswirkung** der Berichterstattung für
+die Privatsphäre und Entfaltung der betroffenen Person gegenüber der
+gesamtgesellschaftlichen Bedeutung.
+
+**Examenswissen**
+
+Eine Betroffenheit der Privatsphäre einer Einzelperson wiegt jedenfalls
+schwerer als die Betroffenheit der Sozialsphäre einer juristischen
+Person, die gegebenenfalls ihre Zustimmung zu erfolgten
+Presseberichterstattungen erteilt hat.[^107] Ein weiteres Kriterium kann
+sein, welche Art von Daten betroffen sind. Die DSGVO beinhaltet in Art.
+9 sensible Daten (rassische und ethnische Herkunft, politische
+Meinungen, religiöse oder weltanschauliche Überzeugungen, genetischen
+Daten, biometrischen Daten, Gesundheitsdaten oder Daten zum Sexualleben
+oder der sexuellen Orientierung) die einen Eingriff besonders schwer
+wiegen lassen.[^108] Demgegenüber steht das zu gewichtende
+Informationsinteresse der Allgemeinheit an den Ereignissen und Berichten
+darüber.[^109] Zu fragen ist also, ob die Information für
+gesellschaftspolitische Debatten bedeutsam ist. Hierbei kann auch
+wichtig sein, ob die betroffene Person das Interesse an den Ereignissen
+durch wiederholte Bezugnahmen in der Öffentlichkeit wach gehalten hat.
+
+Wichtig für die Geltendmachung eines Rechts auf Vergessen ist die
+**abgelaufene Zeit** seit dem in Frage stehenden Ereignis.[^110]
+
+**Examenswissen**
+
+Je länger ein Ereignis zurück liegt, desto höher sind die Anforderungen
+an die Interessen der Presse oder Suchmaschinen, die jeweiligen
+Informationen zugänglich zu machen. Auch die **Reichweite und
+Fixierung** der Veröffentlichung selbst ist entscheidend. Damit muss zum
+Beispiel berücksichtigt werden, ob die Information in den
+Suchergebnissen der Suchmaschinen einen hohen Rang einnimmt oder ob es
+sich um eine Datei in einem Archiv (nicht veränderbar) oder einen
+Foreneintrag bzw. eine Bewertung (veränder- und kommentierbar)
+handelt.[^111]
+
+**Weiterführendes Wissen**
+
+Dass ein Eintrag nicht mehr bei Google auftauchen darf, heißt nicht,
+dass er überall auf der Welt nicht mehr in den Suchmaschinenergebnissen
+auftaucht. Zunächst hatte Google die Praxis etabliert, in den jeweiligen
+Herkunftsländern der Betroffenen die Informationen aus den
+Suchergebnissen zu nehmen. Diese Art des Geoblockings ist durch geringe
+technische Kenntnisse leicht zu umgehen. In einem nachfolgenden Urteil
+hat der EuGH festgestellt, dass Google zumindest in allen Ländern der
+Europäischen Union das jeweilige Suchergebnis verschwinden lassen
+muss.[^112]
+
+## D. Konkurrenzen
+
+Sofern für die Prüfung europarechtliche Grundlagen einschlägig sind,
+stellt sich die Frage anderer möglicher Grundrechte nicht. Hier arbeitet
+das BVerfG schlicht mit Art. 7, 8 GRCh.
+
+Gegenüber dem Recht auf **informationelle Selbstbestimmung** ist das
+Recht auf Vergessen spezieller.[^113] Die informationelle
+Selbstbestimmung schützt vor konkreter Datenverarbeitung und
+Profilbildung, die oftmals unter Ausschluss der Öffentlichkeit vor sich
+geht. Das Recht auf Vergessen in seiner Verankerung im allgemeinen
+Persönlichkeitsrecht schützt vor Informationen, über die öffentlich
+kommuniziert wird.
+
+## E. Europäische und internationale Bezüge
+
+Art. 8 EMRK hat einen ähnlichen Gehalt hinsichtlich der Gewährleistung
+der Privatsphäre, auf den sich der EuGH in seinen Google-Urteilen
+explizit bezieht.[^114]
+
+## Zusammenfassung der wichtigsten Punkte
+
+- Das Recht auf Vergessen ermöglicht es, dass Inhalte aus der
+  Ergebnisliste von Suchmaschinen gelöscht werden beziehungsweise bei
+  entsprechenden Suchanfragen nicht mehr auftauchen.
+
+- Dieses Recht ist nicht grenzenlos gewährleistet, da die Allgemeinheit
+  über die Pressefreiheit eventuell ein legitimes Informationsinteresse
+  hat.
+
+- Das Recht auf Vergessen kann entweder aus dem Grundgesetz oder aus der
+  europäischen Grundrechtecharta hergeleitet werden.
+
+## Weiterführende Studienliteratur
+
+- Walther Michl, Die Neuausrichtung des Bundesverfassungsgerichts in der
+  digitalisierten Grundrechtelandschaft, Jura 2020, S. 479--490
+
+Zur Gegenüberstellung der Inhalte in den Entscheidungen Recht auf
+Vergessen I und Recht auf Vergessen II findet sich online eine
+Übersichtstabelle.
+
+Dieses Kapitel darf gerne kommentiert und verändert werden. Jeder Link
+in der PDF_Version des Textes führt zur Überarbeitungsmöglichkeit bei
+der Plattform Wikibooks. Eine konkrete Anleitung zur Mitarbeit findet
+sich unter:
+https://openrewi.org/projekte/das-grundrechte-projekt/mitmachen/
+
+[^1]: Stalder, Kultur der Digitalität, 2. Aufl. 2017, 18.
+
+[^2]: [[BVerfG, Urt. v. 3.3.2004, Az.: 1 BvF 3/92, Rn. 104
+    f](http://www.bverfg.de/e/fs20040303_1bvf000392.html#abs104).]{.underline}
+    = BVerfGE 110, 33 -- Zollkriminalamt.
+
+[^3]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn. 176
+    f](https://openjur.de/u/175163.html#rdnr176).]{.underline} = BVerfGE
+    100, 313 -- Telekommunikationsüberwachung I.
+
+[^4]: [[BVerfG, Beschl. v. 9.10.2002, Az.: 1 BvR 1611/96, Rn.
+    30]{.underline}](https://openjur.de/u/175109.html#rdnr30) = BVerfGE
+    106, 28 -- Mithörvorrichtung.
+
+[^5]: Epping, Grundrechte, 9. Aufl. 2021, Rn. 690 ff.
+
+[^6]: Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art.
+    10 Rn. 49.
+
+[^7]: Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art.
+    10 Rn. 58.
+
+[^8]: zu den unterschiedlichen Positionen Gusy, in: v.
+    Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art. 10 Rn. 55 ff.
+
+[^9]: Gusy, in: v. Mangoldt/Klein/Starck/Gusy, GG, 7. Aufl. 2018, Art.
+    10 Rn. 40.
+
+[^10]: Epping, Grundrechte, 9. Aufl. 2021, Rn. 693.
+
+[^11]: [[BVerfG, Urt. v. 2.3.2006, Az.: 2 BvR 2099/04, Rn.
+    80]{.underline}](http://www.bverfg.de/e/rs20060302_2bvr209904.html#abs80)
+    = BVerfGE 115, 166 -- Kommunikationsverbindungsdaten.
+
+[^12]: [[BVerfG, Urt. v. 20.6.1984, Az.: 1 BvR 1494/78, Rn.
+    61]{.underline}](https://openjur.de/u/175104.html#rdnr61) = BVerfGE
+    67, 157 -- G 10, [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94,
+    Rn. 174]{.underline}](https://openjur.de/u/175163.html#rdnr174) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^13]: Schoch, Jura 2011, 194 (195).
+
+[^14]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    175]{.underline}](https://openjur.de/u/175163.html#rdnr175) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^15]: [[BVerfG, Urt. v. 2.3.2006, Az.: 2 BvR 2099/04, Rn.
+    72]{.underline}](https://openjur.de/u/59229.html#rdnr72) = BVerfGE
+    115, 166 -- Kommunikationsverbindungsdaten.
+
+[^16]: [[BVerfG, Beschl. v. 16.6.2009, Az.: 2 BvR 902/06, Rn.
+    46]{.underline}](http://www.bverfg.de/e/rs20090616_2bvr090206.html#abs46)
+    = BVerfGE 124, 43 -- Beschlagnahme von E-Mails.
+
+[^17]: Schoch, Jura 2011, 194 (198).
+
+[^18]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 87
+    ff.]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs87)
+    = BND.
+
+[^19]: Schoch, Jura 2011, 194 (196).
+
+[^20]: Siehe zur Grundrechtsberechtigung, González Hauck, § 2, in diesem
+    Lehrbuch.
+
+[^21]: Vgl. Ogorek, in: BeckOK GG, 45. Ed. 15.11.2020, GG Art. 10 Rn. 7.
+
+[^22]: [[BVerfG, Beschl. v. 25.3.1992, Az.: 1 BvR 1430/88, Rn.
+    59]{.underline}](https://openjur.de/u/176558.html#rdnr59) = BVerfGE
+    85, 386 -- Fangschaltung.
+
+[^23]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    202]{.underline}](https://openjur.de/u/175163.html#rdnr202) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^24]: [[BVerfG, Urt. v. 2.3.2010, Az.: 1 BvR 256/08, Rn.
+    193]{.underline}](http://www.bverfg.de/e/rs20100302_1bvr025608.html#abs193)
+    = BVerfGE 125, 260 -- Vorratsdatenspeicherung.
+
+[^25]: Uerpmann-Wittzack, Jura 2020, 953 (958) m.w.N.
+
+[^26]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    292]{.underline}](https://openjur.de/u/59199.html#rdnr292) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^27]: Siehe zur informationellen Selbstbestimmung, Ruschemeier, § 24.3,
+    in diesem Lehrbuch.
+
+[^28]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    178]{.underline}](https://openjur.de/u/175163.html#rdnr178) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^29]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    178]{.underline}](https://openjur.de/u/175163.html#rdnr178) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^30]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    139]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs139)
+    = BND.
+
+[^31]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    156]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs156)
+    = BND.
+
+[^32]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    211]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs211)
+    = BND.
+
+[^33]: Vgl. die Auflistung bei Bumke/Voßkuhle, Casebook Verfassungsrecht
+    8. Aufl. 2020, Rn. 1001 f.
+
+[^34]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 147
+    f.]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs148)
+    = BND.
+
+[^35]: [[BVerfG, Urt. v. 12.4.2005, Az.: 2 BvR 581/01, Rn. 60
+    ff.]{.underline}](http://www.bverfg.de/e/rs20050412_2bvr058101.html#abs60)
+    = BND.
+
+[^36]: Kulbatzki, Netzpolitik.org, 26.2.2021.
+
+[^37]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    183]{.underline}](https://openjur.de/u/175163.html#rdnr183) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^38]: Siehe Grundrecht aus Art. 19 IV GG, Hahn, § 26.1, in diesem
+    Lehrbuch.
+
+[^39]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    272]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs272)
+    = BND.
+
+[^40]: Siehe zu Art. 13 GG, Kohal, § 24.2, in diesem Lehrbuch.
+
+[^41]: [[BVerfG, Urt. v. 2.3.2010, Az.: 1 BvR 256/08, Rn.
+    248]{.underline}](http://www.bverfg.de/e/rs20100302_1bvr025608.html#abs248)
+    = BVerfGE 125, 260 -- Vorratsdatenspeicherung.
+
+[^42]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    149]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs149)
+    = BND.
+
+[^43]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn.
+    151]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs151)
+    = BND.
+
+[^44]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 159
+    ff.]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs159)
+    = BND.
+
+[^45]: [[BVerfG, Urt. v. 19.5.2020, Az.: 1 BvR 2835/17, Rn. 169
+    ff.]{.underline}](http://www.bverfg.de/e/rs20200519_1bvr283517.html#abs169)
+    = BND.
+
+[^46]: [[BVerfG, Urt. v. 14.7.1999, Az.: 1 BvR 2226/94, Rn.
+    172]{.underline}](https://openjur.de/u/175163.html#rdnr172) =
+    BVerfGE 100, 313 -- Telekommunikationsüberwachung I.
+
+[^47]: Epping, Grundrechte, 9. Aufl. 2021, Rn. 695.
+
+[^48]: Jarass, GrCh, 4. Aufl. 2021, Art. 7 Rn. 25.
+
+[^49]: Pätzold, in: Karpenstein/Mayer/Pätzold, EMRK, 2. Aufl. 2015, Art.
+    8 Rn. 59.
+
+[^50]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    168]{.underline}](https://openjur.de/u/59199.html#rdnr168) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^51]: Gusy, DuD 2009, 33 (41).
+
+[^52]: Eifert, NVwZ 2008, 521 (522).
+
+[^53]: Wegener/Muth, Jura 2010, 847 (849).
+
+[^54]: Gusy, DuD 2009, 33 (37).
+
+[^55]: Hoffmann-Riem, JZ 2008, 1009 (1015).
+
+[^56]: Hoffmann-Riem, JZ 2008, 1009 (1016).
+
+[^57]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    205]{.underline}](https://openjur.de/u/59199.html#rdnr205) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^58]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    208]{.underline}](https://openjur.de/u/59199.html#rdnr208) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^59]: Hoffmann-Riem, JZ 2008, 1009 (1012).
+
+[^60]: Gusy, DuD 2009, 33 (39).
+
+[^61]: Hoffmann-Riem, JZ 2008, 1009 (1019).
+
+[^62]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    242]{.underline}](https://openjur.de/u/59199.html#rdnr242) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^63]: Siehe zur Einschränkbarkeit von Grundrechten, Milas, § 6, in
+    diesem Lehrbuch.
+
+[^64]: Wegener/Muth, Jura 2010, 847 (848).
+
+[^65]: Siehe zu dieser und anderen Grenzen der Einschränkbarkeit von
+    Grundrechten, Milas, § 7, in diesem Lehrbuch.
+
+[^66]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    216]{.underline}](https://openjur.de/u/59199.html#rdnr216) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^67]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    252]{.underline}](https://openjur.de/u/59199.html#rdnr252) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^68]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    242f]{.underline}](https://openjur.de/u/59199.html#rdnr199) =
+    BVerfGE 120, 274 -- Online-Durchsuchung.
+
+[^69]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    261]{.underline}](https://openjur.de/u/59199.html#rdnr261) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^70]: Gusy, DuD 2009, 33 (40).
+
+[^71]: Siehe zum Sphärenkonzept, Valentiner, § 18.2 A. I. 1., in diesem
+    Lehrbuch.
+
+[^72]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    283ff.]{.underline}](https://openjur.de/u/59199.html#rdnr283) =
+    BVerfGE 120, 274 -- Online-Durchsuchung.
+
+[^73]: Hoffmann-Riem, JZ 2008, 1009 (1021).
+
+[^74]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    187]{.underline}](https://openjur.de/u/59199.html#rdnr187) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^75]: Hoffmann-Riem, JZ 2008, 1009 (1022).
+
+[^76]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    196]{.underline}](https://openjur.de/u/59199.html#rdnr196) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^77]: Hoffmann-Riem, JZ 2008, 1009 (1021).
+
+[^78]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    199]{.underline}](https://openjur.de/u/59199.html#rdnr199) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^79]: [[BVerfG, Urt. v. 27.2.2008, Az.: 1 BvR 595/07, Rn.
+    202]{.underline}](https://openjur.de/u/59199.html#rdnr202) = BVerfGE
+    120, 274 -- Online-Durchsuchung.
+
+[^80]: Siehe zur Verwobenheit mit dem Europarecht, Brade/Ramson, § 14,
+    in diesem Lehrbuch.
+
+[^81]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^82]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    276/17]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^83]: Siehe zur Klausur, Brade/Ramson, § 14 A. II. 2., in diesem
+    Lehrbuch.
+
+[^84]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^85]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    92]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs92)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^86]: [[EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn.
+    69]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point69)
+    = Google I, [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    99]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs99)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^87]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    99]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs99)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^88]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    96]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs96)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^89]: Siehe zur mittelbaren Drittwirkung, Wienfort, § 9, in diesem
+    Lehrbuch.
+
+[^90]: [[EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn.
+    37]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point37)
+    = Google I.
+
+[^91]: [[EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn.
+    80]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point80)
+    = Google I.
+
+[^92]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    108]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs108)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I
+
+[^93]: [[EuGH, Urt. v. 24.9.2019, Az.: C-507/17, Rn.
+    46]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0507#point46)
+    = Google II.
+
+[^94]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR
+    16/13]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^95]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    98]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs98)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^96]: Siehe zu juristischen Personen, Brade/Ramson, § 14 A. II. 2., in
+    diesem Lehrbuch.
+
+[^97]: [[EuGH, Urt. v. 14.2.2008, Az.: C-450/06, Rn.
+    48]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62006CJ0450#point48)
+    = Varec.
+
+[^98]: Siehe zur mittelbaren Drittwirkung in der Klausur, Wienfort, § 9
+    C. IV., in diesem Lehrbuch.
+
+[^99]: Siehe zur Einschränkbarkeit von Grundrechten, Milas, § 6, in
+    diesem Lehrbuch.
+
+[^100]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    82]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs82)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^101]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    93]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs93)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^102]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    103]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs103)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^103]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    105]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs105)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^104]: Hierzu kritisch Kühling, NJW 2020, 275 (281).
+
+[^105]: [[EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn.
+    97]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point97)
+    = Google I.
+
+[^106]: Michl, Jura 2020, 479 (490).
+
+[^107]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 276/17, Rn.
+    129]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr027617.html#abs129)
+    = BVerfGE 152, 216 -- Recht auf Vergessen II.
+
+[^108]: [[EuGH, Urt. v. 24.9.2019, Az.: C-136/17, Rn.
+    67]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0136#point67)
+    = Google III.
+
+[^109]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    121]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs121)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^110]: [[EuGH, Urt. v. 13.5.2014, Az.: C-131/12, Rn.
+    98]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62012CJ0131#point98)
+    = Google I.
+
+[^111]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn. 124
+    f.]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs124)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^112]: [[EuGH, Urt. v. 24.9.2019, Az.: C-507/17, Rn.
+    65]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0507#point65)
+    = Google II.
+
+[^113]: [[BVerfG, Beschl. v. 6.11.2019, Az.: 1 BvR 16/13, Rn.
+    91]{.underline}](http://www.bverfg.de/e/rs20191106_1bvr001613.html#abs91)
+    = BVerfGE 152, 152 -- Recht auf Vergessen I.
+
+[^114]: Vgl. nur [[EuGH, Urt. v. 24.9.2019, Az.: C-136/17, Rn.
+    76]{.underline}](https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX:62017CJ0136#point76)
+    = Google III.
